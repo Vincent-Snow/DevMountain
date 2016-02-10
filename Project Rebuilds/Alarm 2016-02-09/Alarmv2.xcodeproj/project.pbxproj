@@ -1,0 +1,510 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C31238C61C6AFB3200DC2C0F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31238C51C6AFB3200DC2C0F /* AppDelegate.swift */; };
+		C31238C81C6AFB3200DC2C0F /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31238C71C6AFB3200DC2C0F /* ViewController.swift */; };
+		C31238CB1C6AFB3200DC2C0F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C31238C91C6AFB3200DC2C0F /* Main.storyboard */; };
+		C31238CD1C6AFB3200DC2C0F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C31238CC1C6AFB3200DC2C0F /* Assets.xcassets */; };
+		C31238D01C6AFB3200DC2C0F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C31238CE1C6AFB3200DC2C0F /* LaunchScreen.storyboard */; };
+		C31238DB1C6AFB3200DC2C0F /* Alarmv2Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31238DA1C6AFB3200DC2C0F /* Alarmv2Tests.swift */; };
+		C31238E61C6AFB3200DC2C0F /* Alarmv2UITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31238E51C6AFB3200DC2C0F /* Alarmv2UITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C31238D71C6AFB3200DC2C0F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C31238BA1C6AFB3200DC2C0F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C31238C11C6AFB3200DC2C0F;
+			remoteInfo = Alarmv2;
+		};
+		C31238E21C6AFB3200DC2C0F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C31238BA1C6AFB3200DC2C0F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C31238C11C6AFB3200DC2C0F;
+			remoteInfo = Alarmv2;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C31238C21C6AFB3200DC2C0F /* Alarmv2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Alarmv2.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C31238C51C6AFB3200DC2C0F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C31238C71C6AFB3200DC2C0F /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C31238CA1C6AFB3200DC2C0F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C31238CC1C6AFB3200DC2C0F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C31238CF1C6AFB3200DC2C0F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C31238D11C6AFB3200DC2C0F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C31238D61C6AFB3200DC2C0F /* Alarmv2Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Alarmv2Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C31238DA1C6AFB3200DC2C0F /* Alarmv2Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Alarmv2Tests.swift; sourceTree = "<group>"; };
+		C31238DC1C6AFB3200DC2C0F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C31238E11C6AFB3200DC2C0F /* Alarmv2UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Alarmv2UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C31238E51C6AFB3200DC2C0F /* Alarmv2UITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Alarmv2UITests.swift; sourceTree = "<group>"; };
+		C31238E71C6AFB3200DC2C0F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C31238BF1C6AFB3200DC2C0F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C31238D31C6AFB3200DC2C0F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C31238DE1C6AFB3200DC2C0F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C31238B91C6AFB3200DC2C0F = {
+			isa = PBXGroup;
+			children = (
+				C31238C41C6AFB3200DC2C0F /* Alarmv2 */,
+				C31238D91C6AFB3200DC2C0F /* Alarmv2Tests */,
+				C31238E41C6AFB3200DC2C0F /* Alarmv2UITests */,
+				C31238C31C6AFB3200DC2C0F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C31238C31C6AFB3200DC2C0F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C31238C21C6AFB3200DC2C0F /* Alarmv2.app */,
+				C31238D61C6AFB3200DC2C0F /* Alarmv2Tests.xctest */,
+				C31238E11C6AFB3200DC2C0F /* Alarmv2UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C31238C41C6AFB3200DC2C0F /* Alarmv2 */ = {
+			isa = PBXGroup;
+			children = (
+				C31238C51C6AFB3200DC2C0F /* AppDelegate.swift */,
+				C31238C71C6AFB3200DC2C0F /* ViewController.swift */,
+				C31238C91C6AFB3200DC2C0F /* Main.storyboard */,
+				C31238CC1C6AFB3200DC2C0F /* Assets.xcassets */,
+				C31238CE1C6AFB3200DC2C0F /* LaunchScreen.storyboard */,
+				C31238D11C6AFB3200DC2C0F /* Info.plist */,
+			);
+			path = Alarmv2;
+			sourceTree = "<group>";
+		};
+		C31238D91C6AFB3200DC2C0F /* Alarmv2Tests */ = {
+			isa = PBXGroup;
+			children = (
+				C31238DA1C6AFB3200DC2C0F /* Alarmv2Tests.swift */,
+				C31238DC1C6AFB3200DC2C0F /* Info.plist */,
+			);
+			path = Alarmv2Tests;
+			sourceTree = "<group>";
+		};
+		C31238E41C6AFB3200DC2C0F /* Alarmv2UITests */ = {
+			isa = PBXGroup;
+			children = (
+				C31238E51C6AFB3200DC2C0F /* Alarmv2UITests.swift */,
+				C31238E71C6AFB3200DC2C0F /* Info.plist */,
+			);
+			path = Alarmv2UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C31238C11C6AFB3200DC2C0F /* Alarmv2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C31238EA1C6AFB3200DC2C0F /* Build configuration list for PBXNativeTarget "Alarmv2" */;
+			buildPhases = (
+				C31238BE1C6AFB3200DC2C0F /* Sources */,
+				C31238BF1C6AFB3200DC2C0F /* Frameworks */,
+				C31238C01C6AFB3200DC2C0F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Alarmv2;
+			productName = Alarmv2;
+			productReference = C31238C21C6AFB3200DC2C0F /* Alarmv2.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C31238D51C6AFB3200DC2C0F /* Alarmv2Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C31238ED1C6AFB3200DC2C0F /* Build configuration list for PBXNativeTarget "Alarmv2Tests" */;
+			buildPhases = (
+				C31238D21C6AFB3200DC2C0F /* Sources */,
+				C31238D31C6AFB3200DC2C0F /* Frameworks */,
+				C31238D41C6AFB3200DC2C0F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C31238D81C6AFB3200DC2C0F /* PBXTargetDependency */,
+			);
+			name = Alarmv2Tests;
+			productName = Alarmv2Tests;
+			productReference = C31238D61C6AFB3200DC2C0F /* Alarmv2Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C31238E01C6AFB3200DC2C0F /* Alarmv2UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C31238F01C6AFB3200DC2C0F /* Build configuration list for PBXNativeTarget "Alarmv2UITests" */;
+			buildPhases = (
+				C31238DD1C6AFB3200DC2C0F /* Sources */,
+				C31238DE1C6AFB3200DC2C0F /* Frameworks */,
+				C31238DF1C6AFB3200DC2C0F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C31238E31C6AFB3200DC2C0F /* PBXTargetDependency */,
+			);
+			name = Alarmv2UITests;
+			productName = Alarmv2UITests;
+			productReference = C31238E11C6AFB3200DC2C0F /* Alarmv2UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C31238BA1C6AFB3200DC2C0F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0720;
+				LastUpgradeCheck = 0720;
+				ORGANIZATIONNAME = Vints;
+				TargetAttributes = {
+					C31238C11C6AFB3200DC2C0F = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+					};
+					C31238D51C6AFB3200DC2C0F = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+						TestTargetID = C31238C11C6AFB3200DC2C0F;
+					};
+					C31238E01C6AFB3200DC2C0F = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+						TestTargetID = C31238C11C6AFB3200DC2C0F;
+					};
+				};
+			};
+			buildConfigurationList = C31238BD1C6AFB3200DC2C0F /* Build configuration list for PBXProject "Alarmv2" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C31238B91C6AFB3200DC2C0F;
+			productRefGroup = C31238C31C6AFB3200DC2C0F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C31238C11C6AFB3200DC2C0F /* Alarmv2 */,
+				C31238D51C6AFB3200DC2C0F /* Alarmv2Tests */,
+				C31238E01C6AFB3200DC2C0F /* Alarmv2UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C31238C01C6AFB3200DC2C0F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C31238D01C6AFB3200DC2C0F /* LaunchScreen.storyboard in Resources */,
+				C31238CD1C6AFB3200DC2C0F /* Assets.xcassets in Resources */,
+				C31238CB1C6AFB3200DC2C0F /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C31238D41C6AFB3200DC2C0F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C31238DF1C6AFB3200DC2C0F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C31238BE1C6AFB3200DC2C0F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C31238C81C6AFB3200DC2C0F /* ViewController.swift in Sources */,
+				C31238C61C6AFB3200DC2C0F /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C31238D21C6AFB3200DC2C0F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C31238DB1C6AFB3200DC2C0F /* Alarmv2Tests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C31238DD1C6AFB3200DC2C0F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C31238E61C6AFB3200DC2C0F /* Alarmv2UITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C31238D81C6AFB3200DC2C0F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C31238C11C6AFB3200DC2C0F /* Alarmv2 */;
+			targetProxy = C31238D71C6AFB3200DC2C0F /* PBXContainerItemProxy */;
+		};
+		C31238E31C6AFB3200DC2C0F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C31238C11C6AFB3200DC2C0F /* Alarmv2 */;
+			targetProxy = C31238E21C6AFB3200DC2C0F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		C31238C91C6AFB3200DC2C0F /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C31238CA1C6AFB3200DC2C0F /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C31238CE1C6AFB3200DC2C0F /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C31238CF1C6AFB3200DC2C0F /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C31238E81C6AFB3200DC2C0F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C31238E91C6AFB3200DC2C0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C31238EB1C6AFB3200DC2C0F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = Alarmv2/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.Alarmv2";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C31238EC1C6AFB3200DC2C0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = Alarmv2/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.Alarmv2";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		C31238EE1C6AFB3200DC2C0F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = Alarmv2Tests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.Alarmv2Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Alarmv2.app/Alarmv2";
+			};
+			name = Debug;
+		};
+		C31238EF1C6AFB3200DC2C0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = Alarmv2Tests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.Alarmv2Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Alarmv2.app/Alarmv2";
+			};
+			name = Release;
+		};
+		C31238F11C6AFB3200DC2C0F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = Alarmv2UITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.Alarmv2UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = Alarmv2;
+				USES_XCTRUNNER = YES;
+			};
+			name = Debug;
+		};
+		C31238F21C6AFB3200DC2C0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = Alarmv2UITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.Alarmv2UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = Alarmv2;
+				USES_XCTRUNNER = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C31238BD1C6AFB3200DC2C0F /* Build configuration list for PBXProject "Alarmv2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C31238E81C6AFB3200DC2C0F /* Debug */,
+				C31238E91C6AFB3200DC2C0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C31238EA1C6AFB3200DC2C0F /* Build configuration list for PBXNativeTarget "Alarmv2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C31238EB1C6AFB3200DC2C0F /* Debug */,
+				C31238EC1C6AFB3200DC2C0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+		C31238ED1C6AFB3200DC2C0F /* Build configuration list for PBXNativeTarget "Alarmv2Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C31238EE1C6AFB3200DC2C0F /* Debug */,
+				C31238EF1C6AFB3200DC2C0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+		C31238F01C6AFB3200DC2C0F /* Build configuration list for PBXNativeTarget "Alarmv2UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C31238F11C6AFB3200DC2C0F /* Debug */,
+				C31238F21C6AFB3200DC2C0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C31238BA1C6AFB3200DC2C0F /* Project object */;
+}
