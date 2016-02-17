@@ -1,0 +1,311 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C399FDF41C751CA7005C1E52 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C399FDF31C751CA7005C1E52 /* AppDelegate.swift */; };
+		C399FDF61C751CA7005C1E52 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C399FDF51C751CA7005C1E52 /* ViewController.swift */; };
+		C399FDF91C751CA7005C1E52 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C399FDF71C751CA7005C1E52 /* Main.storyboard */; };
+		C399FDFC1C751CA7005C1E52 /* CardsMiniLesson.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C399FDFA1C751CA7005C1E52 /* CardsMiniLesson.xcdatamodeld */; };
+		C399FDFE1C751CA7005C1E52 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C399FDFD1C751CA7005C1E52 /* Assets.xcassets */; };
+		C399FE011C751CA7005C1E52 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C399FDFF1C751CA7005C1E52 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C399FDF01C751CA7005C1E52 /* CardsMiniLesson.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CardsMiniLesson.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C399FDF31C751CA7005C1E52 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C399FDF51C751CA7005C1E52 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C399FDF81C751CA7005C1E52 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C399FDFB1C751CA7005C1E52 /* CardsMiniLesson.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = CardsMiniLesson.xcdatamodel; sourceTree = "<group>"; };
+		C399FDFD1C751CA7005C1E52 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C399FE001C751CA7005C1E52 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C399FE021C751CA7005C1E52 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C399FDED1C751CA7005C1E52 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C399FDE71C751CA7005C1E52 = {
+			isa = PBXGroup;
+			children = (
+				C399FDF21C751CA7005C1E52 /* CardsMiniLesson */,
+				C399FDF11C751CA7005C1E52 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C399FDF11C751CA7005C1E52 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C399FDF01C751CA7005C1E52 /* CardsMiniLesson.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C399FDF21C751CA7005C1E52 /* CardsMiniLesson */ = {
+			isa = PBXGroup;
+			children = (
+				C399FDF31C751CA7005C1E52 /* AppDelegate.swift */,
+				C399FDF51C751CA7005C1E52 /* ViewController.swift */,
+				C399FDF71C751CA7005C1E52 /* Main.storyboard */,
+				C399FDFD1C751CA7005C1E52 /* Assets.xcassets */,
+				C399FDFF1C751CA7005C1E52 /* LaunchScreen.storyboard */,
+				C399FE021C751CA7005C1E52 /* Info.plist */,
+				C399FDFA1C751CA7005C1E52 /* CardsMiniLesson.xcdatamodeld */,
+			);
+			path = CardsMiniLesson;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C399FDEF1C751CA7005C1E52 /* CardsMiniLesson */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C399FE051C751CA7005C1E52 /* Build configuration list for PBXNativeTarget "CardsMiniLesson" */;
+			buildPhases = (
+				C399FDEC1C751CA7005C1E52 /* Sources */,
+				C399FDED1C751CA7005C1E52 /* Frameworks */,
+				C399FDEE1C751CA7005C1E52 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CardsMiniLesson;
+			productName = CardsMiniLesson;
+			productReference = C399FDF01C751CA7005C1E52 /* CardsMiniLesson.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C399FDE81C751CA7005C1E52 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0720;
+				LastUpgradeCheck = 0720;
+				ORGANIZATIONNAME = Vints;
+				TargetAttributes = {
+					C399FDEF1C751CA7005C1E52 = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+					};
+				};
+			};
+			buildConfigurationList = C399FDEB1C751CA7005C1E52 /* Build configuration list for PBXProject "CardsMiniLesson" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C399FDE71C751CA7005C1E52;
+			productRefGroup = C399FDF11C751CA7005C1E52 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C399FDEF1C751CA7005C1E52 /* CardsMiniLesson */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C399FDEE1C751CA7005C1E52 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C399FE011C751CA7005C1E52 /* LaunchScreen.storyboard in Resources */,
+				C399FDFE1C751CA7005C1E52 /* Assets.xcassets in Resources */,
+				C399FDF91C751CA7005C1E52 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C399FDEC1C751CA7005C1E52 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C399FDF61C751CA7005C1E52 /* ViewController.swift in Sources */,
+				C399FDFC1C751CA7005C1E52 /* CardsMiniLesson.xcdatamodeld in Sources */,
+				C399FDF41C751CA7005C1E52 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		C399FDF71C751CA7005C1E52 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C399FDF81C751CA7005C1E52 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C399FDFF1C751CA7005C1E52 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C399FE001C751CA7005C1E52 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C399FE031C751CA7005C1E52 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C399FE041C751CA7005C1E52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C399FE061C751CA7005C1E52 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = CardsMiniLesson/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.CardsMiniLesson";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C399FE071C751CA7005C1E52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = CardsMiniLesson/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.CardsMiniLesson";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C399FDEB1C751CA7005C1E52 /* Build configuration list for PBXProject "CardsMiniLesson" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C399FE031C751CA7005C1E52 /* Debug */,
+				C399FE041C751CA7005C1E52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C399FE051C751CA7005C1E52 /* Build configuration list for PBXNativeTarget "CardsMiniLesson" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C399FE061C751CA7005C1E52 /* Debug */,
+				C399FE071C751CA7005C1E52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C399FDFA1C751CA7005C1E52 /* CardsMiniLesson.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C399FDFB1C751CA7005C1E52 /* CardsMiniLesson.xcdatamodel */,
+			);
+			currentVersion = C399FDFB1C751CA7005C1E52 /* CardsMiniLesson.xcdatamodel */;
+			path = CardsMiniLesson.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = C399FDE81C751CA7005C1E52 /* Project object */;
+}
