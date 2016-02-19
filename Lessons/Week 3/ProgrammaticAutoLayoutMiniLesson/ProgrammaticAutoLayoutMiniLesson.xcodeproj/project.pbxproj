@@ -1,0 +1,527 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C3EF60E01C77B680006EF320 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3EF60DF1C77B680006EF320 /* AppDelegate.swift */; };
+		C3EF60E21C77B680006EF320 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3EF60E11C77B680006EF320 /* ViewController.swift */; };
+		C3EF60E51C77B680006EF320 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3EF60E31C77B680006EF320 /* Main.storyboard */; };
+		C3EF60E81C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C3EF60E61C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson.xcdatamodeld */; };
+		C3EF60EA1C77B680006EF320 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3EF60E91C77B680006EF320 /* Assets.xcassets */; };
+		C3EF60ED1C77B680006EF320 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3EF60EB1C77B680006EF320 /* LaunchScreen.storyboard */; };
+		C3EF60F81C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3EF60F71C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonTests.swift */; };
+		C3EF61031C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3EF61021C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C3EF60F41C77B680006EF320 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C3EF60D41C77B680006EF320 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C3EF60DB1C77B680006EF320;
+			remoteInfo = ProgrammaticAutoLayoutMiniLesson;
+		};
+		C3EF60FF1C77B680006EF320 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C3EF60D41C77B680006EF320 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C3EF60DB1C77B680006EF320;
+			remoteInfo = ProgrammaticAutoLayoutMiniLesson;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C3EF60DC1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProgrammaticAutoLayoutMiniLesson.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C3EF60DF1C77B680006EF320 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C3EF60E11C77B680006EF320 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C3EF60E41C77B680006EF320 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C3EF60E71C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ProgrammaticAutoLayoutMiniLesson.xcdatamodel; sourceTree = "<group>"; };
+		C3EF60E91C77B680006EF320 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C3EF60EC1C77B680006EF320 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C3EF60EE1C77B680006EF320 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C3EF60F31C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProgrammaticAutoLayoutMiniLessonTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C3EF60F71C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgrammaticAutoLayoutMiniLessonTests.swift; sourceTree = "<group>"; };
+		C3EF60F91C77B680006EF320 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C3EF60FE1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProgrammaticAutoLayoutMiniLessonUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C3EF61021C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgrammaticAutoLayoutMiniLessonUITests.swift; sourceTree = "<group>"; };
+		C3EF61041C77B680006EF320 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C3EF60D91C77B680006EF320 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3EF60F01C77B680006EF320 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3EF60FB1C77B680006EF320 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C3EF60D31C77B680006EF320 = {
+			isa = PBXGroup;
+			children = (
+				C3EF60DE1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson */,
+				C3EF60F61C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonTests */,
+				C3EF61011C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonUITests */,
+				C3EF60DD1C77B680006EF320 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C3EF60DD1C77B680006EF320 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C3EF60DC1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson.app */,
+				C3EF60F31C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonTests.xctest */,
+				C3EF60FE1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C3EF60DE1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson */ = {
+			isa = PBXGroup;
+			children = (
+				C3EF60DF1C77B680006EF320 /* AppDelegate.swift */,
+				C3EF60E11C77B680006EF320 /* ViewController.swift */,
+				C3EF60E31C77B680006EF320 /* Main.storyboard */,
+				C3EF60E91C77B680006EF320 /* Assets.xcassets */,
+				C3EF60EB1C77B680006EF320 /* LaunchScreen.storyboard */,
+				C3EF60EE1C77B680006EF320 /* Info.plist */,
+				C3EF60E61C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson.xcdatamodeld */,
+			);
+			path = ProgrammaticAutoLayoutMiniLesson;
+			sourceTree = "<group>";
+		};
+		C3EF60F61C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonTests */ = {
+			isa = PBXGroup;
+			children = (
+				C3EF60F71C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonTests.swift */,
+				C3EF60F91C77B680006EF320 /* Info.plist */,
+			);
+			path = ProgrammaticAutoLayoutMiniLessonTests;
+			sourceTree = "<group>";
+		};
+		C3EF61011C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C3EF61021C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonUITests.swift */,
+				C3EF61041C77B680006EF320 /* Info.plist */,
+			);
+			path = ProgrammaticAutoLayoutMiniLessonUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C3EF60DB1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C3EF61071C77B680006EF320 /* Build configuration list for PBXNativeTarget "ProgrammaticAutoLayoutMiniLesson" */;
+			buildPhases = (
+				C3EF60D81C77B680006EF320 /* Sources */,
+				C3EF60D91C77B680006EF320 /* Frameworks */,
+				C3EF60DA1C77B680006EF320 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ProgrammaticAutoLayoutMiniLesson;
+			productName = ProgrammaticAutoLayoutMiniLesson;
+			productReference = C3EF60DC1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C3EF60F21C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C3EF610A1C77B680006EF320 /* Build configuration list for PBXNativeTarget "ProgrammaticAutoLayoutMiniLessonTests" */;
+			buildPhases = (
+				C3EF60EF1C77B680006EF320 /* Sources */,
+				C3EF60F01C77B680006EF320 /* Frameworks */,
+				C3EF60F11C77B680006EF320 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C3EF60F51C77B680006EF320 /* PBXTargetDependency */,
+			);
+			name = ProgrammaticAutoLayoutMiniLessonTests;
+			productName = ProgrammaticAutoLayoutMiniLessonTests;
+			productReference = C3EF60F31C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C3EF60FD1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C3EF610D1C77B680006EF320 /* Build configuration list for PBXNativeTarget "ProgrammaticAutoLayoutMiniLessonUITests" */;
+			buildPhases = (
+				C3EF60FA1C77B680006EF320 /* Sources */,
+				C3EF60FB1C77B680006EF320 /* Frameworks */,
+				C3EF60FC1C77B680006EF320 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C3EF61001C77B680006EF320 /* PBXTargetDependency */,
+			);
+			name = ProgrammaticAutoLayoutMiniLessonUITests;
+			productName = ProgrammaticAutoLayoutMiniLessonUITests;
+			productReference = C3EF60FE1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C3EF60D41C77B680006EF320 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0720;
+				LastUpgradeCheck = 0720;
+				ORGANIZATIONNAME = Vints;
+				TargetAttributes = {
+					C3EF60DB1C77B680006EF320 = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+					};
+					C3EF60F21C77B680006EF320 = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+						TestTargetID = C3EF60DB1C77B680006EF320;
+					};
+					C3EF60FD1C77B680006EF320 = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+						TestTargetID = C3EF60DB1C77B680006EF320;
+					};
+				};
+			};
+			buildConfigurationList = C3EF60D71C77B680006EF320 /* Build configuration list for PBXProject "ProgrammaticAutoLayoutMiniLesson" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C3EF60D31C77B680006EF320;
+			productRefGroup = C3EF60DD1C77B680006EF320 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C3EF60DB1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson */,
+				C3EF60F21C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonTests */,
+				C3EF60FD1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C3EF60DA1C77B680006EF320 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C3EF60ED1C77B680006EF320 /* LaunchScreen.storyboard in Resources */,
+				C3EF60EA1C77B680006EF320 /* Assets.xcassets in Resources */,
+				C3EF60E51C77B680006EF320 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3EF60F11C77B680006EF320 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3EF60FC1C77B680006EF320 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C3EF60D81C77B680006EF320 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C3EF60E21C77B680006EF320 /* ViewController.swift in Sources */,
+				C3EF60E01C77B680006EF320 /* AppDelegate.swift in Sources */,
+				C3EF60E81C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson.xcdatamodeld in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3EF60EF1C77B680006EF320 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C3EF60F81C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3EF60FA1C77B680006EF320 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C3EF61031C77B680006EF320 /* ProgrammaticAutoLayoutMiniLessonUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C3EF60F51C77B680006EF320 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C3EF60DB1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson */;
+			targetProxy = C3EF60F41C77B680006EF320 /* PBXContainerItemProxy */;
+		};
+		C3EF61001C77B680006EF320 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C3EF60DB1C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson */;
+			targetProxy = C3EF60FF1C77B680006EF320 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		C3EF60E31C77B680006EF320 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C3EF60E41C77B680006EF320 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C3EF60EB1C77B680006EF320 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C3EF60EC1C77B680006EF320 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C3EF61051C77B680006EF320 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C3EF61061C77B680006EF320 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C3EF61081C77B680006EF320 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = ProgrammaticAutoLayoutMiniLesson/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.ProgrammaticAutoLayoutMiniLesson";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C3EF61091C77B680006EF320 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = ProgrammaticAutoLayoutMiniLesson/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.ProgrammaticAutoLayoutMiniLesson";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		C3EF610B1C77B680006EF320 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = ProgrammaticAutoLayoutMiniLessonTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.ProgrammaticAutoLayoutMiniLessonTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ProgrammaticAutoLayoutMiniLesson.app/ProgrammaticAutoLayoutMiniLesson";
+			};
+			name = Debug;
+		};
+		C3EF610C1C77B680006EF320 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = ProgrammaticAutoLayoutMiniLessonTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.ProgrammaticAutoLayoutMiniLessonTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ProgrammaticAutoLayoutMiniLesson.app/ProgrammaticAutoLayoutMiniLesson";
+			};
+			name = Release;
+		};
+		C3EF610E1C77B680006EF320 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = ProgrammaticAutoLayoutMiniLessonUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.ProgrammaticAutoLayoutMiniLessonUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = ProgrammaticAutoLayoutMiniLesson;
+				USES_XCTRUNNER = YES;
+			};
+			name = Debug;
+		};
+		C3EF610F1C77B680006EF320 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = ProgrammaticAutoLayoutMiniLessonUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.ProgrammaticAutoLayoutMiniLessonUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = ProgrammaticAutoLayoutMiniLesson;
+				USES_XCTRUNNER = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C3EF60D71C77B680006EF320 /* Build configuration list for PBXProject "ProgrammaticAutoLayoutMiniLesson" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3EF61051C77B680006EF320 /* Debug */,
+				C3EF61061C77B680006EF320 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C3EF61071C77B680006EF320 /* Build configuration list for PBXNativeTarget "ProgrammaticAutoLayoutMiniLesson" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3EF61081C77B680006EF320 /* Debug */,
+				C3EF61091C77B680006EF320 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+		C3EF610A1C77B680006EF320 /* Build configuration list for PBXNativeTarget "ProgrammaticAutoLayoutMiniLessonTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3EF610B1C77B680006EF320 /* Debug */,
+				C3EF610C1C77B680006EF320 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+		C3EF610D1C77B680006EF320 /* Build configuration list for PBXNativeTarget "ProgrammaticAutoLayoutMiniLessonUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3EF610E1C77B680006EF320 /* Debug */,
+				C3EF610F1C77B680006EF320 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C3EF60E61C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C3EF60E71C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson.xcdatamodel */,
+			);
+			currentVersion = C3EF60E71C77B680006EF320 /* ProgrammaticAutoLayoutMiniLesson.xcdatamodel */;
+			path = ProgrammaticAutoLayoutMiniLesson.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = C3EF60D41C77B680006EF320 /* Project object */;
+}
