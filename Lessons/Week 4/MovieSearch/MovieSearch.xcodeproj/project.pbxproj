@@ -1,0 +1,527 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C35E87F41C7E50900094B1EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E87F31C7E50900094B1EE /* AppDelegate.swift */; };
+		C35E87F61C7E50900094B1EE /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E87F51C7E50900094B1EE /* ViewController.swift */; };
+		C35E87F91C7E50900094B1EE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C35E87F71C7E50900094B1EE /* Main.storyboard */; };
+		C35E87FC1C7E50900094B1EE /* MovieSearch.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C35E87FA1C7E50900094B1EE /* MovieSearch.xcdatamodeld */; };
+		C35E87FE1C7E50900094B1EE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C35E87FD1C7E50900094B1EE /* Assets.xcassets */; };
+		C35E88011C7E50900094B1EE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C35E87FF1C7E50900094B1EE /* LaunchScreen.storyboard */; };
+		C35E880C1C7E50900094B1EE /* MovieSearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E880B1C7E50900094B1EE /* MovieSearchTests.swift */; };
+		C35E88171C7E50900094B1EE /* MovieSearchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E88161C7E50900094B1EE /* MovieSearchUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C35E88081C7E50900094B1EE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C35E87E81C7E508F0094B1EE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C35E87EF1C7E508F0094B1EE;
+			remoteInfo = MovieSearch;
+		};
+		C35E88131C7E50900094B1EE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C35E87E81C7E508F0094B1EE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C35E87EF1C7E508F0094B1EE;
+			remoteInfo = MovieSearch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C35E87F01C7E50900094B1EE /* MovieSearch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MovieSearch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C35E87F31C7E50900094B1EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C35E87F51C7E50900094B1EE /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C35E87F81C7E50900094B1EE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C35E87FB1C7E50900094B1EE /* MovieSearch.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = MovieSearch.xcdatamodel; sourceTree = "<group>"; };
+		C35E87FD1C7E50900094B1EE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C35E88001C7E50900094B1EE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C35E88021C7E50900094B1EE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C35E88071C7E50900094B1EE /* MovieSearchTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MovieSearchTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C35E880B1C7E50900094B1EE /* MovieSearchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieSearchTests.swift; sourceTree = "<group>"; };
+		C35E880D1C7E50900094B1EE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C35E88121C7E50900094B1EE /* MovieSearchUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MovieSearchUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C35E88161C7E50900094B1EE /* MovieSearchUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieSearchUITests.swift; sourceTree = "<group>"; };
+		C35E88181C7E50900094B1EE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C35E87ED1C7E508F0094B1EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C35E88041C7E50900094B1EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C35E880F1C7E50900094B1EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C35E87E71C7E508F0094B1EE = {
+			isa = PBXGroup;
+			children = (
+				C35E87F21C7E50900094B1EE /* MovieSearch */,
+				C35E880A1C7E50900094B1EE /* MovieSearchTests */,
+				C35E88151C7E50900094B1EE /* MovieSearchUITests */,
+				C35E87F11C7E50900094B1EE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C35E87F11C7E50900094B1EE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C35E87F01C7E50900094B1EE /* MovieSearch.app */,
+				C35E88071C7E50900094B1EE /* MovieSearchTests.xctest */,
+				C35E88121C7E50900094B1EE /* MovieSearchUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C35E87F21C7E50900094B1EE /* MovieSearch */ = {
+			isa = PBXGroup;
+			children = (
+				C35E87F31C7E50900094B1EE /* AppDelegate.swift */,
+				C35E87F51C7E50900094B1EE /* ViewController.swift */,
+				C35E87F71C7E50900094B1EE /* Main.storyboard */,
+				C35E87FD1C7E50900094B1EE /* Assets.xcassets */,
+				C35E87FF1C7E50900094B1EE /* LaunchScreen.storyboard */,
+				C35E88021C7E50900094B1EE /* Info.plist */,
+				C35E87FA1C7E50900094B1EE /* MovieSearch.xcdatamodeld */,
+			);
+			path = MovieSearch;
+			sourceTree = "<group>";
+		};
+		C35E880A1C7E50900094B1EE /* MovieSearchTests */ = {
+			isa = PBXGroup;
+			children = (
+				C35E880B1C7E50900094B1EE /* MovieSearchTests.swift */,
+				C35E880D1C7E50900094B1EE /* Info.plist */,
+			);
+			path = MovieSearchTests;
+			sourceTree = "<group>";
+		};
+		C35E88151C7E50900094B1EE /* MovieSearchUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C35E88161C7E50900094B1EE /* MovieSearchUITests.swift */,
+				C35E88181C7E50900094B1EE /* Info.plist */,
+			);
+			path = MovieSearchUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C35E87EF1C7E508F0094B1EE /* MovieSearch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C35E881B1C7E50900094B1EE /* Build configuration list for PBXNativeTarget "MovieSearch" */;
+			buildPhases = (
+				C35E87EC1C7E508F0094B1EE /* Sources */,
+				C35E87ED1C7E508F0094B1EE /* Frameworks */,
+				C35E87EE1C7E508F0094B1EE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MovieSearch;
+			productName = MovieSearch;
+			productReference = C35E87F01C7E50900094B1EE /* MovieSearch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C35E88061C7E50900094B1EE /* MovieSearchTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C35E881E1C7E50900094B1EE /* Build configuration list for PBXNativeTarget "MovieSearchTests" */;
+			buildPhases = (
+				C35E88031C7E50900094B1EE /* Sources */,
+				C35E88041C7E50900094B1EE /* Frameworks */,
+				C35E88051C7E50900094B1EE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C35E88091C7E50900094B1EE /* PBXTargetDependency */,
+			);
+			name = MovieSearchTests;
+			productName = MovieSearchTests;
+			productReference = C35E88071C7E50900094B1EE /* MovieSearchTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C35E88111C7E50900094B1EE /* MovieSearchUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C35E88211C7E50900094B1EE /* Build configuration list for PBXNativeTarget "MovieSearchUITests" */;
+			buildPhases = (
+				C35E880E1C7E50900094B1EE /* Sources */,
+				C35E880F1C7E50900094B1EE /* Frameworks */,
+				C35E88101C7E50900094B1EE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C35E88141C7E50900094B1EE /* PBXTargetDependency */,
+			);
+			name = MovieSearchUITests;
+			productName = MovieSearchUITests;
+			productReference = C35E88121C7E50900094B1EE /* MovieSearchUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C35E87E81C7E508F0094B1EE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0720;
+				LastUpgradeCheck = 0720;
+				ORGANIZATIONNAME = Vints;
+				TargetAttributes = {
+					C35E87EF1C7E508F0094B1EE = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+					};
+					C35E88061C7E50900094B1EE = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+						TestTargetID = C35E87EF1C7E508F0094B1EE;
+					};
+					C35E88111C7E50900094B1EE = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+						TestTargetID = C35E87EF1C7E508F0094B1EE;
+					};
+				};
+			};
+			buildConfigurationList = C35E87EB1C7E508F0094B1EE /* Build configuration list for PBXProject "MovieSearch" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C35E87E71C7E508F0094B1EE;
+			productRefGroup = C35E87F11C7E50900094B1EE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C35E87EF1C7E508F0094B1EE /* MovieSearch */,
+				C35E88061C7E50900094B1EE /* MovieSearchTests */,
+				C35E88111C7E50900094B1EE /* MovieSearchUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C35E87EE1C7E508F0094B1EE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C35E88011C7E50900094B1EE /* LaunchScreen.storyboard in Resources */,
+				C35E87FE1C7E50900094B1EE /* Assets.xcassets in Resources */,
+				C35E87F91C7E50900094B1EE /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C35E88051C7E50900094B1EE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C35E88101C7E50900094B1EE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C35E87EC1C7E508F0094B1EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C35E87F61C7E50900094B1EE /* ViewController.swift in Sources */,
+				C35E87FC1C7E50900094B1EE /* MovieSearch.xcdatamodeld in Sources */,
+				C35E87F41C7E50900094B1EE /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C35E88031C7E50900094B1EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C35E880C1C7E50900094B1EE /* MovieSearchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C35E880E1C7E50900094B1EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C35E88171C7E50900094B1EE /* MovieSearchUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C35E88091C7E50900094B1EE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C35E87EF1C7E508F0094B1EE /* MovieSearch */;
+			targetProxy = C35E88081C7E50900094B1EE /* PBXContainerItemProxy */;
+		};
+		C35E88141C7E50900094B1EE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C35E87EF1C7E508F0094B1EE /* MovieSearch */;
+			targetProxy = C35E88131C7E50900094B1EE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		C35E87F71C7E50900094B1EE /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C35E87F81C7E50900094B1EE /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C35E87FF1C7E50900094B1EE /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C35E88001C7E50900094B1EE /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C35E88191C7E50900094B1EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C35E881A1C7E50900094B1EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C35E881C1C7E50900094B1EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = MovieSearch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.MovieSearch";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C35E881D1C7E50900094B1EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = MovieSearch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.MovieSearch";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		C35E881F1C7E50900094B1EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = MovieSearchTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.MovieSearchTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MovieSearch.app/MovieSearch";
+			};
+			name = Debug;
+		};
+		C35E88201C7E50900094B1EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = MovieSearchTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.MovieSearchTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MovieSearch.app/MovieSearch";
+			};
+			name = Release;
+		};
+		C35E88221C7E50900094B1EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = MovieSearchUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.MovieSearchUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = MovieSearch;
+				USES_XCTRUNNER = YES;
+			};
+			name = Debug;
+		};
+		C35E88231C7E50900094B1EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = MovieSearchUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.MovieSearchUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = MovieSearch;
+				USES_XCTRUNNER = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C35E87EB1C7E508F0094B1EE /* Build configuration list for PBXProject "MovieSearch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C35E88191C7E50900094B1EE /* Debug */,
+				C35E881A1C7E50900094B1EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C35E881B1C7E50900094B1EE /* Build configuration list for PBXNativeTarget "MovieSearch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C35E881C1C7E50900094B1EE /* Debug */,
+				C35E881D1C7E50900094B1EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+		C35E881E1C7E50900094B1EE /* Build configuration list for PBXNativeTarget "MovieSearchTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C35E881F1C7E50900094B1EE /* Debug */,
+				C35E88201C7E50900094B1EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+		C35E88211C7E50900094B1EE /* Build configuration list for PBXNativeTarget "MovieSearchUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C35E88221C7E50900094B1EE /* Debug */,
+				C35E88231C7E50900094B1EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C35E87FA1C7E50900094B1EE /* MovieSearch.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C35E87FB1C7E50900094B1EE /* MovieSearch.xcdatamodel */,
+			);
+			currentVersion = C35E87FB1C7E50900094B1EE /* MovieSearch.xcdatamodel */;
+			path = MovieSearch.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = C35E87E81C7E508F0094B1EE /* Project object */;
+}
