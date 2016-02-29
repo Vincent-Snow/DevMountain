@@ -1,0 +1,527 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C34E77A81C84CE8A008F5E7C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34E77A71C84CE8A008F5E7C /* AppDelegate.swift */; };
+		C34E77AA1C84CE8A008F5E7C /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34E77A91C84CE8A008F5E7C /* ViewController.swift */; };
+		C34E77AD1C84CE8A008F5E7C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34E77AB1C84CE8A008F5E7C /* Main.storyboard */; };
+		C34E77B01C84CE8A008F5E7C /* Kindling.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C34E77AE1C84CE8A008F5E7C /* Kindling.xcdatamodeld */; };
+		C34E77B21C84CE8A008F5E7C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C34E77B11C84CE8A008F5E7C /* Assets.xcassets */; };
+		C34E77B51C84CE8A008F5E7C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34E77B31C84CE8A008F5E7C /* LaunchScreen.storyboard */; };
+		C34E77C01C84CE8B008F5E7C /* KindlingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34E77BF1C84CE8B008F5E7C /* KindlingTests.swift */; };
+		C34E77CB1C84CE8B008F5E7C /* KindlingUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34E77CA1C84CE8B008F5E7C /* KindlingUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C34E77BC1C84CE8B008F5E7C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C34E779C1C84CE8A008F5E7C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C34E77A31C84CE8A008F5E7C;
+			remoteInfo = Kindling;
+		};
+		C34E77C71C84CE8B008F5E7C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C34E779C1C84CE8A008F5E7C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C34E77A31C84CE8A008F5E7C;
+			remoteInfo = Kindling;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C34E77A41C84CE8A008F5E7C /* Kindling.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kindling.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C34E77A71C84CE8A008F5E7C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C34E77A91C84CE8A008F5E7C /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C34E77AC1C84CE8A008F5E7C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C34E77AF1C84CE8A008F5E7C /* Kindling.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Kindling.xcdatamodel; sourceTree = "<group>"; };
+		C34E77B11C84CE8A008F5E7C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C34E77B41C84CE8A008F5E7C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C34E77B61C84CE8A008F5E7C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C34E77BB1C84CE8B008F5E7C /* KindlingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KindlingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C34E77BF1C84CE8B008F5E7C /* KindlingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KindlingTests.swift; sourceTree = "<group>"; };
+		C34E77C11C84CE8B008F5E7C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C34E77C61C84CE8B008F5E7C /* KindlingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KindlingUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C34E77CA1C84CE8B008F5E7C /* KindlingUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KindlingUITests.swift; sourceTree = "<group>"; };
+		C34E77CC1C84CE8B008F5E7C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C34E77A11C84CE8A008F5E7C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C34E77B81C84CE8B008F5E7C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C34E77C31C84CE8B008F5E7C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C34E779B1C84CE8A008F5E7C = {
+			isa = PBXGroup;
+			children = (
+				C34E77A61C84CE8A008F5E7C /* Kindling */,
+				C34E77BE1C84CE8B008F5E7C /* KindlingTests */,
+				C34E77C91C84CE8B008F5E7C /* KindlingUITests */,
+				C34E77A51C84CE8A008F5E7C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C34E77A51C84CE8A008F5E7C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C34E77A41C84CE8A008F5E7C /* Kindling.app */,
+				C34E77BB1C84CE8B008F5E7C /* KindlingTests.xctest */,
+				C34E77C61C84CE8B008F5E7C /* KindlingUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C34E77A61C84CE8A008F5E7C /* Kindling */ = {
+			isa = PBXGroup;
+			children = (
+				C34E77A71C84CE8A008F5E7C /* AppDelegate.swift */,
+				C34E77A91C84CE8A008F5E7C /* ViewController.swift */,
+				C34E77AB1C84CE8A008F5E7C /* Main.storyboard */,
+				C34E77B11C84CE8A008F5E7C /* Assets.xcassets */,
+				C34E77B31C84CE8A008F5E7C /* LaunchScreen.storyboard */,
+				C34E77B61C84CE8A008F5E7C /* Info.plist */,
+				C34E77AE1C84CE8A008F5E7C /* Kindling.xcdatamodeld */,
+			);
+			path = Kindling;
+			sourceTree = "<group>";
+		};
+		C34E77BE1C84CE8B008F5E7C /* KindlingTests */ = {
+			isa = PBXGroup;
+			children = (
+				C34E77BF1C84CE8B008F5E7C /* KindlingTests.swift */,
+				C34E77C11C84CE8B008F5E7C /* Info.plist */,
+			);
+			path = KindlingTests;
+			sourceTree = "<group>";
+		};
+		C34E77C91C84CE8B008F5E7C /* KindlingUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C34E77CA1C84CE8B008F5E7C /* KindlingUITests.swift */,
+				C34E77CC1C84CE8B008F5E7C /* Info.plist */,
+			);
+			path = KindlingUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C34E77A31C84CE8A008F5E7C /* Kindling */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C34E77CF1C84CE8B008F5E7C /* Build configuration list for PBXNativeTarget "Kindling" */;
+			buildPhases = (
+				C34E77A01C84CE8A008F5E7C /* Sources */,
+				C34E77A11C84CE8A008F5E7C /* Frameworks */,
+				C34E77A21C84CE8A008F5E7C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Kindling;
+			productName = Kindling;
+			productReference = C34E77A41C84CE8A008F5E7C /* Kindling.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C34E77BA1C84CE8B008F5E7C /* KindlingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C34E77D21C84CE8B008F5E7C /* Build configuration list for PBXNativeTarget "KindlingTests" */;
+			buildPhases = (
+				C34E77B71C84CE8B008F5E7C /* Sources */,
+				C34E77B81C84CE8B008F5E7C /* Frameworks */,
+				C34E77B91C84CE8B008F5E7C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C34E77BD1C84CE8B008F5E7C /* PBXTargetDependency */,
+			);
+			name = KindlingTests;
+			productName = KindlingTests;
+			productReference = C34E77BB1C84CE8B008F5E7C /* KindlingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C34E77C51C84CE8B008F5E7C /* KindlingUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C34E77D51C84CE8B008F5E7C /* Build configuration list for PBXNativeTarget "KindlingUITests" */;
+			buildPhases = (
+				C34E77C21C84CE8B008F5E7C /* Sources */,
+				C34E77C31C84CE8B008F5E7C /* Frameworks */,
+				C34E77C41C84CE8B008F5E7C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C34E77C81C84CE8B008F5E7C /* PBXTargetDependency */,
+			);
+			name = KindlingUITests;
+			productName = KindlingUITests;
+			productReference = C34E77C61C84CE8B008F5E7C /* KindlingUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C34E779C1C84CE8A008F5E7C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0720;
+				LastUpgradeCheck = 0720;
+				ORGANIZATIONNAME = Vints;
+				TargetAttributes = {
+					C34E77A31C84CE8A008F5E7C = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+					};
+					C34E77BA1C84CE8B008F5E7C = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+						TestTargetID = C34E77A31C84CE8A008F5E7C;
+					};
+					C34E77C51C84CE8B008F5E7C = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+						TestTargetID = C34E77A31C84CE8A008F5E7C;
+					};
+				};
+			};
+			buildConfigurationList = C34E779F1C84CE8A008F5E7C /* Build configuration list for PBXProject "Kindling" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C34E779B1C84CE8A008F5E7C;
+			productRefGroup = C34E77A51C84CE8A008F5E7C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C34E77A31C84CE8A008F5E7C /* Kindling */,
+				C34E77BA1C84CE8B008F5E7C /* KindlingTests */,
+				C34E77C51C84CE8B008F5E7C /* KindlingUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C34E77A21C84CE8A008F5E7C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C34E77B51C84CE8A008F5E7C /* LaunchScreen.storyboard in Resources */,
+				C34E77B21C84CE8A008F5E7C /* Assets.xcassets in Resources */,
+				C34E77AD1C84CE8A008F5E7C /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C34E77B91C84CE8B008F5E7C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C34E77C41C84CE8B008F5E7C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C34E77A01C84CE8A008F5E7C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C34E77B01C84CE8A008F5E7C /* Kindling.xcdatamodeld in Sources */,
+				C34E77AA1C84CE8A008F5E7C /* ViewController.swift in Sources */,
+				C34E77A81C84CE8A008F5E7C /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C34E77B71C84CE8B008F5E7C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C34E77C01C84CE8B008F5E7C /* KindlingTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C34E77C21C84CE8B008F5E7C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C34E77CB1C84CE8B008F5E7C /* KindlingUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C34E77BD1C84CE8B008F5E7C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C34E77A31C84CE8A008F5E7C /* Kindling */;
+			targetProxy = C34E77BC1C84CE8B008F5E7C /* PBXContainerItemProxy */;
+		};
+		C34E77C81C84CE8B008F5E7C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C34E77A31C84CE8A008F5E7C /* Kindling */;
+			targetProxy = C34E77C71C84CE8B008F5E7C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		C34E77AB1C84CE8A008F5E7C /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C34E77AC1C84CE8A008F5E7C /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C34E77B31C84CE8A008F5E7C /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C34E77B41C84CE8A008F5E7C /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C34E77CD1C84CE8B008F5E7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C34E77CE1C84CE8B008F5E7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C34E77D01C84CE8B008F5E7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = Kindling/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.Kindling";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C34E77D11C84CE8B008F5E7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = Kindling/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.Kindling";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		C34E77D31C84CE8B008F5E7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = KindlingTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.KindlingTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kindling.app/Kindling";
+			};
+			name = Debug;
+		};
+		C34E77D41C84CE8B008F5E7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = KindlingTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.KindlingTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kindling.app/Kindling";
+			};
+			name = Release;
+		};
+		C34E77D61C84CE8B008F5E7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = KindlingUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.KindlingUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = Kindling;
+				USES_XCTRUNNER = YES;
+			};
+			name = Debug;
+		};
+		C34E77D71C84CE8B008F5E7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = KindlingUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.KindlingUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = Kindling;
+				USES_XCTRUNNER = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C34E779F1C84CE8A008F5E7C /* Build configuration list for PBXProject "Kindling" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C34E77CD1C84CE8B008F5E7C /* Debug */,
+				C34E77CE1C84CE8B008F5E7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C34E77CF1C84CE8B008F5E7C /* Build configuration list for PBXNativeTarget "Kindling" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C34E77D01C84CE8B008F5E7C /* Debug */,
+				C34E77D11C84CE8B008F5E7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+		C34E77D21C84CE8B008F5E7C /* Build configuration list for PBXNativeTarget "KindlingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C34E77D31C84CE8B008F5E7C /* Debug */,
+				C34E77D41C84CE8B008F5E7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+		C34E77D51C84CE8B008F5E7C /* Build configuration list for PBXNativeTarget "KindlingUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C34E77D61C84CE8B008F5E7C /* Debug */,
+				C34E77D71C84CE8B008F5E7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C34E77AE1C84CE8A008F5E7C /* Kindling.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C34E77AF1C84CE8A008F5E7C /* Kindling.xcdatamodel */,
+			);
+			currentVersion = C34E77AF1C84CE8A008F5E7C /* Kindling.xcdatamodel */;
+			path = Kindling.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = C34E779C1C84CE8A008F5E7C /* Project object */;
+}
