@@ -1,0 +1,325 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C34996961C88D099001AFCA4 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C34996951C88D099001AFCA4 /* main.m */; };
+		C34996991C88D099001AFCA4 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C34996981C88D099001AFCA4 /* AppDelegate.m */; };
+		C349969C1C88D099001AFCA4 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C349969B1C88D099001AFCA4 /* ViewController.m */; };
+		C349969F1C88D099001AFCA4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C349969D1C88D099001AFCA4 /* Main.storyboard */; };
+		C34996A21C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C34996A01C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodeld */; };
+		C34996A41C88D099001AFCA4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C34996A31C88D099001AFCA4 /* Assets.xcassets */; };
+		C34996A71C88D099001AFCA4 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34996A51C88D099001AFCA4 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C34996911C88D099001AFCA4 /* ObjectiveCPractice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ObjectiveCPractice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C34996951C88D099001AFCA4 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		C34996971C88D099001AFCA4 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		C34996981C88D099001AFCA4 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		C349969A1C88D099001AFCA4 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		C349969B1C88D099001AFCA4 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		C349969E1C88D099001AFCA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C34996A11C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ObjectiveCPractice.xcdatamodel; sourceTree = "<group>"; };
+		C34996A31C88D099001AFCA4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C34996A61C88D099001AFCA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C34996A81C88D099001AFCA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C349968E1C88D099001AFCA4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C34996881C88D099001AFCA4 = {
+			isa = PBXGroup;
+			children = (
+				C34996931C88D099001AFCA4 /* ObjectiveCPractice */,
+				C34996921C88D099001AFCA4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C34996921C88D099001AFCA4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C34996911C88D099001AFCA4 /* ObjectiveCPractice.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C34996931C88D099001AFCA4 /* ObjectiveCPractice */ = {
+			isa = PBXGroup;
+			children = (
+				C34996971C88D099001AFCA4 /* AppDelegate.h */,
+				C34996981C88D099001AFCA4 /* AppDelegate.m */,
+				C349969A1C88D099001AFCA4 /* ViewController.h */,
+				C349969B1C88D099001AFCA4 /* ViewController.m */,
+				C349969D1C88D099001AFCA4 /* Main.storyboard */,
+				C34996A31C88D099001AFCA4 /* Assets.xcassets */,
+				C34996A51C88D099001AFCA4 /* LaunchScreen.storyboard */,
+				C34996A81C88D099001AFCA4 /* Info.plist */,
+				C34996A01C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodeld */,
+				C34996941C88D099001AFCA4 /* Supporting Files */,
+			);
+			path = ObjectiveCPractice;
+			sourceTree = "<group>";
+		};
+		C34996941C88D099001AFCA4 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				C34996951C88D099001AFCA4 /* main.m */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C34996901C88D099001AFCA4 /* ObjectiveCPractice */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C34996AB1C88D099001AFCA4 /* Build configuration list for PBXNativeTarget "ObjectiveCPractice" */;
+			buildPhases = (
+				C349968D1C88D099001AFCA4 /* Sources */,
+				C349968E1C88D099001AFCA4 /* Frameworks */,
+				C349968F1C88D099001AFCA4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ObjectiveCPractice;
+			productName = ObjectiveCPractice;
+			productReference = C34996911C88D099001AFCA4 /* ObjectiveCPractice.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C34996891C88D099001AFCA4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0720;
+				ORGANIZATIONNAME = Vints;
+				TargetAttributes = {
+					C34996901C88D099001AFCA4 = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+					};
+				};
+			};
+			buildConfigurationList = C349968C1C88D099001AFCA4 /* Build configuration list for PBXProject "ObjectiveCPractice" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C34996881C88D099001AFCA4;
+			productRefGroup = C34996921C88D099001AFCA4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C34996901C88D099001AFCA4 /* ObjectiveCPractice */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C349968F1C88D099001AFCA4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C34996A71C88D099001AFCA4 /* LaunchScreen.storyboard in Resources */,
+				C34996A41C88D099001AFCA4 /* Assets.xcassets in Resources */,
+				C349969F1C88D099001AFCA4 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C349968D1C88D099001AFCA4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C34996A21C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodeld in Sources */,
+				C349969C1C88D099001AFCA4 /* ViewController.m in Sources */,
+				C34996991C88D099001AFCA4 /* AppDelegate.m in Sources */,
+				C34996961C88D099001AFCA4 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		C349969D1C88D099001AFCA4 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C349969E1C88D099001AFCA4 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C34996A51C88D099001AFCA4 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C34996A61C88D099001AFCA4 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C34996A91C88D099001AFCA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C34996AA1C88D099001AFCA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C34996AC1C88D099001AFCA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = ObjectiveCPractice/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.ObjectiveCPractice";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C34996AD1C88D099001AFCA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = ObjectiveCPractice/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.ObjectiveCPractice";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C349968C1C88D099001AFCA4 /* Build configuration list for PBXProject "ObjectiveCPractice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C34996A91C88D099001AFCA4 /* Debug */,
+				C34996AA1C88D099001AFCA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C34996AB1C88D099001AFCA4 /* Build configuration list for PBXNativeTarget "ObjectiveCPractice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C34996AC1C88D099001AFCA4 /* Debug */,
+				C34996AD1C88D099001AFCA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C34996A01C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C34996A11C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodel */,
+			);
+			currentVersion = C34996A11C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodel */;
+			path = ObjectiveCPractice.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = C34996891C88D099001AFCA4 /* Project object */;
+}
