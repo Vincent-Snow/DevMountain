@@ -1,0 +1,311 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C34997351C8D4698001AFCA4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34997341C8D4698001AFCA4 /* AppDelegate.swift */; };
+		C34997371C8D4698001AFCA4 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34997361C8D4698001AFCA4 /* ViewController.swift */; };
+		C349973A1C8D4698001AFCA4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34997381C8D4698001AFCA4 /* Main.storyboard */; };
+		C349973D1C8D4698001AFCA4 /* iMessage.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C349973B1C8D4698001AFCA4 /* iMessage.xcdatamodeld */; };
+		C349973F1C8D4698001AFCA4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C349973E1C8D4698001AFCA4 /* Assets.xcassets */; };
+		C34997421C8D4698001AFCA4 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34997401C8D4698001AFCA4 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C34997311C8D4698001AFCA4 /* iMessage.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iMessage.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C34997341C8D4698001AFCA4 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C34997361C8D4698001AFCA4 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C34997391C8D4698001AFCA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C349973C1C8D4698001AFCA4 /* iMessage.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = iMessage.xcdatamodel; sourceTree = "<group>"; };
+		C349973E1C8D4698001AFCA4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C34997411C8D4698001AFCA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C34997431C8D4698001AFCA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C349972E1C8D4698001AFCA4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C34997281C8D4698001AFCA4 = {
+			isa = PBXGroup;
+			children = (
+				C34997331C8D4698001AFCA4 /* iMessage */,
+				C34997321C8D4698001AFCA4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C34997321C8D4698001AFCA4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C34997311C8D4698001AFCA4 /* iMessage.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C34997331C8D4698001AFCA4 /* iMessage */ = {
+			isa = PBXGroup;
+			children = (
+				C34997341C8D4698001AFCA4 /* AppDelegate.swift */,
+				C34997361C8D4698001AFCA4 /* ViewController.swift */,
+				C34997381C8D4698001AFCA4 /* Main.storyboard */,
+				C349973E1C8D4698001AFCA4 /* Assets.xcassets */,
+				C34997401C8D4698001AFCA4 /* LaunchScreen.storyboard */,
+				C34997431C8D4698001AFCA4 /* Info.plist */,
+				C349973B1C8D4698001AFCA4 /* iMessage.xcdatamodeld */,
+			);
+			path = iMessage;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C34997301C8D4698001AFCA4 /* iMessage */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C34997461C8D4698001AFCA4 /* Build configuration list for PBXNativeTarget "iMessage" */;
+			buildPhases = (
+				C349972D1C8D4698001AFCA4 /* Sources */,
+				C349972E1C8D4698001AFCA4 /* Frameworks */,
+				C349972F1C8D4698001AFCA4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iMessage;
+			productName = iMessage;
+			productReference = C34997311C8D4698001AFCA4 /* iMessage.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C34997291C8D4698001AFCA4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0720;
+				LastUpgradeCheck = 0720;
+				ORGANIZATIONNAME = Vints;
+				TargetAttributes = {
+					C34997301C8D4698001AFCA4 = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+					};
+				};
+			};
+			buildConfigurationList = C349972C1C8D4698001AFCA4 /* Build configuration list for PBXProject "iMessage" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C34997281C8D4698001AFCA4;
+			productRefGroup = C34997321C8D4698001AFCA4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C34997301C8D4698001AFCA4 /* iMessage */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C349972F1C8D4698001AFCA4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C34997421C8D4698001AFCA4 /* LaunchScreen.storyboard in Resources */,
+				C349973F1C8D4698001AFCA4 /* Assets.xcassets in Resources */,
+				C349973A1C8D4698001AFCA4 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C349972D1C8D4698001AFCA4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C349973D1C8D4698001AFCA4 /* iMessage.xcdatamodeld in Sources */,
+				C34997371C8D4698001AFCA4 /* ViewController.swift in Sources */,
+				C34997351C8D4698001AFCA4 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		C34997381C8D4698001AFCA4 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C34997391C8D4698001AFCA4 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C34997401C8D4698001AFCA4 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C34997411C8D4698001AFCA4 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C34997441C8D4698001AFCA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C34997451C8D4698001AFCA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C34997471C8D4698001AFCA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = iMessage/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.iMessage";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C34997481C8D4698001AFCA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = iMessage/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.iMessage";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C349972C1C8D4698001AFCA4 /* Build configuration list for PBXProject "iMessage" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C34997441C8D4698001AFCA4 /* Debug */,
+				C34997451C8D4698001AFCA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C34997461C8D4698001AFCA4 /* Build configuration list for PBXNativeTarget "iMessage" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C34997471C8D4698001AFCA4 /* Debug */,
+				C34997481C8D4698001AFCA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C349973B1C8D4698001AFCA4 /* iMessage.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C349973C1C8D4698001AFCA4 /* iMessage.xcdatamodel */,
+			);
+			currentVersion = C349973C1C8D4698001AFCA4 /* iMessage.xcdatamodel */;
+			path = iMessage.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = C34997291C8D4698001AFCA4 /* Project object */;
+}
