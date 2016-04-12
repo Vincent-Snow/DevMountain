@@ -3,12 +3,13 @@
     <dependencies>
         <deployment identifier="iOS"/>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="10085"/>
+        <capability name="Constraints with non-1.0 multipliers" minToolsVersion="5.1"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
+        <!--Timer View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Timer" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="TimerViewController" customModule="Timer" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
                         <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
                         <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
@@ -28,6 +29,9 @@
                                                 <subviews>
                                                     <pickerView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dYb-MM-x7s">
                                                         <rect key="frame" x="0.0" y="0.0" width="80" height="122"/>
+                                                        <accessibility key="accessibilityConfiguration">
+                                                            <accessibilityTraits key="traits" playsSound="YES"/>
+                                                        </accessibility>
                                                     </pickerView>
                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hours" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4mz-iy-bT6">
                                                         <rect key="frame" x="80" y="0.0" width="80" height="122"/>
@@ -37,6 +41,9 @@
                                                     </label>
                                                     <pickerView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="bN6-kX-eEJ">
                                                         <rect key="frame" x="160" y="0.0" width="80" height="122"/>
+                                                        <accessibility key="accessibilityConfiguration">
+                                                            <accessibilityTraits key="traits" playsSound="YES"/>
+                                                        </accessibility>
                                                     </pickerView>
                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" placeholderIntrinsicWidth="50" placeholderIntrinsicHeight="122" text="Minutes" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tiA-fY-ie3">
                                                         <rect key="frame" x="240" y="0.0" width="80" height="122"/>
@@ -126,15 +133,24 @@
                     </view>
                     <navigationItem key="navigationItem" id="mkM-fF-WKR"/>
                     <simulatedScreenMetrics key="simulatedDestinationMetrics"/>
+                    <connections>
+                        <outlet property="hoursLabel" destination="4mz-iy-bT6" id="zYc-7H-ZOh"/>
+                        <outlet property="hoursPicker" destination="dYb-MM-x7s" id="GtN-bS-Drp"/>
+                        <outlet property="minutesLabel" destination="tiA-fY-ie3" id="GfO-jh-jIv"/>
+                        <outlet property="minutesPicker" destination="bN6-kX-eEJ" id="fEU-2f-vzk"/>
+                        <outlet property="pauseButton" destination="emY-hG-aIs" id="DN9-DT-Zom"/>
+                        <outlet property="startCancelButton" destination="AUp-jb-CZN" id="naR-ZD-yGS"/>
+                        <outlet property="timerLabel" destination="itT-Nm-wY4" id="yLg-Xp-DyE"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="1823" y="334"/>
         </scene>
-        <!--View Controller-->
+        <!--Alarm View Controller-->
         <scene sceneID="v7x-At-zTS">
             <objects>
-                <viewController id="8Mq-rr-AKt" sceneMemberID="viewController">
+                <viewController id="8Mq-rr-AKt" customClass="AlarmViewController" customModule="Timer" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
                         <viewControllerLayoutGuide type="top" id="rMh-Hq-Zz6"/>
                         <viewControllerLayoutGuide type="bottom" id="W3t-Qj-2LV"/>
@@ -142,10 +158,59 @@
                     <view key="view" contentMode="scaleToFill" id="KgP-yD-ZSD">
                         <rect key="frame" x="0.0" y="0.0" width="320" height="480"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Q2w-rj-auI">
+                                <rect key="frame" x="0.0" y="64" width="320" height="367"/>
+                                <subviews>
+                                    <datePicker contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" datePickerMode="dateAndTime" minuteInterval="1" translatesAutoresizingMaskIntoConstraints="NO" id="q79-Re-VAu">
+                                        <rect key="frame" x="0.0" y="0.0" width="320" height="184"/>
+                                        <date key="date" timeIntervalSinceReferenceDate="482190902.10863501">
+                                            <!--2016-04-12 21:55:02 +0000-->
+                                        </date>
+                                    </datePicker>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Your Alarm Is Set" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Yu4-lt-kJB">
+                                        <rect key="frame" x="0.0" y="184" width="320" height="61"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="dateLabel" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GMt-lf-MvQ">
+                                        <rect key="frame" x="0.0" y="245" width="320" height="61"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wc0-15-YgR">
+                                        <rect key="frame" x="0.0" y="306" width="320" height="61"/>
+                                        <state key="normal" title="set/Cancel Alarm Button"/>
+                                        <connections>
+                                            <action selector="setCancelAlarmButtonTapped:" destination="8Mq-rr-AKt" eventType="touchUpInside" id="70q-mi-GUg"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="Yu4-lt-kJB" firstAttribute="height" secondItem="q79-Re-VAu" secondAttribute="height" multiplier="1/3" id="lMm-Yo-e9f"/>
+                                    <constraint firstItem="wc0-15-YgR" firstAttribute="height" secondItem="Yu4-lt-kJB" secondAttribute="height" id="wX5-ZR-YcA"/>
+                                    <constraint firstItem="GMt-lf-MvQ" firstAttribute="height" secondItem="wc0-15-YgR" secondAttribute="height" id="xpp-GH-9YZ"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="W3t-Qj-2LV" firstAttribute="top" secondItem="Q2w-rj-auI" secondAttribute="bottom" id="2uc-u2-2lI"/>
+                            <constraint firstItem="Q2w-rj-auI" firstAttribute="top" secondItem="rMh-Hq-Zz6" secondAttribute="bottom" id="bWc-K4-48h"/>
+                            <constraint firstItem="Q2w-rj-auI" firstAttribute="leading" secondItem="KgP-yD-ZSD" secondAttribute="leading" id="wMZ-Wq-TxJ"/>
+                            <constraint firstAttribute="trailing" secondItem="Q2w-rj-auI" secondAttribute="trailing" id="wnA-Wd-ahe"/>
+                        </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="8yI-E1-lks"/>
                     <simulatedScreenMetrics key="simulatedDestinationMetrics"/>
+                    <connections>
+                        <outlet property="alarmDatePicker" destination="q79-Re-VAu" id="BAj-p7-i4J"/>
+                        <outlet property="alarmIsSetLabel" destination="Yu4-lt-kJB" id="LZq-fG-zHb"/>
+                        <outlet property="dateSetLabel" destination="GMt-lf-MvQ" id="fmH-UZ-DXm"/>
+                        <outlet property="setCancelAlarmButton" destination="wc0-15-YgR" id="DPm-Zq-xu1"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="QM0-cP-ylS" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>

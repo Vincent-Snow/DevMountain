@@ -10,8 +10,8 @@ import Foundation
 
 class Timer: NSObject {
     
-    static let secondTick: String = "NotificationSecondTick"
-    static let timerComplete: String = "NotifcicationTimerComplete"
+    static let secondTickNotification: String = "NotificationSecondTick"
+    static let timerCompleteNotification: String = "NotifcicationTimerComplete"
     
     private(set) var seconds = NSTimeInterval(0)
     private(set) var totalSeconds = NSTimeInterval(0)
