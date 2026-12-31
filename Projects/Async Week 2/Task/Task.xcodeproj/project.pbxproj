@@ -12,12 +12,13 @@
 		C3059FFC1CBF02A600A5804C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3059FFA1CBF02A600A5804C /* Main.storyboard */; };
 		C3059FFE1CBF02A600A5804C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3059FFD1CBF02A600A5804C /* Assets.xcassets */; };
 		C305A0011CBF02A600A5804C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3059FFF1CBF02A600A5804C /* LaunchScreen.storyboard */; };
-		C305A00B1CBF038F00A5804C /* TaskListTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C305A00A1CBF038F00A5804C /* TaskListTableViewController.swift */; };
-		C305A00D1CBF03E800A5804C /* TaskDetaillTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C305A00C1CBF03E800A5804C /* TaskDetaillTableViewController.swift */; };
+		C305A00D1CBF03E800A5804C /* TaskListTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C305A00C1CBF03E800A5804C /* TaskListTableViewController.swift */; };
 		C305A00F1CBF045900A5804C /* Task.swift in Sources */ = {isa = PBXBuildFile; fileRef = C305A00E1CBF045900A5804C /* Task.swift */; };
 		C3C5ED831CC07D54003B7BC6 /* TaskController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3C5ED821CC07D54003B7BC6 /* TaskController.swift */; };
 		C3C5ED861CC07E00003B7BC6 /* Model.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C3C5ED841CC07E00003B7BC6 /* Model.xcdatamodeld */; };
 		C3C5ED881CC0808C003B7BC6 /* Stack.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3C5ED871CC0808C003B7BC6 /* Stack.swift */; };
+		C3C5ED8A1CC09284003B7BC6 /* TaskDetailTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3C5ED891CC09284003B7BC6 /* TaskDetailTableViewController.swift */; };
+		C3C5ED8C1CC093C2003B7BC6 /* DateHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3C5ED8B1CC093C2003B7BC6 /* DateHelpers.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -28,12 +29,13 @@
 		C3059FFD1CBF02A600A5804C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C305A0001CBF02A600A5804C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C305A0021CBF02A600A5804C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		C305A00A1CBF038F00A5804C /* TaskListTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TaskListTableViewController.swift; sourceTree = "<group>"; };
-		C305A00C1CBF03E800A5804C /* TaskDetaillTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TaskDetaillTableViewController.swift; sourceTree = "<group>"; };
+		C305A00C1CBF03E800A5804C /* TaskListTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TaskListTableViewController.swift; sourceTree = "<group>"; };
 		C305A00E1CBF045900A5804C /* Task.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Task.swift; sourceTree = "<group>"; };
 		C3C5ED821CC07D54003B7BC6 /* TaskController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TaskController.swift; sourceTree = "<group>"; };
 		C3C5ED851CC07E00003B7BC6 /* Model.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Model.xcdatamodel; sourceTree = "<group>"; };
 		C3C5ED871CC0808C003B7BC6 /* Stack.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Stack.swift; sourceTree = "<group>"; };
+		C3C5ED891CC09284003B7BC6 /* TaskDetailTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TaskDetailTableViewController.swift; sourceTree = "<group>"; };
+		C3C5ED8B1CC093C2003B7BC6 /* DateHelpers.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DateHelpers.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -67,13 +69,14 @@
 			isa = PBXGroup;
 			children = (
 				C3C5ED841CC07E00003B7BC6 /* Model.xcdatamodeld */,
-				C305A00A1CBF038F00A5804C /* TaskListTableViewController.swift */,
 				C3059FF61CBF02A600A5804C /* AppDelegate.swift */,
 				C3059FF81CBF02A600A5804C /* ViewController.swift */,
 				C3059FFA1CBF02A600A5804C /* Main.storyboard */,
+				C3C5ED8B1CC093C2003B7BC6 /* DateHelpers.swift */,
+				C3C5ED891CC09284003B7BC6 /* TaskDetailTableViewController.swift */,
 				C305A00E1CBF045900A5804C /* Task.swift */,
 				C3C5ED821CC07D54003B7BC6 /* TaskController.swift */,
-				C305A00C1CBF03E800A5804C /* TaskDetaillTableViewController.swift */,
+				C305A00C1CBF03E800A5804C /* TaskListTableViewController.swift */,
 				C3C5ED871CC0808C003B7BC6 /* Stack.swift */,
 				C3059FFD1CBF02A600A5804C /* Assets.xcassets */,
 				C3059FFF1CBF02A600A5804C /* LaunchScreen.storyboard */,
@@ -153,14 +156,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C305A00D1CBF03E800A5804C /* TaskDetaillTableViewController.swift in Sources */,
-				C305A00B1CBF038F00A5804C /* TaskListTableViewController.swift in Sources */,
+				C305A00D1CBF03E800A5804C /* TaskListTableViewController.swift in Sources */,
 				C305A00F1CBF045900A5804C /* Task.swift in Sources */,
 				C3C5ED861CC07E00003B7BC6 /* Model.xcdatamodeld in Sources */,
+				C3C5ED8A1CC09284003B7BC6 /* TaskDetailTableViewController.swift in Sources */,
 				C3C5ED881CC0808C003B7BC6 /* Stack.swift in Sources */,
 				C3059FF91CBF02A600A5804C /* ViewController.swift in Sources */,
 				C3C5ED831CC07D54003B7BC6 /* TaskController.swift in Sources */,
 				C3059FF71CBF02A600A5804C /* AppDelegate.swift in Sources */,
+				C3C5ED8C1CC093C2003B7BC6 /* DateHelpers.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

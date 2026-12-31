@@ -15,6 +15,14 @@
 		C34E77B51C84CE8A008F5E7C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34E77B31C84CE8A008F5E7C /* LaunchScreen.storyboard */; };
 		C34E77C01C84CE8B008F5E7C /* KindlingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34E77BF1C84CE8B008F5E7C /* KindlingTests.swift */; };
 		C34E77CB1C84CE8B008F5E7C /* KindlingUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34E77CA1C84CE8B008F5E7C /* KindlingUITests.swift */; };
+		C34E77DA1C84CEF4008F5E7C /* Firebase.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C34E77D81C84CEC2008F5E7C /* Firebase.framework */; };
+		C34E77DB1C84CEF4008F5E7C /* Firebase.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = C34E77D81C84CEC2008F5E7C /* Firebase.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		C34E77DE1C84CF02008F5E7C /* libc++.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = C34E77DD1C84CF02008F5E7C /* libc++.tbd */; };
+		C34E77E01C84CF07008F5E7C /* libicucore.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = C34E77DF1C84CF07008F5E7C /* libicucore.tbd */; };
+		C34E77E21C84CF0D008F5E7C /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C34E77E11C84CF0D008F5E7C /* SystemConfiguration.framework */; };
+		C34E77E41C84CF12008F5E7C /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C34E77E31C84CF12008F5E7C /* CFNetwork.framework */; };
+		C34E77E61C84CF16008F5E7C /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C34E77E51C84CF16008F5E7C /* Security.framework */; };
+		C34E77E91C84D00F008F5E7C /* FirebaseController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34E77E81C84D00F008F5E7C /* FirebaseController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -34,6 +42,20 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		C34E77DC1C84CEF4008F5E7C /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				C34E77DB1C84CEF4008F5E7C /* Firebase.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		C34E77A41C84CE8A008F5E7C /* Kindling.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kindling.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C34E77A71C84CE8A008F5E7C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -49,6 +71,13 @@
 		C34E77C61C84CE8B008F5E7C /* KindlingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KindlingUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C34E77CA1C84CE8B008F5E7C /* KindlingUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KindlingUITests.swift; sourceTree = "<group>"; };
 		C34E77CC1C84CE8B008F5E7C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C34E77D81C84CEC2008F5E7C /* Firebase.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Firebase.framework; sourceTree = "<group>"; };
+		C34E77DD1C84CF02008F5E7C /* libc++.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libc++.tbd"; path = "usr/lib/libc++.tbd"; sourceTree = SDKROOT; };
+		C34E77DF1C84CF07008F5E7C /* libicucore.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libicucore.tbd; path = usr/lib/libicucore.tbd; sourceTree = SDKROOT; };
+		C34E77E11C84CF0D008F5E7C /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = System/Library/Frameworks/SystemConfiguration.framework; sourceTree = SDKROOT; };
+		C34E77E31C84CF12008F5E7C /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = System/Library/Frameworks/CFNetwork.framework; sourceTree = SDKROOT; };
+		C34E77E51C84CF16008F5E7C /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		C34E77E81C84D00F008F5E7C /* FirebaseController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FirebaseController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -56,6 +85,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C34E77E61C84CF16008F5E7C /* Security.framework in Frameworks */,
+				C34E77E41C84CF12008F5E7C /* CFNetwork.framework in Frameworks */,
+				C34E77E21C84CF0D008F5E7C /* SystemConfiguration.framework in Frameworks */,
+				C34E77E01C84CF07008F5E7C /* libicucore.tbd in Frameworks */,
+				C34E77DE1C84CF02008F5E7C /* libc++.tbd in Frameworks */,
+				C34E77DA1C84CEF4008F5E7C /* Firebase.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -79,6 +114,7 @@
 		C34E779B1C84CE8A008F5E7C = {
 			isa = PBXGroup;
 			children = (
+				C34E77E71C84CF1C008F5E7C /* Frameworks */,
 				C34E77A61C84CE8A008F5E7C /* Kindling */,
 				C34E77BE1C84CE8B008F5E7C /* KindlingTests */,
 				C34E77C91C84CE8B008F5E7C /* KindlingUITests */,
@@ -102,6 +138,7 @@
 				C34E77A71C84CE8A008F5E7C /* AppDelegate.swift */,
 				C34E77A91C84CE8A008F5E7C /* ViewController.swift */,
 				C34E77AB1C84CE8A008F5E7C /* Main.storyboard */,
+				C34E77E81C84D00F008F5E7C /* FirebaseController.swift */,
 				C34E77B11C84CE8A008F5E7C /* Assets.xcassets */,
 				C34E77B31C84CE8A008F5E7C /* LaunchScreen.storyboard */,
 				C34E77B61C84CE8A008F5E7C /* Info.plist */,
@@ -128,6 +165,19 @@
 			path = KindlingUITests;
 			sourceTree = "<group>";
 		};
+		C34E77E71C84CF1C008F5E7C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C34E77E51C84CF16008F5E7C /* Security.framework */,
+				C34E77E31C84CF12008F5E7C /* CFNetwork.framework */,
+				C34E77E11C84CF0D008F5E7C /* SystemConfiguration.framework */,
+				C34E77DF1C84CF07008F5E7C /* libicucore.tbd */,
+				C34E77DD1C84CF02008F5E7C /* libc++.tbd */,
+				C34E77D81C84CEC2008F5E7C /* Firebase.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -138,6 +188,7 @@
 				C34E77A01C84CE8A008F5E7C /* Sources */,
 				C34E77A11C84CE8A008F5E7C /* Frameworks */,
 				C34E77A21C84CE8A008F5E7C /* Resources */,
+				C34E77DC1C84CEF4008F5E7C /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -262,6 +313,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C34E77E91C84D00F008F5E7C /* FirebaseController.swift in Sources */,
 				C34E77B01C84CE8A008F5E7C /* Kindling.xcdatamodeld in Sources */,
 				C34E77AA1C84CE8A008F5E7C /* ViewController.swift in Sources */,
 				C34E77A81C84CE8A008F5E7C /* AppDelegate.swift in Sources */,
@@ -406,6 +458,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
 				INFOPLIST_FILE = Kindling/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.Kindling";
@@ -417,6 +473,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
 				INFOPLIST_FILE = Kindling/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.Kindling";

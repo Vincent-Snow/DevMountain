@@ -59,7 +59,8 @@ class EntryListTableViewController: UITableViewController {
     
     override func tableView(tableView: UITableView, commitEditingStyle editingStyle: UITableViewCellEditingStyle, forRowAtIndexPath indexPath: NSIndexPath) {
         if editingStyle == UITableViewCellEditingStyle.Delete {
-            EntryController.sharedinstance.entries.removeAtIndex(indexPath.row)
+            let entry = EntryController.sharedinstance.entries[indexPath.row]
+            EntryController.sharedinstance.removeEntry(entry)
             tableView.deleteRowsAtIndexPaths([indexPath], withRowAnimation: UITableViewRowAnimation.Automatic)
         }
     }

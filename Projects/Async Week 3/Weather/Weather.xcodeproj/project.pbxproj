@@ -7,21 +7,29 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		C38A10761CC6CAFF0013A508 /* ImageController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C38A10751CC6CAFF0013A508 /* ImageController.swift */; };
 		C3CC5CE11CC5BEF400C4FEE7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3CC5CE01CC5BEF400C4FEE7 /* AppDelegate.swift */; };
-		C3CC5CE31CC5BEF400C4FEE7 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3CC5CE21CC5BEF400C4FEE7 /* ViewController.swift */; };
+		C3CC5CE31CC5BEF400C4FEE7 /* WeatherViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3CC5CE21CC5BEF400C4FEE7 /* WeatherViewController.swift */; };
 		C3CC5CE61CC5BEF400C4FEE7 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3CC5CE41CC5BEF400C4FEE7 /* Main.storyboard */; };
 		C3CC5CE81CC5BEF400C4FEE7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3CC5CE71CC5BEF400C4FEE7 /* Assets.xcassets */; };
 		C3CC5CEB1CC5BEF400C4FEE7 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3CC5CE91CC5BEF400C4FEE7 /* LaunchScreen.storyboard */; };
+		C3CC5CF31CC5BFCF00C4FEE7 /* Weather.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3CC5CF21CC5BFCE00C4FEE7 /* Weather.swift */; };
+		C3CC5CF51CC5DD8C00C4FEE7 /* WeatherController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3CC5CF41CC5DD8C00C4FEE7 /* WeatherController.swift */; };
+		C3CC5CF71CC5DE1000C4FEE7 /* NetworkController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3CC5CF61CC5DE1000C4FEE7 /* NetworkController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		C38A10751CC6CAFF0013A508 /* ImageController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ImageController.swift; sourceTree = "<group>"; };
 		C3CC5CDD1CC5BEF400C4FEE7 /* Weather.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Weather.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C3CC5CE01CC5BEF400C4FEE7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C3CC5CE21CC5BEF400C4FEE7 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C3CC5CE21CC5BEF400C4FEE7 /* WeatherViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewController.swift; sourceTree = "<group>"; };
 		C3CC5CE51CC5BEF400C4FEE7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C3CC5CE71CC5BEF400C4FEE7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C3CC5CEA1CC5BEF400C4FEE7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C3CC5CEC1CC5BEF400C4FEE7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C3CC5CF21CC5BFCE00C4FEE7 /* Weather.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Weather.swift; sourceTree = "<group>"; };
+		C3CC5CF41CC5DD8C00C4FEE7 /* WeatherController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WeatherController.swift; sourceTree = "<group>"; };
+		C3CC5CF61CC5DE1000C4FEE7 /* NetworkController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NetworkController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,7 +63,11 @@
 			isa = PBXGroup;
 			children = (
 				C3CC5CE01CC5BEF400C4FEE7 /* AppDelegate.swift */,
-				C3CC5CE21CC5BEF400C4FEE7 /* ViewController.swift */,
+				C3CC5CE21CC5BEF400C4FEE7 /* WeatherViewController.swift */,
+				C38A10751CC6CAFF0013A508 /* ImageController.swift */,
+				C3CC5CF21CC5BFCE00C4FEE7 /* Weather.swift */,
+				C3CC5CF41CC5DD8C00C4FEE7 /* WeatherController.swift */,
+				C3CC5CF61CC5DE1000C4FEE7 /* NetworkController.swift */,
 				C3CC5CE41CC5BEF400C4FEE7 /* Main.storyboard */,
 				C3CC5CE71CC5BEF400C4FEE7 /* Assets.xcassets */,
 				C3CC5CE91CC5BEF400C4FEE7 /* LaunchScreen.storyboard */,
@@ -135,8 +147,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C3CC5CE31CC5BEF400C4FEE7 /* ViewController.swift in Sources */,
+				C3CC5CF71CC5DE1000C4FEE7 /* NetworkController.swift in Sources */,
+				C3CC5CE31CC5BEF400C4FEE7 /* WeatherViewController.swift in Sources */,
+				C3CC5CF31CC5BFCF00C4FEE7 /* Weather.swift in Sources */,
 				C3CC5CE11CC5BEF400C4FEE7 /* AppDelegate.swift in Sources */,
+				C3CC5CF51CC5DD8C00C4FEE7 /* WeatherController.swift in Sources */,
+				C38A10761CC6CAFF0013A508 /* ImageController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -288,6 +304,7 @@
 				C3CC5CF11CC5BEF400C4FEE7 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};

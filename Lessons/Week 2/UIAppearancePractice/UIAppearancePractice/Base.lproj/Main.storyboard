@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="6211" systemVersion="14A298i" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="9532" systemVersion="15D21" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="BYZ-38-t0r">
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="6204"/>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="9530"/>
+        <capability name="Constraints to layout margins" minToolsVersion="6.0"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
+        <!--Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="Controller" sceneMemberID="viewController">
                     <layoutGuides>
                         <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
                         <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
@@ -15,11 +17,67 @@
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
                         <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="7fC-8C-Mft">
+                                <rect key="frame" x="0.0" y="0.0" width="600" height="44"/>
+                                <items>
+                                    <navigationItem title="Title" id="Lvo-QL-muL"/>
+                                </items>
+                            </navigationBar>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="tF6-VN-kJO">
+                                <rect key="frame" x="20" y="97" width="560" height="29"/>
+                                <segments>
+                                    <segment title="First"/>
+                                    <segment title="Second"/>
+                                    <segment title="Third"/>
+                                </segments>
+                            </segmentedControl>
+                            <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="F78-rS-fT1">
+                                <rect key="frame" x="0.0" y="556" width="600" height="44"/>
+                                <items>
+                                    <barButtonItem title="Item" id="aCJ-sJ-09X"/>
+                                    <barButtonItem style="plain" systemItem="flexibleSpace" id="mSO-WM-PUA"/>
+                                    <barButtonItem title="Item" id="0mb-Wa-Me4"/>
+                                    <barButtonItem style="plain" systemItem="flexibleSpace" id="T0j-Ei-UWP"/>
+                                    <barButtonItem title="Item" id="zWy-2e-s7V"/>
+                                </items>
+                            </toolbar>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="7aN-lV-koj">
+                                <rect key="frame" x="277" y="133" width="46" height="30"/>
+                                <state key="normal" title="Button"/>
+                            </button>
+                            <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="cdb-sT-P7w">
+                                <rect key="frame" x="20" y="299" width="560" height="2"/>
+                            </progressView>
+                            <navigationBar contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1VP-pX-KG1">
+                                <rect key="frame" x="0.0" y="393" width="600" height="44"/>
+                                <items>
+                                    <navigationItem title="Title" id="PnD-qN-OEO"/>
+                                </items>
+                            </navigationBar>
+                        </subviews>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="tF6-VN-kJO" firstAttribute="leading" secondItem="cdb-sT-P7w" secondAttribute="leading" id="4S8-JX-scq"/>
+                            <constraint firstItem="F78-rS-fT1" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="BbJ-8G-xWr"/>
+                            <constraint firstItem="7fC-8C-Mft" firstAttribute="leading" secondItem="F78-rS-fT1" secondAttribute="leading" id="Ix2-XP-aph"/>
+                            <constraint firstItem="7fC-8C-Mft" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="arT-Ww-cws"/>
+                            <constraint firstItem="F78-rS-fT1" firstAttribute="trailing" secondItem="7fC-8C-Mft" secondAttribute="trailing" id="ayw-XW-Vz1"/>
+                            <constraint firstItem="7aN-lV-koj" firstAttribute="top" secondItem="tF6-VN-kJO" secondAttribute="bottom" constant="8" symbolic="YES" id="d9L-ET-TrH"/>
+                            <constraint firstItem="F78-rS-fT1" firstAttribute="bottom" secondItem="wfy-db-euE" secondAttribute="top" id="dC9-D5-0nG"/>
+                            <constraint firstItem="tF6-VN-kJO" firstAttribute="top" secondItem="7fC-8C-Mft" secondAttribute="bottom" constant="53" id="ePG-xS-16G"/>
+                            <constraint firstItem="cdb-sT-P7w" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" id="geR-AK-Y3Y"/>
+                            <constraint firstItem="tF6-VN-kJO" firstAttribute="centerX" secondItem="7aN-lV-koj" secondAttribute="centerX" id="h4b-3O-6wg"/>
+                            <constraint firstItem="cdb-sT-P7w" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="i2l-L6-nAz"/>
+                            <constraint firstAttribute="trailing" secondItem="F78-rS-fT1" secondAttribute="trailing" id="m1J-W6-OCm"/>
+                            <constraint firstItem="7fC-8C-Mft" firstAttribute="centerX" secondItem="tF6-VN-kJO" secondAttribute="centerX" id="sqA-3e-SkF"/>
+                            <constraint firstItem="cdb-sT-P7w" firstAttribute="trailing" secondItem="tF6-VN-kJO" secondAttribute="trailing" id="zXc-Op-Mbr"/>
+                        </constraints>
                     </view>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="305" y="370"/>
         </scene>
     </scenes>
 </document>

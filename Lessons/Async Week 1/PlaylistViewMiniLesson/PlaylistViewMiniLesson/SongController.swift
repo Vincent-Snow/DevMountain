@@ -10,18 +10,11 @@ import Foundation
 
 class SongController {
     
-    static func addSong(song: Song, playlist: Playlist) {
-    
-    }
-
-    static func createSong(name: String, artist: String) -> Song {
-
-
-        return Song(name: "cool", artist: "cool")
+    static func createSong(artist: String, title: String, playlist: Playlist) {
+        let _ = Song(artist: artist, title: title, playlist: playlist)
+        PlaylistController.saveToPersistantStore()
     }
     
-    static func deleteSongFromPlaylist(song: Song, playlist: Playlist) {
-    
-    }
+  
     
 }

@@ -14,6 +14,9 @@
 		C3B73EF41C6A68DA00E897AE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3B73EF21C6A68DA00E897AE /* LaunchScreen.storyboard */; };
 		C3B73EFF1C6A68DA00E897AE /* NotificationPracticeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3B73EFE1C6A68DA00E897AE /* NotificationPracticeTests.swift */; };
 		C3B73F0A1C6A68DA00E897AE /* NotificationPracticeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3B73F091C6A68DA00E897AE /* NotificationPracticeUITests.swift */; };
+		C3B73F1A1C6A694100E897AE /* Teacher.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3B73F191C6A694100E897AE /* Teacher.swift */; };
+		C3B73F1C1C6A697E00E897AE /* BellNotificationNames.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3B73F1B1C6A697E00E897AE /* BellNotificationNames.swift */; };
+		C3B73F1E1C6A6AC300E897AE /* Student.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3B73F1D1C6A6AC300E897AE /* Student.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -47,6 +50,9 @@
 		C3B73F051C6A68DA00E897AE /* NotificationPracticeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NotificationPracticeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C3B73F091C6A68DA00E897AE /* NotificationPracticeUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPracticeUITests.swift; sourceTree = "<group>"; };
 		C3B73F0B1C6A68DA00E897AE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C3B73F191C6A694100E897AE /* Teacher.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Teacher.swift; path = ../Teacher.swift; sourceTree = "<group>"; };
+		C3B73F1B1C6A697E00E897AE /* BellNotificationNames.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BellNotificationNames.swift; sourceTree = "<group>"; };
+		C3B73F1D1C6A6AC300E897AE /* Student.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Student.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,7 +104,10 @@
 			isa = PBXGroup;
 			children = (
 				C3B73EE91C6A68DA00E897AE /* AppDelegate.swift */,
+				C3B73F191C6A694100E897AE /* Teacher.swift */,
+				C3B73F1D1C6A6AC300E897AE /* Student.swift */,
 				C3B73EEB1C6A68DA00E897AE /* ViewController.swift */,
+				C3B73F1B1C6A697E00E897AE /* BellNotificationNames.swift */,
 				C3B73EED1C6A68DA00E897AE /* Main.storyboard */,
 				C3B73EF01C6A68DA00E897AE /* Assets.xcassets */,
 				C3B73EF21C6A68DA00E897AE /* LaunchScreen.storyboard */,
@@ -259,7 +268,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C3B73F1C1C6A697E00E897AE /* BellNotificationNames.swift in Sources */,
+				C3B73F1A1C6A694100E897AE /* Teacher.swift in Sources */,
 				C3B73EEC1C6A68DA00E897AE /* ViewController.swift in Sources */,
+				C3B73F1E1C6A6AC300E897AE /* Student.swift in Sources */,
 				C3B73EEA1C6A68DA00E897AE /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

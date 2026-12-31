@@ -9,11 +9,13 @@
 /* Begin PBXBuildFile section */
 		C3828F921C88B16800683FDE /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828F911C88B16800683FDE /* main.m */; };
 		C3828F951C88B16800683FDE /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828F941C88B16800683FDE /* AppDelegate.m */; };
-		C3828F981C88B16800683FDE /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828F971C88B16800683FDE /* ViewController.m */; };
 		C3828F9B1C88B16800683FDE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3828F991C88B16800683FDE /* Main.storyboard */; };
 		C3828F9E1C88B16800683FDE /* JournalObjC.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C3828F9C1C88B16800683FDE /* JournalObjC.xcdatamodeld */; };
 		C3828FA01C88B16800683FDE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3828F9F1C88B16800683FDE /* Assets.xcassets */; };
 		C3828FA31C88B16800683FDE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3828FA11C88B16800683FDE /* LaunchScreen.storyboard */; };
+		C3828FAC1C88B1BC00683FDE /* Entry.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828FAB1C88B1BC00683FDE /* Entry.m */; };
+		C3828FAF1C88BA8800683FDE /* EntryController.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828FAD1C88BA8800683FDE /* EntryController.m */; };
+		C3828FB21C88BBB900683FDE /* EntryListTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828FB11C88BBB900683FDE /* EntryListTableViewController.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -21,13 +23,17 @@
 		C3828F911C88B16800683FDE /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		C3828F931C88B16800683FDE /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		C3828F941C88B16800683FDE /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
-		C3828F961C88B16800683FDE /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
-		C3828F971C88B16800683FDE /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
 		C3828F9A1C88B16800683FDE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C3828F9D1C88B16800683FDE /* JournalObjC.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = JournalObjC.xcdatamodel; sourceTree = "<group>"; };
 		C3828F9F1C88B16800683FDE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C3828FA21C88B16800683FDE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C3828FA41C88B16800683FDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C3828FAA1C88B1BC00683FDE /* Entry.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Entry.h; sourceTree = "<group>"; };
+		C3828FAB1C88B1BC00683FDE /* Entry.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Entry.m; sourceTree = "<group>"; };
+		C3828FAD1C88BA8800683FDE /* EntryController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EntryController.m; sourceTree = "<group>"; };
+		C3828FAE1C88BA8800683FDE /* EntryController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EntryController.h; sourceTree = "<group>"; };
+		C3828FB01C88BBB900683FDE /* EntryListTableViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EntryListTableViewController.h; sourceTree = "<group>"; };
+		C3828FB11C88BBB900683FDE /* EntryListTableViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EntryListTableViewController.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -62,9 +68,13 @@
 			children = (
 				C3828F931C88B16800683FDE /* AppDelegate.h */,
 				C3828F941C88B16800683FDE /* AppDelegate.m */,
-				C3828F961C88B16800683FDE /* ViewController.h */,
-				C3828F971C88B16800683FDE /* ViewController.m */,
 				C3828F991C88B16800683FDE /* Main.storyboard */,
+				C3828FAD1C88BA8800683FDE /* EntryController.m */,
+				C3828FB01C88BBB900683FDE /* EntryListTableViewController.h */,
+				C3828FB11C88BBB900683FDE /* EntryListTableViewController.m */,
+				C3828FAE1C88BA8800683FDE /* EntryController.h */,
+				C3828FAA1C88B1BC00683FDE /* Entry.h */,
+				C3828FAB1C88B1BC00683FDE /* Entry.m */,
 				C3828F9F1C88B16800683FDE /* Assets.xcassets */,
 				C3828FA11C88B16800683FDE /* LaunchScreen.storyboard */,
 				C3828FA41C88B16800683FDE /* Info.plist */,
@@ -153,9 +163,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C3828F981C88B16800683FDE /* ViewController.m in Sources */,
+				C3828FAF1C88BA8800683FDE /* EntryController.m in Sources */,
+				C3828FAC1C88B1BC00683FDE /* Entry.m in Sources */,
 				C3828F9E1C88B16800683FDE /* JournalObjC.xcdatamodeld in Sources */,
 				C3828F951C88B16800683FDE /* AppDelegate.m in Sources */,
+				C3828FB21C88BBB900683FDE /* EntryListTableViewController.m in Sources */,
 				C3828F921C88B16800683FDE /* main.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

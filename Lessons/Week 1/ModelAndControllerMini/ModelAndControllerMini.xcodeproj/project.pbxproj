@@ -8,20 +8,26 @@
 
 /* Begin PBXBuildFile section */
 		C3F220D21C63EFA600A21A1D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F220D11C63EFA600A21A1D /* AppDelegate.swift */; };
-		C3F220D41C63EFA600A21A1D /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F220D31C63EFA600A21A1D /* ViewController.swift */; };
 		C3F220D71C63EFA600A21A1D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3F220D51C63EFA600A21A1D /* Main.storyboard */; };
 		C3F220D91C63EFA600A21A1D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3F220D81C63EFA600A21A1D /* Assets.xcassets */; };
 		C3F220DC1C63EFA600A21A1D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3F220DA1C63EFA600A21A1D /* LaunchScreen.storyboard */; };
+		C3F220E61C63F16B00A21A1D /* Student.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F220E51C63F16B00A21A1D /* Student.swift */; };
+		C3F220E81C63F18000A21A1D /* StudentController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F220E71C63F18000A21A1D /* StudentController.swift */; };
+		C3F220EA1C63F5FB00A21A1D /* StudentTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F220E91C63F5FB00A21A1D /* StudentTableViewController.swift */; };
+		C3F220EC1C63F61F00A21A1D /* AddStudentViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F220EB1C63F61F00A21A1D /* AddStudentViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		C3F220CE1C63EFA600A21A1D /* ModelAndControllerMini.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ModelAndControllerMini.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C3F220D11C63EFA600A21A1D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C3F220D31C63EFA600A21A1D /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		C3F220D61C63EFA600A21A1D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C3F220D81C63EFA600A21A1D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C3F220DB1C63EFA600A21A1D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C3F220DD1C63EFA600A21A1D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C3F220E51C63F16B00A21A1D /* Student.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Student.swift; sourceTree = "<group>"; };
+		C3F220E71C63F18000A21A1D /* StudentController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StudentController.swift; sourceTree = "<group>"; };
+		C3F220E91C63F5FB00A21A1D /* StudentTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StudentTableViewController.swift; sourceTree = "<group>"; };
+		C3F220EB1C63F61F00A21A1D /* AddStudentViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AddStudentViewController.swift; path = ../AddStudentViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,7 +61,10 @@
 			isa = PBXGroup;
 			children = (
 				C3F220D11C63EFA600A21A1D /* AppDelegate.swift */,
-				C3F220D31C63EFA600A21A1D /* ViewController.swift */,
+				C3F220EB1C63F61F00A21A1D /* AddStudentViewController.swift */,
+				C3F220E91C63F5FB00A21A1D /* StudentTableViewController.swift */,
+				C3F220E51C63F16B00A21A1D /* Student.swift */,
+				C3F220E71C63F18000A21A1D /* StudentController.swift */,
 				C3F220D51C63EFA600A21A1D /* Main.storyboard */,
 				C3F220D81C63EFA600A21A1D /* Assets.xcassets */,
 				C3F220DA1C63EFA600A21A1D /* LaunchScreen.storyboard */,
@@ -136,8 +145,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C3F220D41C63EFA600A21A1D /* ViewController.swift in Sources */,
+				C3F220E81C63F18000A21A1D /* StudentController.swift in Sources */,
+				C3F220EC1C63F61F00A21A1D /* AddStudentViewController.swift in Sources */,
 				C3F220D21C63EFA600A21A1D /* AppDelegate.swift in Sources */,
+				C3F220EA1C63F5FB00A21A1D /* StudentTableViewController.swift in Sources */,
+				C3F220E61C63F16B00A21A1D /* Student.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

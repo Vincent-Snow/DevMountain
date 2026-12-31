@@ -12,25 +12,33 @@ class EntryDetailViewController: UIViewController, UITextFieldDelegate {
 
     @IBOutlet weak var titleTextField: UITextField!
     @IBOutlet weak var bodyTextField: UITextView!
-    @IBOutlet weak var clearButton: UIButton!
-    
-    @IBAction func saveButton(sender: AnyObject) {
-        if let entry = self.entry {
-            bodyTextField.text = entry.bodyText
-            titleTextField.text = entry.title
-        } else {
-            let newEntry = Entry(title: titleTextField.text!, bodyText: bodyTextField.text, timeStamp: NSDate())
-            EntryController.sharedinstance.addEntry(newEntry)
-        }
-        self.navigationController?.popToRootViewControllerAnimated(true)
+
+    @IBAction func clearButton(sender: AnyObject) {
+        titleTextField.text = ""
+        bodyTextField.text = ""
         
     }
+    
+    @IBAction func saveButton(sender: AnyObject) {
+        if let entry = self.entry { bodyTextField.text = entry.bodyText
+        titleTextField.text = entry.title
+        } else {
+    
+        let newEntry = Entry(title: titleTextField.text!, bodyText: bodyTextField.text!, timeStamp: NSDate())
+            EntryController.sharedinstance.addEntry(newEntry)
+        
+        self.navigationController?.popToRootViewControllerAnimated(true)
+        }
+    }
+    
     var entry: Entry?
     
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        
+        if let entry = entry {
+            updateWithEntry(entry)
+        }
 
     }
 
@@ -44,8 +52,9 @@ class EntryDetailViewController: UIViewController, UITextFieldDelegate {
         return true
     }
     
-    func updateWith(entry: Entry) {
-        titleTextField.text = entry.title
-        bodyTextField.text = entry.bodyText
+    func updateWithEntry(entry: Entry) {
+        self.entry = entry
+        self.titleTextField.text = entry.title
+        self.bodyTextField.text = entry.bodyText
     }
 }

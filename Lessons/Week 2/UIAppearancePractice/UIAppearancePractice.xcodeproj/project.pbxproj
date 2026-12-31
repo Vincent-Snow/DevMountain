@@ -14,6 +14,8 @@
 		C366C2C81C6A5A6B00A459BD /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C366C2C61C6A5A6B00A459BD /* LaunchScreen.storyboard */; };
 		C366C2D31C6A5A6B00A459BD /* UIAppearancePracticeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C366C2D21C6A5A6B00A459BD /* UIAppearancePracticeTests.swift */; };
 		C366C2DE1C6A5A6B00A459BD /* UIAppearancePracticeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C366C2DD1C6A5A6B00A459BD /* UIAppearancePracticeUITests.swift */; };
+		C366C2EC1C6A5B6B00A459BD /* AppearanceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C366C2EB1C6A5B6B00A459BD /* AppearanceController.swift */; };
+		C366C2F21C6A5C3A00A459BD /* UIColor+AppColorPallete.swift in Sources */ = {isa = PBXBuildFile; fileRef = C366C2F11C6A5C3A00A459BD /* UIColor+AppColorPallete.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -47,6 +49,8 @@
 		C366C2D91C6A5A6B00A459BD /* UIAppearancePracticeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UIAppearancePracticeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C366C2DD1C6A5A6B00A459BD /* UIAppearancePracticeUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIAppearancePracticeUITests.swift; sourceTree = "<group>"; };
 		C366C2DF1C6A5A6B00A459BD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C366C2EB1C6A5B6B00A459BD /* AppearanceController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppearanceController.swift; sourceTree = "<group>"; };
+		C366C2F11C6A5C3A00A459BD /* UIColor+AppColorPallete.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIColor+AppColorPallete.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -99,6 +103,8 @@
 			children = (
 				C366C2BD1C6A5A6B00A459BD /* AppDelegate.swift */,
 				C366C2BF1C6A5A6B00A459BD /* ViewController.swift */,
+				C366C2F11C6A5C3A00A459BD /* UIColor+AppColorPallete.swift */,
+				C366C2EB1C6A5B6B00A459BD /* AppearanceController.swift */,
 				C366C2C11C6A5A6B00A459BD /* Main.storyboard */,
 				C366C2C41C6A5A6B00A459BD /* Assets.xcassets */,
 				C366C2C61C6A5A6B00A459BD /* LaunchScreen.storyboard */,
@@ -260,7 +266,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				C366C2C01C6A5A6B00A459BD /* ViewController.swift in Sources */,
+				C366C2EC1C6A5B6B00A459BD /* AppearanceController.swift in Sources */,
 				C366C2BE1C6A5A6B00A459BD /* AppDelegate.swift in Sources */,
+				C366C2F21C6A5C3A00A459BD /* UIColor+AppColorPallete.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -487,6 +495,7 @@
 				C366C2E41C6A5A6B00A459BD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		C366C2E51C6A5A6B00A459BD /* Build configuration list for PBXNativeTarget "UIAppearancePracticeTests" */ = {
 			isa = XCConfigurationList;
@@ -495,6 +504,7 @@
 				C366C2E71C6A5A6B00A459BD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		C366C2E81C6A5A6B00A459BD /* Build configuration list for PBXNativeTarget "UIAppearancePracticeUITests" */ = {
 			isa = XCConfigurationList;
@@ -503,6 +513,7 @@
 				C366C2EA1C6A5A6B00A459BD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};

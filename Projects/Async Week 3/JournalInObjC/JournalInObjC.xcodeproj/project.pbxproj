@@ -1,0 +1,327 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C349A5741CC9721C00936AB5 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C349A5731CC9721C00936AB5 /* main.m */; };
+		C349A5771CC9721C00936AB5 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C349A5761CC9721C00936AB5 /* AppDelegate.m */; };
+		C349A57D1CC9721C00936AB5 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C349A57B1CC9721C00936AB5 /* Main.storyboard */; };
+		C349A57F1CC9721C00936AB5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C349A57E1CC9721C00936AB5 /* Assets.xcassets */; };
+		C349A5821CC9721C00936AB5 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C349A5801CC9721C00936AB5 /* LaunchScreen.storyboard */; };
+		C349A58B1CC980F800936AB5 /* EntryListTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C349A58A1CC980F800936AB5 /* EntryListTableViewController.m */; };
+		C349A5911CC9813200936AB5 /* Entry.m in Sources */ = {isa = PBXBuildFile; fileRef = C349A5901CC9813200936AB5 /* Entry.m */; };
+		C349A5941CC9813C00936AB5 /* EntryController.m in Sources */ = {isa = PBXBuildFile; fileRef = C349A5931CC9813C00936AB5 /* EntryController.m */; };
+		C349A5971CC9BBD600936AB5 /* EntryDetailViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C349A5961CC9BBD600936AB5 /* EntryDetailViewController.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C349A56F1CC9721C00936AB5 /* JournalInObjC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JournalInObjC.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C349A5731CC9721C00936AB5 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		C349A5751CC9721C00936AB5 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		C349A5761CC9721C00936AB5 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		C349A57C1CC9721C00936AB5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C349A57E1CC9721C00936AB5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C349A5811CC9721C00936AB5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C349A5831CC9721C00936AB5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C349A5891CC980F800936AB5 /* EntryListTableViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EntryListTableViewController.h; sourceTree = "<group>"; };
+		C349A58A1CC980F800936AB5 /* EntryListTableViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EntryListTableViewController.m; sourceTree = "<group>"; };
+		C349A58F1CC9813200936AB5 /* Entry.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Entry.h; sourceTree = "<group>"; };
+		C349A5901CC9813200936AB5 /* Entry.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Entry.m; sourceTree = "<group>"; };
+		C349A5921CC9813C00936AB5 /* EntryController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EntryController.h; sourceTree = "<group>"; };
+		C349A5931CC9813C00936AB5 /* EntryController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EntryController.m; sourceTree = "<group>"; };
+		C349A5951CC9BBD600936AB5 /* EntryDetailViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EntryDetailViewController.h; sourceTree = "<group>"; };
+		C349A5961CC9BBD600936AB5 /* EntryDetailViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EntryDetailViewController.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C349A56C1CC9721C00936AB5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C349A5661CC9721C00936AB5 = {
+			isa = PBXGroup;
+			children = (
+				C349A5711CC9721C00936AB5 /* JournalInObjC */,
+				C349A5701CC9721C00936AB5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C349A5701CC9721C00936AB5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C349A56F1CC9721C00936AB5 /* JournalInObjC.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C349A5711CC9721C00936AB5 /* JournalInObjC */ = {
+			isa = PBXGroup;
+			children = (
+				C349A5951CC9BBD600936AB5 /* EntryDetailViewController.h */,
+				C349A5961CC9BBD600936AB5 /* EntryDetailViewController.m */,
+				C349A5751CC9721C00936AB5 /* AppDelegate.h */,
+				C349A5761CC9721C00936AB5 /* AppDelegate.m */,
+				C349A57B1CC9721C00936AB5 /* Main.storyboard */,
+				C349A5891CC980F800936AB5 /* EntryListTableViewController.h */,
+				C349A58A1CC980F800936AB5 /* EntryListTableViewController.m */,
+				C349A58F1CC9813200936AB5 /* Entry.h */,
+				C349A5901CC9813200936AB5 /* Entry.m */,
+				C349A5921CC9813C00936AB5 /* EntryController.h */,
+				C349A5931CC9813C00936AB5 /* EntryController.m */,
+				C349A5801CC9721C00936AB5 /* LaunchScreen.storyboard */,
+				C349A57E1CC9721C00936AB5 /* Assets.xcassets */,
+				C349A5831CC9721C00936AB5 /* Info.plist */,
+				C349A5721CC9721C00936AB5 /* Supporting Files */,
+			);
+			path = JournalInObjC;
+			sourceTree = "<group>";
+		};
+		C349A5721CC9721C00936AB5 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				C349A5731CC9721C00936AB5 /* main.m */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C349A56E1CC9721C00936AB5 /* JournalInObjC */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C349A5861CC9721C00936AB5 /* Build configuration list for PBXNativeTarget "JournalInObjC" */;
+			buildPhases = (
+				C349A56B1CC9721C00936AB5 /* Sources */,
+				C349A56C1CC9721C00936AB5 /* Frameworks */,
+				C349A56D1CC9721C00936AB5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JournalInObjC;
+			productName = JournalInObjC;
+			productReference = C349A56F1CC9721C00936AB5 /* JournalInObjC.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C349A5671CC9721C00936AB5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0730;
+				ORGANIZATIONNAME = Vints;
+				TargetAttributes = {
+					C349A56E1CC9721C00936AB5 = {
+						CreatedOnToolsVersion = 7.3;
+					};
+				};
+			};
+			buildConfigurationList = C349A56A1CC9721C00936AB5 /* Build configuration list for PBXProject "JournalInObjC" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C349A5661CC9721C00936AB5;
+			productRefGroup = C349A5701CC9721C00936AB5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C349A56E1CC9721C00936AB5 /* JournalInObjC */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C349A56D1CC9721C00936AB5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C349A5821CC9721C00936AB5 /* LaunchScreen.storyboard in Resources */,
+				C349A57F1CC9721C00936AB5 /* Assets.xcassets in Resources */,
+				C349A57D1CC9721C00936AB5 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C349A56B1CC9721C00936AB5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C349A5971CC9BBD600936AB5 /* EntryDetailViewController.m in Sources */,
+				C349A5771CC9721C00936AB5 /* AppDelegate.m in Sources */,
+				C349A5911CC9813200936AB5 /* Entry.m in Sources */,
+				C349A5941CC9813C00936AB5 /* EntryController.m in Sources */,
+				C349A58B1CC980F800936AB5 /* EntryListTableViewController.m in Sources */,
+				C349A5741CC9721C00936AB5 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		C349A57B1CC9721C00936AB5 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C349A57C1CC9721C00936AB5 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C349A5801CC9721C00936AB5 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C349A5811CC9721C00936AB5 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C349A5841CC9721C00936AB5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.3;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C349A5851CC9721C00936AB5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C349A5871CC9721C00936AB5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = JournalInObjC/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.JournalInObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C349A5881CC9721C00936AB5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = JournalInObjC/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.JournalInObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C349A56A1CC9721C00936AB5 /* Build configuration list for PBXProject "JournalInObjC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C349A5841CC9721C00936AB5 /* Debug */,
+				C349A5851CC9721C00936AB5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C349A5861CC9721C00936AB5 /* Build configuration list for PBXNativeTarget "JournalInObjC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C349A5871CC9721C00936AB5 /* Debug */,
+				C349A5881CC9721C00936AB5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C349A5671CC9721C00936AB5 /* Project object */;
+}

@@ -13,6 +13,9 @@
 		C399FDD51C74F78C005C1E52 /* iTunesSearch.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C399FDD31C74F78C005C1E52 /* iTunesSearch.xcdatamodeld */; };
 		C399FDD71C74F78C005C1E52 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C399FDD61C74F78C005C1E52 /* Assets.xcassets */; };
 		C399FDDA1C74F78C005C1E52 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C399FDD81C74F78C005C1E52 /* LaunchScreen.storyboard */; };
+		C399FDE21C74F959005C1E52 /* SearchResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = C399FDE11C74F959005C1E52 /* SearchResult.swift */; };
+		C399FDE41C74F984005C1E52 /* SearchResultController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C399FDE31C74F984005C1E52 /* SearchResultController.swift */; };
+		C399FDE61C74F993005C1E52 /* NetworkController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C399FDE51C74F993005C1E52 /* NetworkController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +27,9 @@
 		C399FDD61C74F78C005C1E52 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C399FDD91C74F78C005C1E52 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C399FDDB1C74F78C005C1E52 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C399FDE11C74F959005C1E52 /* SearchResult.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SearchResult.swift; sourceTree = "<group>"; };
+		C399FDE31C74F984005C1E52 /* SearchResultController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SearchResultController.swift; sourceTree = "<group>"; };
+		C399FDE51C74F993005C1E52 /* NetworkController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NetworkController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -58,6 +64,9 @@
 			children = (
 				C399FDCC1C74F78C005C1E52 /* AppDelegate.swift */,
 				C399FDCE1C74F78C005C1E52 /* ViewController.swift */,
+				C399FDE11C74F959005C1E52 /* SearchResult.swift */,
+				C399FDE31C74F984005C1E52 /* SearchResultController.swift */,
+				C399FDE51C74F993005C1E52 /* NetworkController.swift */,
 				C399FDD01C74F78C005C1E52 /* Main.storyboard */,
 				C399FDD61C74F78C005C1E52 /* Assets.xcassets */,
 				C399FDD81C74F78C005C1E52 /* LaunchScreen.storyboard */,
@@ -141,7 +150,10 @@
 			files = (
 				C399FDD51C74F78C005C1E52 /* iTunesSearch.xcdatamodeld in Sources */,
 				C399FDCF1C74F78C005C1E52 /* ViewController.swift in Sources */,
+				C399FDE61C74F993005C1E52 /* NetworkController.swift in Sources */,
+				C399FDE21C74F959005C1E52 /* SearchResult.swift in Sources */,
 				C399FDCD1C74F78C005C1E52 /* AppDelegate.swift in Sources */,
+				C399FDE41C74F984005C1E52 /* SearchResultController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

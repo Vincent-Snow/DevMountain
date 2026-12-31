@@ -8,22 +8,57 @@
 
 /* Begin PBXBuildFile section */
 		C34997351C8D4698001AFCA4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34997341C8D4698001AFCA4 /* AppDelegate.swift */; };
-		C34997371C8D4698001AFCA4 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34997361C8D4698001AFCA4 /* ViewController.swift */; };
 		C349973A1C8D4698001AFCA4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34997381C8D4698001AFCA4 /* Main.storyboard */; };
 		C349973D1C8D4698001AFCA4 /* iMessage.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C349973B1C8D4698001AFCA4 /* iMessage.xcdatamodeld */; };
 		C349973F1C8D4698001AFCA4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C349973E1C8D4698001AFCA4 /* Assets.xcassets */; };
 		C34997421C8D4698001AFCA4 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34997401C8D4698001AFCA4 /* LaunchScreen.storyboard */; };
+		C349974C1C8D50EC001AFCA4 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = C349974B1C8D50EC001AFCA4 /* Message.swift */; };
+		C34997501C8D5B90001AFCA4 /* FirebaseController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C349974F1C8D5B90001AFCA4 /* FirebaseController.swift */; };
+		C34997871C8E33B2001AFCA4 /* Firebase.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C34997851C8E339E001AFCA4 /* Firebase.framework */; };
+		C34997881C8E33B2001AFCA4 /* Firebase.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = C34997851C8E339E001AFCA4 /* Firebase.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		C349978B1C8E33B9001AFCA4 /* libicucore.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = C349978A1C8E33B9001AFCA4 /* libicucore.tbd */; };
+		C349978D1C8E33BD001AFCA4 /* libc++.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = C349978C1C8E33BD001AFCA4 /* libc++.tbd */; };
+		C349978F1C8E33C2001AFCA4 /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C349978E1C8E33C2001AFCA4 /* CFNetwork.framework */; };
+		C34997911C8E33C6001AFCA4 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C34997901C8E33C6001AFCA4 /* Security.framework */; };
+		C34997931C8E33CB001AFCA4 /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C34997921C8E33CB001AFCA4 /* SystemConfiguration.framework */; };
+		C34997961C8FC533001AFCA4 /* Users.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34997951C8FC533001AFCA4 /* Users.swift */; };
+		C34997981C8FC53B001AFCA4 /* Thread.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34997971C8FC53B001AFCA4 /* Thread.swift */; };
+		C3912D671C922A1A00AC27DF /* ThreadListTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3912D661C922A1A00AC27DF /* ThreadListTableViewController.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C34997891C8E33B2001AFCA4 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				C34997881C8E33B2001AFCA4 /* Firebase.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		C34997311C8D4698001AFCA4 /* iMessage.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iMessage.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C34997341C8D4698001AFCA4 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C34997361C8D4698001AFCA4 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		C34997391C8D4698001AFCA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C349973C1C8D4698001AFCA4 /* iMessage.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = iMessage.xcdatamodel; sourceTree = "<group>"; };
 		C349973E1C8D4698001AFCA4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C34997411C8D4698001AFCA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C34997431C8D4698001AFCA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C349974B1C8D50EC001AFCA4 /* Message.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		C349974F1C8D5B90001AFCA4 /* FirebaseController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = FirebaseController.swift; path = ../FirebaseController.swift; sourceTree = "<group>"; };
+		C34997851C8E339E001AFCA4 /* Firebase.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Firebase.framework; sourceTree = "<group>"; };
+		C349978A1C8E33B9001AFCA4 /* libicucore.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libicucore.tbd; path = usr/lib/libicucore.tbd; sourceTree = SDKROOT; };
+		C349978C1C8E33BD001AFCA4 /* libc++.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libc++.tbd"; path = "usr/lib/libc++.tbd"; sourceTree = SDKROOT; };
+		C349978E1C8E33C2001AFCA4 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = System/Library/Frameworks/CFNetwork.framework; sourceTree = SDKROOT; };
+		C34997901C8E33C6001AFCA4 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		C34997921C8E33CB001AFCA4 /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = System/Library/Frameworks/SystemConfiguration.framework; sourceTree = SDKROOT; };
+		C34997951C8FC533001AFCA4 /* Users.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Users.swift; sourceTree = "<group>"; };
+		C34997971C8FC53B001AFCA4 /* Thread.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Thread.swift; sourceTree = "<group>"; };
+		C3912D661C922A1A00AC27DF /* ThreadListTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ThreadListTableViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -31,6 +66,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C34997931C8E33CB001AFCA4 /* SystemConfiguration.framework in Frameworks */,
+				C34997911C8E33C6001AFCA4 /* Security.framework in Frameworks */,
+				C349978F1C8E33C2001AFCA4 /* CFNetwork.framework in Frameworks */,
+				C349978D1C8E33BD001AFCA4 /* libc++.tbd in Frameworks */,
+				C349978B1C8E33B9001AFCA4 /* libicucore.tbd in Frameworks */,
+				C34997871C8E33B2001AFCA4 /* Firebase.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -40,6 +81,7 @@
 		C34997281C8D4698001AFCA4 = {
 			isa = PBXGroup;
 			children = (
+				C34997941C8E33D1001AFCA4 /* Frameworks */,
 				C34997331C8D4698001AFCA4 /* iMessage */,
 				C34997321C8D4698001AFCA4 /* Products */,
 			);
@@ -56,8 +98,10 @@
 		C34997331C8D4698001AFCA4 /* iMessage */ = {
 			isa = PBXGroup;
 			children = (
+				C3912D651C921B3600AC27DF /* Views */,
+				C349979D1C8FEC54001AFCA4 /* Models */,
+				C349979E1C8FEC5F001AFCA4 /* Controllers */,
 				C34997341C8D4698001AFCA4 /* AppDelegate.swift */,
-				C34997361C8D4698001AFCA4 /* ViewController.swift */,
 				C34997381C8D4698001AFCA4 /* Main.storyboard */,
 				C349973E1C8D4698001AFCA4 /* Assets.xcassets */,
 				C34997401C8D4698001AFCA4 /* LaunchScreen.storyboard */,
@@ -65,6 +109,45 @@
 				C349973B1C8D4698001AFCA4 /* iMessage.xcdatamodeld */,
 			);
 			path = iMessage;
+			sourceTree = "<group>";
+		};
+		C34997941C8E33D1001AFCA4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C34997921C8E33CB001AFCA4 /* SystemConfiguration.framework */,
+				C34997901C8E33C6001AFCA4 /* Security.framework */,
+				C349978E1C8E33C2001AFCA4 /* CFNetwork.framework */,
+				C349978C1C8E33BD001AFCA4 /* libc++.tbd */,
+				C349978A1C8E33B9001AFCA4 /* libicucore.tbd */,
+				C34997851C8E339E001AFCA4 /* Firebase.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C349979D1C8FEC54001AFCA4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C34997951C8FC533001AFCA4 /* Users.swift */,
+				C349974B1C8D50EC001AFCA4 /* Message.swift */,
+				C34997971C8FC53B001AFCA4 /* Thread.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		C349979E1C8FEC5F001AFCA4 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				C349974F1C8D5B90001AFCA4 /* FirebaseController.swift */,
+				C3912D661C922A1A00AC27DF /* ThreadListTableViewController.swift */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		C3912D651C921B3600AC27DF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -77,6 +160,7 @@
 				C349972D1C8D4698001AFCA4 /* Sources */,
 				C349972E1C8D4698001AFCA4 /* Frameworks */,
 				C349972F1C8D4698001AFCA4 /* Resources */,
+				C34997891C8E33B2001AFCA4 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -139,8 +223,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C34997501C8D5B90001AFCA4 /* FirebaseController.swift in Sources */,
+				C34997981C8FC53B001AFCA4 /* Thread.swift in Sources */,
+				C349974C1C8D50EC001AFCA4 /* Message.swift in Sources */,
+				C3912D671C922A1A00AC27DF /* ThreadListTableViewController.swift in Sources */,
+				C34997961C8FC533001AFCA4 /* Users.swift in Sources */,
 				C349973D1C8D4698001AFCA4 /* iMessage.xcdatamodeld in Sources */,
-				C34997371C8D4698001AFCA4 /* ViewController.swift in Sources */,
 				C34997351C8D4698001AFCA4 /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -254,6 +342,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
 				INFOPLIST_FILE = iMessage/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.iMessage";
@@ -265,6 +357,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
 				INFOPLIST_FILE = iMessage/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.iMessage";
@@ -291,6 +387,7 @@
 				C34997481C8D4698001AFCA4 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 

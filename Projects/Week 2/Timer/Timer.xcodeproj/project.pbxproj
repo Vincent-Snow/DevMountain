@@ -7,19 +7,16 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0198FABB1BD9574B009E7D2D /* Alarm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0198FABA1BD9574B009E7D2D /* Alarm.swift */; settings = {ASSET_TAGS = (); }; };
 		01A6AB431BD55A8600293874 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 01A6AB421BD55A8600293874 /* Assets.xcassets */; };
 		01A6AB461BD55A8600293874 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 01A6AB441BD55A8600293874 /* LaunchScreen.storyboard */; };
 		01A6AB511BD55A8600293874 /* TimerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A6AB501BD55A8600293874 /* TimerTests.swift */; };
 		01A6AB5C1BD55A8600293874 /* TimerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A6AB5B1BD55A8600293874 /* TimerUITests.swift */; };
-		01A6AB6A1BD55B1800293874 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A6AB691BD55B1800293874 /* AppDelegate.swift */; settings = {ASSET_TAGS = (); }; };
-		01A6AB6C1BD55B4500293874 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 01A6AB6B1BD55B4500293874 /* Main.storyboard */; settings = {ASSET_TAGS = (); }; };
-		01E24CF71BD6A2F60009B604 /* README.md in Sources */ = {isa = PBXBuildFile; fileRef = 01E24CF61BD6A2F60009B604 /* README.md */; settings = {ASSET_TAGS = (); }; };
-		01E24CF91BD6A6120009B604 /* TimerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01E24CF81BD6A6120009B604 /* TimerViewController.swift */; settings = {ASSET_TAGS = (); }; };
-		01E24CFB1BD6BD010009B604 /* AlarmViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01E24CFA1BD6BD010009B604 /* AlarmViewController.swift */; settings = {ASSET_TAGS = (); }; };
-		01E24D391BD7F8380009B604 /* Timer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01E24D381BD7F8380009B604 /* Timer.swift */; settings = {ASSET_TAGS = (); }; };
-		01E24D3B1BD807D60009B604 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01E24D3A1BD807D60009B604 /* Colors.swift */; settings = {ASSET_TAGS = (); }; };
-		01E24D3D1BD80BFC0009B604 /* AppearanceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01E24D3C1BD80BFC0009B604 /* AppearanceController.swift */; settings = {ASSET_TAGS = (); }; };
+		01A6AB6A1BD55B1800293874 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A6AB691BD55B1800293874 /* AppDelegate.swift */; };
+		01A6AB6C1BD55B4500293874 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 01A6AB6B1BD55B4500293874 /* Main.storyboard */; };
+		C31238B21C6AA17800DC2C0F /* AlarmViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31238B11C6AA17800DC2C0F /* AlarmViewController.swift */; };
+		C31238B61C6AA34400DC2C0F /* Timer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31238B51C6AA34400DC2C0F /* Timer.swift */; };
+		C390FBD31C6BEB9F00C7F369 /* Alarm.swift in Sources */ = {isa = PBXBuildFile; fileRef = C390FBD21C6BEB9F00C7F369 /* Alarm.swift */; };
+		C3975E571C6A8E8A00605C4C /* TimerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3975E561C6A8E8A00605C4C /* TimerViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -40,7 +37,6 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		0198FABA1BD9574B009E7D2D /* Alarm.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Alarm.swift; sourceTree = "<group>"; };
 		01A6AB381BD55A8500293874 /* Timer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Timer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		01A6AB421BD55A8600293874 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		01A6AB451BD55A8600293874 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -53,12 +49,10 @@
 		01A6AB5D1BD55A8600293874 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		01A6AB691BD55B1800293874 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		01A6AB6B1BD55B4500293874 /* Main.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
-		01E24CF61BD6A2F60009B604 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = SOURCE_ROOT; };
-		01E24CF81BD6A6120009B604 /* TimerViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TimerViewController.swift; sourceTree = "<group>"; };
-		01E24CFA1BD6BD010009B604 /* AlarmViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AlarmViewController.swift; sourceTree = "<group>"; };
-		01E24D381BD7F8380009B604 /* Timer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Timer.swift; sourceTree = "<group>"; };
-		01E24D3A1BD807D60009B604 /* Colors.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
-		01E24D3C1BD80BFC0009B604 /* AppearanceController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppearanceController.swift; sourceTree = "<group>"; };
+		C31238B11C6AA17800DC2C0F /* AlarmViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AlarmViewController.swift; sourceTree = "<group>"; };
+		C31238B51C6AA34400DC2C0F /* Timer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Timer.swift; sourceTree = "<group>"; };
+		C390FBD21C6BEB9F00C7F369 /* Alarm.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Alarm.swift; sourceTree = "<group>"; };
+		C3975E561C6A8E8A00605C4C /* TimerViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TimerViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -111,14 +105,11 @@
 			children = (
 				01A6AB691BD55B1800293874 /* AppDelegate.swift */,
 				01A6AB421BD55A8600293874 /* Assets.xcassets */,
-				01E24CF61BD6A2F60009B604 /* README.md */,
-				0198FABA1BD9574B009E7D2D /* Alarm.swift */,
-				01E24D3C1BD80BFC0009B604 /* AppearanceController.swift */,
-				01E24D381BD7F8380009B604 /* Timer.swift */,
 				01A6AB6B1BD55B4500293874 /* Main.storyboard */,
-				01E24CFA1BD6BD010009B604 /* AlarmViewController.swift */,
-				01E24CF81BD6A6120009B604 /* TimerViewController.swift */,
-				01E24D3A1BD807D60009B604 /* Colors.swift */,
+				C31238B51C6AA34400DC2C0F /* Timer.swift */,
+				C390FBD21C6BEB9F00C7F369 /* Alarm.swift */,
+				C31238B11C6AA17800DC2C0F /* AlarmViewController.swift */,
+				C3975E561C6A8E8A00605C4C /* TimerViewController.swift */,
 				01A6AB441BD55A8600293874 /* LaunchScreen.storyboard */,
 				01A6AB471BD55A8600293874 /* Info.plist */,
 			);
@@ -274,14 +265,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				01E24CFB1BD6BD010009B604 /* AlarmViewController.swift in Sources */,
-				01E24D3B1BD807D60009B604 /* Colors.swift in Sources */,
-				01E24CF71BD6A2F60009B604 /* README.md in Sources */,
-				0198FABB1BD9574B009E7D2D /* Alarm.swift in Sources */,
-				01E24D3D1BD80BFC0009B604 /* AppearanceController.swift in Sources */,
-				01E24CF91BD6A6120009B604 /* TimerViewController.swift in Sources */,
-				01E24D391BD7F8380009B604 /* Timer.swift in Sources */,
+				C3975E571C6A8E8A00605C4C /* TimerViewController.swift in Sources */,
 				01A6AB6A1BD55B1800293874 /* AppDelegate.swift in Sources */,
+				C390FBD31C6BEB9F00C7F369 /* Alarm.swift in Sources */,
+				C31238B21C6AA17800DC2C0F /* AlarmViewController.swift in Sources */,
+				C31238B61C6AA34400DC2C0F /* Timer.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

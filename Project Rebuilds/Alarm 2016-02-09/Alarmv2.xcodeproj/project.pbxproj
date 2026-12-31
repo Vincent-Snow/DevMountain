@@ -8,12 +8,12 @@
 
 /* Begin PBXBuildFile section */
 		C31238C61C6AFB3200DC2C0F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31238C51C6AFB3200DC2C0F /* AppDelegate.swift */; };
-		C31238C81C6AFB3200DC2C0F /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31238C71C6AFB3200DC2C0F /* ViewController.swift */; };
 		C31238CB1C6AFB3200DC2C0F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C31238C91C6AFB3200DC2C0F /* Main.storyboard */; };
 		C31238CD1C6AFB3200DC2C0F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C31238CC1C6AFB3200DC2C0F /* Assets.xcassets */; };
 		C31238D01C6AFB3200DC2C0F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C31238CE1C6AFB3200DC2C0F /* LaunchScreen.storyboard */; };
 		C31238DB1C6AFB3200DC2C0F /* Alarmv2Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31238DA1C6AFB3200DC2C0F /* Alarmv2Tests.swift */; };
 		C31238E61C6AFB3200DC2C0F /* Alarmv2UITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31238E51C6AFB3200DC2C0F /* Alarmv2UITests.swift */; };
+		C31238F41C6AFFE900DC2C0F /* TimerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31238F31C6AFFE900DC2C0F /* TimerViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -36,7 +36,6 @@
 /* Begin PBXFileReference section */
 		C31238C21C6AFB3200DC2C0F /* Alarmv2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Alarmv2.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C31238C51C6AFB3200DC2C0F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C31238C71C6AFB3200DC2C0F /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		C31238CA1C6AFB3200DC2C0F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C31238CC1C6AFB3200DC2C0F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C31238CF1C6AFB3200DC2C0F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -47,6 +46,7 @@
 		C31238E11C6AFB3200DC2C0F /* Alarmv2UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Alarmv2UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C31238E51C6AFB3200DC2C0F /* Alarmv2UITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Alarmv2UITests.swift; sourceTree = "<group>"; };
 		C31238E71C6AFB3200DC2C0F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C31238F31C6AFFE900DC2C0F /* TimerViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TimerViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,8 +98,8 @@
 			isa = PBXGroup;
 			children = (
 				C31238C51C6AFB3200DC2C0F /* AppDelegate.swift */,
-				C31238C71C6AFB3200DC2C0F /* ViewController.swift */,
 				C31238C91C6AFB3200DC2C0F /* Main.storyboard */,
+				C31238F31C6AFFE900DC2C0F /* TimerViewController.swift */,
 				C31238CC1C6AFB3200DC2C0F /* Assets.xcassets */,
 				C31238CE1C6AFB3200DC2C0F /* LaunchScreen.storyboard */,
 				C31238D11C6AFB3200DC2C0F /* Info.plist */,
@@ -259,7 +259,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C31238C81C6AFB3200DC2C0F /* ViewController.swift in Sources */,
+				C31238F41C6AFFE900DC2C0F /* TimerViewController.swift in Sources */,
 				C31238C61C6AFB3200DC2C0F /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

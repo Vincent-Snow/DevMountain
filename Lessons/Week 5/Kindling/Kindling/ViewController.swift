@@ -10,9 +10,15 @@ import UIKit
 
 class ViewController: UIViewController {
 
+    @IBOutlet weak var myTextField: UITextField!
+    
     override func viewDidLoad() {
         super.viewDidLoad()
-        // Do any additional setup after loading the view, typically from a nib.
+        let dataRef = FirebaseController.dataRef
+        dataRef.observeEventType(.Value, withBlock: { (snap) -> Void in
+            guard let text = snap.value as? String else { return }
+            self.myTextField.text = text
+        })
     }
 
     override func didReceiveMemoryWarning() {
@@ -20,6 +26,10 @@ class ViewController: UIViewController {
         // Dispose of any resources that can be recreated.
     }
 
+    @IBAction func saveButtonTapped(sender: AnyObject) {
+        let dataRef = FirebaseController.dataRef
+        dataRef.setValue(myTextField.text)
+    }
 
 }
 

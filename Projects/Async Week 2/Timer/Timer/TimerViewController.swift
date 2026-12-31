@@ -46,10 +46,33 @@ class TimerViewController: UIViewController, UIPickerViewDelegate, UIPickerViewD
         }
     }
     
+    func toggleTimer() {
+        
+    }
+    
+    func updateTimerLabel() {
+        
+    }
+    
     func pickerView(pickerView: UIPickerView, titleForRow row: Int, forComponent component: Int) -> String? {
         return String(row)
     }
     
+    func updateTimerViews() {
+        
+    }
+    
+    func switchToTimerView() {
+    
+    }
+    
+    func switchToPickerView() {
+        
+    }
+    
+    func timerComplete() {
+        
+    }
     
 }
 

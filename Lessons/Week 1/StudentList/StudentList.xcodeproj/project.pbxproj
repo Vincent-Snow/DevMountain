@@ -8,20 +8,24 @@
 
 /* Begin PBXBuildFile section */
 		C3F220B01C63C44F00A21A1D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F220AF1C63C44F00A21A1D /* AppDelegate.swift */; };
-		C3F220B21C63C44F00A21A1D /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F220B11C63C44F00A21A1D /* ViewController.swift */; };
+		C3F220B21C63C44F00A21A1D /* StudentListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F220B11C63C44F00A21A1D /* StudentListViewController.swift */; };
 		C3F220B51C63C44F00A21A1D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3F220B31C63C44F00A21A1D /* Main.storyboard */; };
 		C3F220B71C63C44F00A21A1D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3F220B61C63C44F00A21A1D /* Assets.xcassets */; };
 		C3F220BA1C63C44F00A21A1D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3F220B81C63C44F00A21A1D /* LaunchScreen.storyboard */; };
+		C3F220C21C63C4DD00A21A1D /* Student.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F220C11C63C4DD00A21A1D /* Student.swift */; };
+		C3F220C41C63C6E400A21A1D /* StudentController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F220C31C63C6E400A21A1D /* StudentController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		C3F220AC1C63C44F00A21A1D /* StudentList.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StudentList.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C3F220AF1C63C44F00A21A1D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C3F220B11C63C44F00A21A1D /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C3F220B11C63C44F00A21A1D /* StudentListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudentListViewController.swift; sourceTree = "<group>"; };
 		C3F220B41C63C44F00A21A1D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C3F220B61C63C44F00A21A1D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C3F220B91C63C44F00A21A1D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C3F220BB1C63C44F00A21A1D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C3F220C11C63C4DD00A21A1D /* Student.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Student.swift; sourceTree = "<group>"; };
+		C3F220C31C63C6E400A21A1D /* StudentController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StudentController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,7 +59,9 @@
 			isa = PBXGroup;
 			children = (
 				C3F220AF1C63C44F00A21A1D /* AppDelegate.swift */,
-				C3F220B11C63C44F00A21A1D /* ViewController.swift */,
+				C3F220B11C63C44F00A21A1D /* StudentListViewController.swift */,
+				C3F220C11C63C4DD00A21A1D /* Student.swift */,
+				C3F220C31C63C6E400A21A1D /* StudentController.swift */,
 				C3F220B31C63C44F00A21A1D /* Main.storyboard */,
 				C3F220B61C63C44F00A21A1D /* Assets.xcassets */,
 				C3F220B81C63C44F00A21A1D /* LaunchScreen.storyboard */,
@@ -136,7 +142,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C3F220B21C63C44F00A21A1D /* ViewController.swift in Sources */,
+				C3F220B21C63C44F00A21A1D /* StudentListViewController.swift in Sources */,
+				C3F220C41C63C6E400A21A1D /* StudentController.swift in Sources */,
+				C3F220C21C63C4DD00A21A1D /* Student.swift in Sources */,
 				C3F220B01C63C44F00A21A1D /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

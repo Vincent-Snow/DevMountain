@@ -80,6 +80,9 @@
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="LVS-xb-MeN">
                                 <rect key="frame" x="282" y="522" width="36" height="30"/>
                                 <state key="normal" title="Clear"/>
+                                <connections>
+                                    <action selector="clearButton:" destination="uAk-1c-Dmj" eventType="touchUpInside" id="Gay-n4-3dN"/>
+                                </connections>
                             </button>
                         </subviews>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
@@ -104,7 +107,6 @@
                     </navigationItem>
                     <connections>
                         <outlet property="bodyTextField" destination="twj-cR-xyv" id="Ere-ry-D9i"/>
-                        <outlet property="clearButton" destination="LVS-xb-MeN" id="bng-9m-fgb"/>
                         <outlet property="titleTextField" destination="kkg-xW-JGO" id="yfz-O4-FEv"/>
                     </connections>
                 </viewController>

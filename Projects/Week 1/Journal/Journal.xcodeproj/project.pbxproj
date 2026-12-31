@@ -14,7 +14,14 @@
 		68816ADD1BBB5406000569CE /* JournalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68816ADC1BBB5406000569CE /* JournalTests.swift */; };
 		68816AE81BBB5406000569CE /* JournalUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68816AE71BBB5406000569CE /* JournalUITests.swift */; };
 		C33EE8FA1C64193F001ABA89 /* EntryDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33EE8F91C64193F001ABA89 /* EntryDetailViewController.swift */; };
-		C43638C01C64034D00DF0E4B /* Entry.swift in Sources */ = {isa = PBXBuildFile; fileRef = C43638BF1C64034D00DF0E4B /* Entry.swift */; };
+		C363DD5E1C7242EC00566AA1 /* Model.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C363DD5C1C7242EC00566AA1 /* Model.xcdatamodeld */; };
+		C363DD611C72489600566AA1 /* Entry+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = C363DD5F1C72489600566AA1 /* Entry+CoreDataProperties.swift */; };
+		C363DD621C72489600566AA1 /* Entry.swift in Sources */ = {isa = PBXBuildFile; fileRef = C363DD601C72489600566AA1 /* Entry.swift */; };
+		C363DD631C72493B00566AA1 /* Entry.swift in Sources */ = {isa = PBXBuildFile; fileRef = C363DD601C72489600566AA1 /* Entry.swift */; };
+		C363DD641C72493F00566AA1 /* Entry+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = C363DD5F1C72489600566AA1 /* Entry+CoreDataProperties.swift */; };
+		C363DD661C724A7600566AA1 /* Stack.swift in Sources */ = {isa = PBXBuildFile; fileRef = C363DD651C724A7600566AA1 /* Stack.swift */; };
+		C3B73EDA1C6A60C700E897AE /* AppearanceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3B73ED91C6A60C700E897AE /* AppearanceController.swift */; };
+		C3B73EDC1C6A617E00E897AE /* UIColor+AppColorPallete.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3B73EDB1C6A617E00E897AE /* UIColor+AppColorPallete.swift */; };
 		C43638C21C64043D00DF0E4B /* EntryController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C43638C11C64043D00DF0E4B /* EntryController.swift */; };
 		C43638C41C64118700DF0E4B /* EntryListTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C43638C31C64118700DF0E4B /* EntryListTableViewController.swift */; };
 /* End PBXBuildFile section */
@@ -50,7 +57,12 @@
 		68816AE71BBB5406000569CE /* JournalUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalUITests.swift; sourceTree = "<group>"; };
 		68816AE91BBB5406000569CE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		C33EE8F91C64193F001ABA89 /* EntryDetailViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EntryDetailViewController.swift; sourceTree = "<group>"; };
-		C43638BF1C64034D00DF0E4B /* Entry.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Entry.swift; sourceTree = "<group>"; };
+		C363DD5D1C7242EC00566AA1 /* Model.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Model.xcdatamodel; sourceTree = "<group>"; };
+		C363DD5F1C72489600566AA1 /* Entry+CoreDataProperties.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "Entry+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		C363DD601C72489600566AA1 /* Entry.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Entry.swift; sourceTree = "<group>"; };
+		C363DD651C724A7600566AA1 /* Stack.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Stack.swift; path = ../../../../../Downloads/Stack.swift; sourceTree = "<group>"; };
+		C3B73ED91C6A60C700E897AE /* AppearanceController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppearanceController.swift; sourceTree = "<group>"; };
+		C3B73EDB1C6A617E00E897AE /* UIColor+AppColorPallete.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIColor+AppColorPallete.swift"; sourceTree = "<group>"; };
 		C43638C11C64043D00DF0E4B /* EntryController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EntryController.swift; sourceTree = "<group>"; };
 		C43638C31C64118700DF0E4B /* EntryListTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EntryListTableViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -83,6 +95,8 @@
 		68816ABB1BBB5405000569CE = {
 			isa = PBXGroup;
 			children = (
+				C363DD5F1C72489600566AA1 /* Entry+CoreDataProperties.swift */,
+				C363DD601C72489600566AA1 /* Entry.swift */,
 				68816AC61BBB5405000569CE /* Journal */,
 				68816ADB1BBB5406000569CE /* JournalTests */,
 				68816AE61BBB5406000569CE /* JournalUITests */,
@@ -105,13 +119,16 @@
 			children = (
 				68816AC71BBB5405000569CE /* AppDelegate.swift */,
 				68816ACB1BBB5405000569CE /* Main.storyboard */,
+				C3B73ED91C6A60C700E897AE /* AppearanceController.swift */,
+				C363DD651C724A7600566AA1 /* Stack.swift */,
+				C3B73EDB1C6A617E00E897AE /* UIColor+AppColorPallete.swift */,
 				C33EE8F91C64193F001ABA89 /* EntryDetailViewController.swift */,
 				C43638C31C64118700DF0E4B /* EntryListTableViewController.swift */,
-				C43638BF1C64034D00DF0E4B /* Entry.swift */,
 				C43638C11C64043D00DF0E4B /* EntryController.swift */,
 				68816ACE1BBB5405000569CE /* Assets.xcassets */,
 				68816AD01BBB5405000569CE /* LaunchScreen.storyboard */,
 				68816AD31BBB5405000569CE /* Info.plist */,
+				C363DD5C1C7242EC00566AA1 /* Model.xcdatamodeld */,
 			);
 			path = Journal;
 			sourceTree = "<group>";
@@ -265,10 +282,15 @@
 			buildActionMask = 2147483647;
 			files = (
 				C43638C41C64118700DF0E4B /* EntryListTableViewController.swift in Sources */,
+				C3B73EDA1C6A60C700E897AE /* AppearanceController.swift in Sources */,
+				C3B73EDC1C6A617E00E897AE /* UIColor+AppColorPallete.swift in Sources */,
+				C363DD5E1C7242EC00566AA1 /* Model.xcdatamodeld in Sources */,
 				C43638C21C64043D00DF0E4B /* EntryController.swift in Sources */,
 				68816AC81BBB5405000569CE /* AppDelegate.swift in Sources */,
+				C363DD661C724A7600566AA1 /* Stack.swift in Sources */,
+				C363DD621C72489600566AA1 /* Entry.swift in Sources */,
+				C363DD611C72489600566AA1 /* Entry+CoreDataProperties.swift in Sources */,
 				C33EE8FA1C64193F001ABA89 /* EntryDetailViewController.swift in Sources */,
-				C43638C01C64034D00DF0E4B /* Entry.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -276,6 +298,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C363DD641C72493F00566AA1 /* Entry+CoreDataProperties.swift in Sources */,
+				C363DD631C72493B00566AA1 /* Entry.swift in Sources */,
 				68816ADD1BBB5406000569CE /* JournalTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -516,6 +540,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C363DD5C1C7242EC00566AA1 /* Model.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C363DD5D1C7242EC00566AA1 /* Model.xcdatamodel */,
+			);
+			currentVersion = C363DD5D1C7242EC00566AA1 /* Model.xcdatamodel */;
+			path = Model.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 68816ABC1BBB5405000569CE /* Project object */;
 }

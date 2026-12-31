@@ -16,6 +16,15 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
         // Override point for customization after application launch.
+        
+        print("planers: \(PlanetController.sharedInstance.planets.count)")
+        let pluto = PlanetController.sharedInstance.planets[PlanetController.sharedInstance.planets.count - 1]
+        
+        PlanetController.sharedInstance.removePlanet(pluto)
+        print("planets after remove: \(Plante)"
+        
+        
+        
         return true
     }
 

@@ -1,0 +1,326 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C33AC1FA1CAADCAE00C4C7EC /* CardController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33AC1F91CAADCAE00C4C7EC /* CardController.swift */; };
+		C39FF3861CAAD124007C9FE2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C39FF3851CAAD124007C9FE2 /* AppDelegate.swift */; };
+		C39FF38B1CAAD124007C9FE2 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C39FF3891CAAD124007C9FE2 /* Main.storyboard */; };
+		C39FF38E1CAAD124007C9FE2 /* DeckOfCardsStretch.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C39FF38C1CAAD124007C9FE2 /* DeckOfCardsStretch.xcdatamodeld */; };
+		C39FF3901CAAD124007C9FE2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C39FF38F1CAAD124007C9FE2 /* Assets.xcassets */; };
+		C39FF3931CAAD124007C9FE2 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C39FF3911CAAD124007C9FE2 /* LaunchScreen.storyboard */; };
+		C39FF39B1CAAD23B007C9FE2 /* CardCollectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C39FF39A1CAAD23B007C9FE2 /* CardCollectionViewController.swift */; };
+		C39FF39D1CAAD26A007C9FE2 /* NetworkController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C39FF39C1CAAD26A007C9FE2 /* NetworkController.swift */; };
+		C39FF39F1CAAD4D8007C9FE2 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = C39FF39E1CAAD4D8007C9FE2 /* Card.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C33AC1F91CAADCAE00C4C7EC /* CardController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CardController.swift; sourceTree = "<group>"; };
+		C39FF3821CAAD124007C9FE2 /* DeckOfCardsStretch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DeckOfCardsStretch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C39FF3851CAAD124007C9FE2 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C39FF38A1CAAD124007C9FE2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C39FF38D1CAAD124007C9FE2 /* DeckOfCardsStretch.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = DeckOfCardsStretch.xcdatamodel; sourceTree = "<group>"; };
+		C39FF38F1CAAD124007C9FE2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C39FF3921CAAD124007C9FE2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C39FF3941CAAD124007C9FE2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C39FF39A1CAAD23B007C9FE2 /* CardCollectionViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CardCollectionViewController.swift; sourceTree = "<group>"; };
+		C39FF39C1CAAD26A007C9FE2 /* NetworkController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NetworkController.swift; sourceTree = "<group>"; };
+		C39FF39E1CAAD4D8007C9FE2 /* Card.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C39FF37F1CAAD124007C9FE2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C39FF3791CAAD123007C9FE2 = {
+			isa = PBXGroup;
+			children = (
+				C39FF3841CAAD124007C9FE2 /* DeckOfCardsStretch */,
+				C39FF3831CAAD124007C9FE2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C39FF3831CAAD124007C9FE2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C39FF3821CAAD124007C9FE2 /* DeckOfCardsStretch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C39FF3841CAAD124007C9FE2 /* DeckOfCardsStretch */ = {
+			isa = PBXGroup;
+			children = (
+				C39FF39A1CAAD23B007C9FE2 /* CardCollectionViewController.swift */,
+				C39FF39E1CAAD4D8007C9FE2 /* Card.swift */,
+				C39FF39C1CAAD26A007C9FE2 /* NetworkController.swift */,
+				C33AC1F91CAADCAE00C4C7EC /* CardController.swift */,
+				C39FF3851CAAD124007C9FE2 /* AppDelegate.swift */,
+				C39FF3891CAAD124007C9FE2 /* Main.storyboard */,
+				C39FF38F1CAAD124007C9FE2 /* Assets.xcassets */,
+				C39FF3911CAAD124007C9FE2 /* LaunchScreen.storyboard */,
+				C39FF3941CAAD124007C9FE2 /* Info.plist */,
+				C39FF38C1CAAD124007C9FE2 /* DeckOfCardsStretch.xcdatamodeld */,
+			);
+			path = DeckOfCardsStretch;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C39FF3811CAAD124007C9FE2 /* DeckOfCardsStretch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C39FF3971CAAD124007C9FE2 /* Build configuration list for PBXNativeTarget "DeckOfCardsStretch" */;
+			buildPhases = (
+				C39FF37E1CAAD124007C9FE2 /* Sources */,
+				C39FF37F1CAAD124007C9FE2 /* Frameworks */,
+				C39FF3801CAAD124007C9FE2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DeckOfCardsStretch;
+			productName = DeckOfCardsStretch;
+			productReference = C39FF3821CAAD124007C9FE2 /* DeckOfCardsStretch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C39FF37A1CAAD123007C9FE2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0730;
+				LastUpgradeCheck = 0730;
+				ORGANIZATIONNAME = Vints;
+				TargetAttributes = {
+					C39FF3811CAAD124007C9FE2 = {
+						CreatedOnToolsVersion = 7.3;
+						DevelopmentTeam = JRQPJYRMCJ;
+					};
+				};
+			};
+			buildConfigurationList = C39FF37D1CAAD123007C9FE2 /* Build configuration list for PBXProject "DeckOfCardsStretch" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C39FF3791CAAD123007C9FE2;
+			productRefGroup = C39FF3831CAAD124007C9FE2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C39FF3811CAAD124007C9FE2 /* DeckOfCardsStretch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C39FF3801CAAD124007C9FE2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C39FF3931CAAD124007C9FE2 /* LaunchScreen.storyboard in Resources */,
+				C39FF3901CAAD124007C9FE2 /* Assets.xcassets in Resources */,
+				C39FF38B1CAAD124007C9FE2 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C39FF37E1CAAD124007C9FE2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C39FF39D1CAAD26A007C9FE2 /* NetworkController.swift in Sources */,
+				C33AC1FA1CAADCAE00C4C7EC /* CardController.swift in Sources */,
+				C39FF39B1CAAD23B007C9FE2 /* CardCollectionViewController.swift in Sources */,
+				C39FF39F1CAAD4D8007C9FE2 /* Card.swift in Sources */,
+				C39FF38E1CAAD124007C9FE2 /* DeckOfCardsStretch.xcdatamodeld in Sources */,
+				C39FF3861CAAD124007C9FE2 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		C39FF3891CAAD124007C9FE2 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C39FF38A1CAAD124007C9FE2 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C39FF3911CAAD124007C9FE2 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C39FF3921CAAD124007C9FE2 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C39FF3951CAAD124007C9FE2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.3;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C39FF3961CAAD124007C9FE2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C39FF3981CAAD124007C9FE2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = DeckOfCardsStretch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.DeckOfCardsStretch";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C39FF3991CAAD124007C9FE2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = DeckOfCardsStretch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.DeckOfCardsStretch";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C39FF37D1CAAD123007C9FE2 /* Build configuration list for PBXProject "DeckOfCardsStretch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C39FF3951CAAD124007C9FE2 /* Debug */,
+				C39FF3961CAAD124007C9FE2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C39FF3971CAAD124007C9FE2 /* Build configuration list for PBXNativeTarget "DeckOfCardsStretch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C39FF3981CAAD124007C9FE2 /* Debug */,
+				C39FF3991CAAD124007C9FE2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C39FF38C1CAAD124007C9FE2 /* DeckOfCardsStretch.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C39FF38D1CAAD124007C9FE2 /* DeckOfCardsStretch.xcdatamodel */,
+			);
+			currentVersion = C39FF38D1CAAD124007C9FE2 /* DeckOfCardsStretch.xcdatamodel */;
+			path = DeckOfCardsStretch.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = C39FF37A1CAAD123007C9FE2 /* Project object */;
+}

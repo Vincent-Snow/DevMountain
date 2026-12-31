@@ -8,11 +8,11 @@
 
 /* Begin PBXBuildFile section */
 		C37FD8AD1C6022C50060D0EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37FD8AC1C6022C50060D0EE /* AppDelegate.swift */; };
-		C37FD8AF1C6022C50060D0EE /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37FD8AE1C6022C50060D0EE /* ViewController.swift */; };
 		C37FD8B21C6022C50060D0EE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C37FD8B01C6022C50060D0EE /* Main.storyboard */; };
 		C37FD8B41C6022C50060D0EE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C37FD8B31C6022C50060D0EE /* Assets.xcassets */; };
 		C37FD8B71C6022C50060D0EE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C37FD8B51C6022C50060D0EE /* LaunchScreen.storyboard */; };
 		C37FD8C21C6022C50060D0EE /* BackgroundTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37FD8C11C6022C50060D0EE /* BackgroundTests.swift */; };
+		C37FD8CD1C6023830060D0EE /* ColorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37FD8CC1C6023830060D0EE /* ColorViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -28,7 +28,6 @@
 /* Begin PBXFileReference section */
 		C37FD8A91C6022C50060D0EE /* Background.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Background.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C37FD8AC1C6022C50060D0EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C37FD8AE1C6022C50060D0EE /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		C37FD8B11C6022C50060D0EE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C37FD8B31C6022C50060D0EE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C37FD8B61C6022C50060D0EE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -36,6 +35,7 @@
 		C37FD8BD1C6022C50060D0EE /* BackgroundTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BackgroundTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C37FD8C11C6022C50060D0EE /* BackgroundTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundTests.swift; sourceTree = "<group>"; };
 		C37FD8C31C6022C50060D0EE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C37FD8CC1C6023830060D0EE /* ColorViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ColorViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -77,8 +77,8 @@
 		C37FD8AB1C6022C50060D0EE /* Background */ = {
 			isa = PBXGroup;
 			children = (
+				C37FD8CC1C6023830060D0EE /* ColorViewController.swift */,
 				C37FD8AC1C6022C50060D0EE /* AppDelegate.swift */,
-				C37FD8AE1C6022C50060D0EE /* ViewController.swift */,
 				C37FD8B01C6022C50060D0EE /* Main.storyboard */,
 				C37FD8B31C6022C50060D0EE /* Assets.xcassets */,
 				C37FD8B51C6022C50060D0EE /* LaunchScreen.storyboard */,
@@ -199,7 +199,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C37FD8AF1C6022C50060D0EE /* ViewController.swift in Sources */,
+				C37FD8CD1C6023830060D0EE /* ColorViewController.swift in Sources */,
 				C37FD8AD1C6022C50060D0EE /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

@@ -1,0 +1,295 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C31734531CB803AB007FFE35 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31734521CB803AB007FFE35 /* AppDelegate.swift */; };
+		C31734551CB803AB007FFE35 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31734541CB803AB007FFE35 /* ViewController.swift */; };
+		C31734581CB803AB007FFE35 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C31734561CB803AB007FFE35 /* Main.storyboard */; };
+		C317345A1CB803AB007FFE35 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C31734591CB803AB007FFE35 /* Assets.xcassets */; };
+		C317345D1CB803AB007FFE35 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C317345B1CB803AB007FFE35 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C317344F1CB803AB007FFE35 /* RockPaperScissorsStretch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RockPaperScissorsStretch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C31734521CB803AB007FFE35 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C31734541CB803AB007FFE35 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C31734571CB803AB007FFE35 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C31734591CB803AB007FFE35 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C317345C1CB803AB007FFE35 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C317345E1CB803AB007FFE35 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C317344C1CB803AB007FFE35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C31734461CB803AA007FFE35 = {
+			isa = PBXGroup;
+			children = (
+				C31734511CB803AB007FFE35 /* RockPaperScissorsStretch */,
+				C31734501CB803AB007FFE35 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C31734501CB803AB007FFE35 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C317344F1CB803AB007FFE35 /* RockPaperScissorsStretch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C31734511CB803AB007FFE35 /* RockPaperScissorsStretch */ = {
+			isa = PBXGroup;
+			children = (
+				C31734521CB803AB007FFE35 /* AppDelegate.swift */,
+				C31734541CB803AB007FFE35 /* ViewController.swift */,
+				C31734561CB803AB007FFE35 /* Main.storyboard */,
+				C31734591CB803AB007FFE35 /* Assets.xcassets */,
+				C317345B1CB803AB007FFE35 /* LaunchScreen.storyboard */,
+				C317345E1CB803AB007FFE35 /* Info.plist */,
+			);
+			path = RockPaperScissorsStretch;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C317344E1CB803AB007FFE35 /* RockPaperScissorsStretch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C31734611CB803AB007FFE35 /* Build configuration list for PBXNativeTarget "RockPaperScissorsStretch" */;
+			buildPhases = (
+				C317344B1CB803AB007FFE35 /* Sources */,
+				C317344C1CB803AB007FFE35 /* Frameworks */,
+				C317344D1CB803AB007FFE35 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RockPaperScissorsStretch;
+			productName = RockPaperScissorsStretch;
+			productReference = C317344F1CB803AB007FFE35 /* RockPaperScissorsStretch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C31734471CB803AA007FFE35 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0730;
+				LastUpgradeCheck = 0730;
+				ORGANIZATIONNAME = Vints;
+				TargetAttributes = {
+					C317344E1CB803AB007FFE35 = {
+						CreatedOnToolsVersion = 7.3;
+					};
+				};
+			};
+			buildConfigurationList = C317344A1CB803AA007FFE35 /* Build configuration list for PBXProject "RockPaperScissorsStretch" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C31734461CB803AA007FFE35;
+			productRefGroup = C31734501CB803AB007FFE35 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C317344E1CB803AB007FFE35 /* RockPaperScissorsStretch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C317344D1CB803AB007FFE35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C317345D1CB803AB007FFE35 /* LaunchScreen.storyboard in Resources */,
+				C317345A1CB803AB007FFE35 /* Assets.xcassets in Resources */,
+				C31734581CB803AB007FFE35 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C317344B1CB803AB007FFE35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C31734551CB803AB007FFE35 /* ViewController.swift in Sources */,
+				C31734531CB803AB007FFE35 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		C31734561CB803AB007FFE35 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C31734571CB803AB007FFE35 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C317345B1CB803AB007FFE35 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C317345C1CB803AB007FFE35 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C317345F1CB803AB007FFE35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.3;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C31734601CB803AB007FFE35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C31734621CB803AB007FFE35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = RockPaperScissorsStretch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.RockPaperScissorsStretch";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C31734631CB803AB007FFE35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = RockPaperScissorsStretch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.RockPaperScissorsStretch";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C317344A1CB803AA007FFE35 /* Build configuration list for PBXProject "RockPaperScissorsStretch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C317345F1CB803AB007FFE35 /* Debug */,
+				C31734601CB803AB007FFE35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C31734611CB803AB007FFE35 /* Build configuration list for PBXNativeTarget "RockPaperScissorsStretch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C31734621CB803AB007FFE35 /* Debug */,
+				C31734631CB803AB007FFE35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C31734471CB803AA007FFE35 /* Project object */;
+}

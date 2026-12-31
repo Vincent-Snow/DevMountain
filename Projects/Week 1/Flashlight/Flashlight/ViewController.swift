@@ -11,12 +11,11 @@ import UIKit
 class ViewController: UIViewController {
 
     @IBOutlet weak var button: UIButton!
-    
-    var isOn: Bool = false
+    var isOn: Bool = true
     
     override func viewDidLoad() {
         super.viewDidLoad()
-        // Do any additional setup after loading the view, typically from a nib.
+    
     }
 
     override func didReceiveMemoryWarning() {
@@ -24,24 +23,28 @@ class ViewController: UIViewController {
         // Dispose of any resources that can be recreated.
     }
 
-    @IBAction func buttonTapped(sender: AnyObject) {
-        
-        if isOn {
-            self.isOn = false
-            
-            self.button.setTitle("On", forState: .Normal)
-            self.button.setTitleColor(UIColor.whiteColor(), forState: .Normal)
-            self.view.backgroundColor = UIColor.blackColor()
-            
-        } else {
-            self.isOn = true
-            
-            self.button.setTitle("Off", forState: .Normal)
-            self.button.setTitleColor(UIColor.blackColor(), forState: .Normal)
-            self.view.backgroundColor = UIColor.whiteColor()
-        }
-    
-    }
 
+@IBAction func buttonTapped(sender: UIButton) {
+        if isOn {
+            isOn = false
+            
+            self.view.backgroundColor = UIColor.whiteColor()
+            button.setTitle("ON", forState: .Normal)
+            button.setTitleColor(UIColor.blackColor(), forState: .Normal)
+        
+        } else {
+         
+            isOn = true
+            
+            self.view.backgroundColor = UIColor.blackColor()
+            button.setTitle("OFF", forState: .Normal)
+            button.setTitleColor(UIColor.whiteColor(), forState: .Normal)
+        }
+        
+        
+    
+    
+   
 }
 
+}

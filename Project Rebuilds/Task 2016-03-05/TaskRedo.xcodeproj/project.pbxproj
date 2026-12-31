@@ -8,22 +8,26 @@
 
 /* Begin PBXBuildFile section */
 		C34996F01C8BB0F5001AFCA4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34996EF1C8BB0F5001AFCA4 /* AppDelegate.swift */; };
-		C34996F21C8BB0F5001AFCA4 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34996F11C8BB0F5001AFCA4 /* ViewController.swift */; };
 		C34996F51C8BB0F5001AFCA4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34996F31C8BB0F5001AFCA4 /* Main.storyboard */; };
 		C34996F81C8BB0F5001AFCA4 /* TaskRedo.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C34996F61C8BB0F5001AFCA4 /* TaskRedo.xcdatamodeld */; };
 		C34996FA1C8BB0F5001AFCA4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C34996F91C8BB0F5001AFCA4 /* Assets.xcassets */; };
 		C34996FD1C8BB0F5001AFCA4 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34996FB1C8BB0F5001AFCA4 /* LaunchScreen.storyboard */; };
+		C34997051C8BB59B001AFCA4 /* TaskListTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34997041C8BB59B001AFCA4 /* TaskListTableViewController.swift */; };
+		C349979A1C8FCFD4001AFCA4 /* TaskDetailTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34997991C8FCFD4001AFCA4 /* TaskDetailTableViewController.swift */; };
+		C349979C1C8FD04B001AFCA4 /* Task.swift in Sources */ = {isa = PBXBuildFile; fileRef = C349979B1C8FD04B001AFCA4 /* Task.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		C34996EC1C8BB0F5001AFCA4 /* TaskRedo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TaskRedo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C34996EF1C8BB0F5001AFCA4 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C34996F11C8BB0F5001AFCA4 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		C34996F41C8BB0F5001AFCA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C34996F71C8BB0F5001AFCA4 /* TaskRedo.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = TaskRedo.xcdatamodel; sourceTree = "<group>"; };
 		C34996F91C8BB0F5001AFCA4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C34996FC1C8BB0F5001AFCA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C34996FE1C8BB0F5001AFCA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C34997041C8BB59B001AFCA4 /* TaskListTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TaskListTableViewController.swift; sourceTree = "<group>"; };
+		C34997991C8FCFD4001AFCA4 /* TaskDetailTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TaskDetailTableViewController.swift; sourceTree = "<group>"; };
+		C349979B1C8FD04B001AFCA4 /* Task.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Task.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -56,9 +60,11 @@
 		C34996EE1C8BB0F5001AFCA4 /* TaskRedo */ = {
 			isa = PBXGroup;
 			children = (
+				C34997041C8BB59B001AFCA4 /* TaskListTableViewController.swift */,
 				C34996EF1C8BB0F5001AFCA4 /* AppDelegate.swift */,
-				C34996F11C8BB0F5001AFCA4 /* ViewController.swift */,
 				C34996F31C8BB0F5001AFCA4 /* Main.storyboard */,
+				C34997991C8FCFD4001AFCA4 /* TaskDetailTableViewController.swift */,
+				C349979B1C8FD04B001AFCA4 /* Task.swift */,
 				C34996F91C8BB0F5001AFCA4 /* Assets.xcassets */,
 				C34996FB1C8BB0F5001AFCA4 /* LaunchScreen.storyboard */,
 				C34996FE1C8BB0F5001AFCA4 /* Info.plist */,
@@ -139,9 +145,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C34996F21C8BB0F5001AFCA4 /* ViewController.swift in Sources */,
+				C34997051C8BB59B001AFCA4 /* TaskListTableViewController.swift in Sources */,
 				C34996F81C8BB0F5001AFCA4 /* TaskRedo.xcdatamodeld in Sources */,
+				C349979C1C8FD04B001AFCA4 /* Task.swift in Sources */,
 				C34996F01C8BB0F5001AFCA4 /* AppDelegate.swift in Sources */,
+				C349979A1C8FCFD4001AFCA4 /* TaskDetailTableViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -291,6 +299,7 @@
 				C34997031C8BB0F5001AFCA4 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 

@@ -1,25 +1,137 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="6211" systemVersion="14A298i" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="9532" systemVersion="15D21" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES">
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="6204"/>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="9530"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
-        <scene sceneID="tne-QT-ifu">
+        <!--Login Signup Choice View Controller-->
+        <scene sceneID="tb8-0r-Syv">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="VnF-mT-eVQ" customClass="LoginSignupChoiceViewController" customModule="iMessage" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
-                        <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
-                        <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
+                        <viewControllerLayoutGuide type="top" id="4em-fD-mHS"/>
+                        <viewControllerLayoutGuide type="bottom" id="gxl-j5-0bR"/>
                     </layoutGuides>
-                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                    <view key="view" contentMode="scaleToFill" id="SC6-6z-ZeW">
                         <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="calibratedWhite"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="c81-Yw-q5L">
+                                <rect key="frame" x="20" y="64" width="560" height="401"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="tkA-YI-7jC">
+                                        <rect key="frame" x="0.0" y="0.0" width="560" height="134"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="iMessage" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8Bv-fz-Arf">
+                                                <rect key="frame" x="0.0" y="0.0" width="560" height="134"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="52"/>
+                                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qi8-ki-u92">
+                                        <rect key="frame" x="0.0" y="134" width="560" height="133"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Wyc-nm-j0L">
+                                                <rect key="frame" x="0.0" y="0.0" width="280" height="133"/>
+                                                <state key="normal" title="Login"/>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bik-j1-VVf" userLabel="Sign Up">
+                                                <rect key="frame" x="280" y="0.0" width="280" height="133"/>
+                                                <state key="normal" title="Sign Up"/>
+                                            </button>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="Wyc-nm-j0L" firstAttribute="width" secondItem="Bik-j1-VVf" secondAttribute="width" id="DNQ-10-0ve"/>
+                                        </constraints>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="xmm-a9-h7Y">
+                                        <rect key="frame" x="0.0" y="267" width="560" height="134"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Sc9-IA-KGM">
+                                                <rect key="frame" x="0.0" y="0.0" width="560" height="134"/>
+                                                <subviews>
+                                                    <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="username" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Zac-cw-p6f">
+                                                        <rect key="frame" x="0.0" y="0.0" width="560" height="67"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <textInputTraits key="textInputTraits"/>
+                                                    </textField>
+                                                    <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="zrt-QM-H7N">
+                                                        <rect key="frame" x="0.0" y="67" width="560" height="67"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
+                                                    </textField>
+                                                </subviews>
+                                                <constraints>
+                                                    <constraint firstItem="Zac-cw-p6f" firstAttribute="height" secondItem="zrt-QM-H7N" secondAttribute="height" id="vMV-8M-xv0"/>
+                                                </constraints>
+                                            </stackView>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="qi8-ki-u92" firstAttribute="height" secondItem="xmm-a9-h7Y" secondAttribute="height" id="pV6-iR-Yk8"/>
+                                    <constraint firstItem="tkA-YI-7jC" firstAttribute="height" secondItem="qi8-ki-u92" secondAttribute="height" id="zSH-xx-MQu"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="c81-Yw-q5L" secondAttribute="bottom" constant="135" id="ZHy-64-rwe"/>
+                            <constraint firstItem="c81-Yw-q5L" firstAttribute="top" secondItem="4em-fD-mHS" secondAttribute="bottom" constant="44" id="Zvf-WJ-e3P"/>
+                            <constraint firstItem="c81-Yw-q5L" firstAttribute="leading" secondItem="SC6-6z-ZeW" secondAttribute="leading" constant="20" id="bin-0M-l9e"/>
+                            <constraint firstAttribute="trailing" secondItem="c81-Yw-q5L" secondAttribute="trailing" constant="20" id="xso-Rf-ZUc"/>
+                        </constraints>
                     </view>
+                    <navigationItem key="navigationItem" id="2Q6-JH-smT"/>
                 </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="M2o-iv-3DN" userLabel="First Responder" sceneMemberID="firstResponder"/>
+                <stackView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" axis="vertical" id="njl-dS-lbK">
+                    <rect key="frame" x="0.0" y="0.0" width="280" height="279"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                    <subviews>
+                        <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="username" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Q51-Yq-4Qf">
+                            <rect key="frame" x="0.0" y="0.0" width="280" height="47"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                        </textField>
+                        <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="email" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="ejg-cZ-XM8">
+                            <rect key="frame" x="0.0" y="47" width="280" height="46"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                        </textField>
+                        <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="DaK-h0-8vf">
+                            <rect key="frame" x="0.0" y="93" width="280" height="47"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
+                        </textField>
+                        <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="bio" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="ueu-72-6hW">
+                            <rect key="frame" x="0.0" y="140" width="280" height="46"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                        </textField>
+                        <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="website url" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="EwH-xX-vSU">
+                            <rect key="frame" x="0.0" y="186" width="280" height="47"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                        </textField>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="y26-JJ-cS3">
+                            <rect key="frame" x="0.0" y="233" width="280" height="46"/>
+                            <state key="normal" title="Action"/>
+                        </button>
+                    </subviews>
+                    <constraints>
+                        <constraint firstItem="ejg-cZ-XM8" firstAttribute="height" secondItem="DaK-h0-8vf" secondAttribute="height" id="U0D-6t-g7E"/>
+                        <constraint firstItem="DaK-h0-8vf" firstAttribute="height" secondItem="ueu-72-6hW" secondAttribute="height" id="XNI-ff-cbk"/>
+                        <constraint firstItem="EwH-xX-vSU" firstAttribute="height" secondItem="y26-JJ-cS3" secondAttribute="height" id="Zwg-Uz-F4M"/>
+                        <constraint firstItem="Q51-Yq-4Qf" firstAttribute="height" secondItem="ejg-cZ-XM8" secondAttribute="height" id="b67-bx-SE4"/>
+                        <constraint firstItem="ueu-72-6hW" firstAttribute="height" secondItem="EwH-xX-vSU" secondAttribute="height" id="p2S-0E-M5N"/>
+                    </constraints>
+                </stackView>
             </objects>
+            <point key="canvasLocation" x="-155" y="410"/>
         </scene>
     </scenes>
 </document>

@@ -13,7 +13,28 @@
 		C3828ED51C86389400683FDE /* FirebaseAuth.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C3828ED31C86389400683FDE /* FirebaseAuth.xcdatamodeld */; };
 		C3828ED71C86389400683FDE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3828ED61C86389400683FDE /* Assets.xcassets */; };
 		C3828EDA1C86389400683FDE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3828ED81C86389400683FDE /* LaunchScreen.storyboard */; };
+		C3828EE31C863BAB00683FDE /* Firebase.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C3828EE11C863B8E00683FDE /* Firebase.framework */; };
+		C3828EE41C863BAB00683FDE /* Firebase.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = C3828EE11C863B8E00683FDE /* Firebase.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		C3828EE71C863BB100683FDE /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C3828EE61C863BB100683FDE /* CFNetwork.framework */; };
+		C3828EE91C863BB600683FDE /* libc++.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = C3828EE81C863BB600683FDE /* libc++.tbd */; };
+		C3828EEB1C863BBE00683FDE /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C3828EEA1C863BBE00683FDE /* Security.framework */; };
+		C3828EED1C863BC900683FDE /* libicucore.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = C3828EEC1C863BC900683FDE /* libicucore.tbd */; };
+		C3828EEF1C863BD200683FDE /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C3828EEE1C863BD200683FDE /* SystemConfiguration.framework */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C3828EE51C863BAB00683FDE /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				C3828EE41C863BAB00683FDE /* Firebase.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		C3828EC91C86389300683FDE /* FirebaseAuth.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FirebaseAuth.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -24,6 +45,12 @@
 		C3828ED61C86389400683FDE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C3828ED91C86389400683FDE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C3828EDB1C86389400683FDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C3828EE11C863B8E00683FDE /* Firebase.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Firebase.framework; path = FirebaseAuth/Firebase.framework; sourceTree = "<group>"; };
+		C3828EE61C863BB100683FDE /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = System/Library/Frameworks/CFNetwork.framework; sourceTree = SDKROOT; };
+		C3828EE81C863BB600683FDE /* libc++.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libc++.tbd"; path = "usr/lib/libc++.tbd"; sourceTree = SDKROOT; };
+		C3828EEA1C863BBE00683FDE /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		C3828EEC1C863BC900683FDE /* libicucore.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libicucore.tbd; path = usr/lib/libicucore.tbd; sourceTree = SDKROOT; };
+		C3828EEE1C863BD200683FDE /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = System/Library/Frameworks/SystemConfiguration.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -31,6 +58,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C3828EEF1C863BD200683FDE /* SystemConfiguration.framework in Frameworks */,
+				C3828EED1C863BC900683FDE /* libicucore.tbd in Frameworks */,
+				C3828EEB1C863BBE00683FDE /* Security.framework in Frameworks */,
+				C3828EE91C863BB600683FDE /* libc++.tbd in Frameworks */,
+				C3828EE71C863BB100683FDE /* CFNetwork.framework in Frameworks */,
+				C3828EE31C863BAB00683FDE /* Firebase.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -40,6 +73,7 @@
 		C3828EC01C86389300683FDE = {
 			isa = PBXGroup;
 			children = (
+				C3828EF01C863BF100683FDE /* Frameworks */,
 				C3828ECB1C86389400683FDE /* FirebaseAuth */,
 				C3828ECA1C86389300683FDE /* Products */,
 			);
@@ -67,6 +101,19 @@
 			path = FirebaseAuth;
 			sourceTree = "<group>";
 		};
+		C3828EF01C863BF100683FDE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C3828EEE1C863BD200683FDE /* SystemConfiguration.framework */,
+				C3828EEC1C863BC900683FDE /* libicucore.tbd */,
+				C3828EEA1C863BBE00683FDE /* Security.framework */,
+				C3828EE81C863BB600683FDE /* libc++.tbd */,
+				C3828EE11C863B8E00683FDE /* Firebase.framework */,
+				C3828EE61C863BB100683FDE /* CFNetwork.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -77,6 +124,7 @@
 				C3828EC51C86389300683FDE /* Sources */,
 				C3828EC61C86389300683FDE /* Frameworks */,
 				C3828EC71C86389300683FDE /* Resources */,
+				C3828EE51C863BAB00683FDE /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -254,6 +302,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/FirebaseAuth",
+				);
 				INFOPLIST_FILE = FirebaseAuth/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.FirebaseAuth";
@@ -265,6 +317,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/FirebaseAuth",
+				);
 				INFOPLIST_FILE = FirebaseAuth/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.FirebaseAuth";

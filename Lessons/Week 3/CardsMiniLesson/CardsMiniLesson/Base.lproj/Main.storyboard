@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="6211" systemVersion="14A298i" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="10116" systemVersion="15E65" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="BYZ-38-t0r">
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="6204"/>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="10085"/>
     </dependencies>
     <scenes>
         <!--View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="CardsMiniLesson" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
                         <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
                         <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
@@ -15,11 +16,59 @@
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
                         <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="w4Z-np-GZu">
+                                <rect key="frame" x="129" y="28" width="343" height="383"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="383" id="fei-p6-NFc"/>
+                                    <constraint firstAttribute="width" constant="343" id="uyP-dq-VW5"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="iAy-hY-4hN">
+                                <rect key="frame" x="129" y="498" width="343" height="54"/>
+                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="bPw-3m-i3l"/>
+                                    <constraint firstAttribute="width" constant="343" id="cy2-7R-zQR"/>
+                                </constraints>
+                                <state key="normal" title="Tap to Draw Card">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornderRadius">
+                                        <integer key="value" value="4"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="drawCardButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Tud-6G-gsH"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8vc-7n-2SW">
+                                <rect key="frame" x="129" y="434" width="343" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="iAy-hY-4hN" firstAttribute="trailing" secondItem="8vc-7n-2SW" secondAttribute="trailing" id="TgV-FZ-hg8"/>
+                            <constraint firstItem="w4Z-np-GZu" firstAttribute="top" secondItem="y3c-jy-aDJ" secondAttribute="bottom" constant="8" id="U6b-ad-fuc"/>
+                            <constraint firstItem="8vc-7n-2SW" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="W2f-Zf-RYS"/>
+                            <constraint firstItem="8vc-7n-2SW" firstAttribute="top" secondItem="w4Z-np-GZu" secondAttribute="bottom" constant="23" id="ece-9Q-Qxc"/>
+                            <constraint firstItem="w4Z-np-GZu" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="iyH-2r-Tkn"/>
+                            <constraint firstItem="iAy-hY-4hN" firstAttribute="leading" secondItem="8vc-7n-2SW" secondAttribute="leading" id="lHS-NM-dPR"/>
+                            <constraint firstItem="iAy-hY-4hN" firstAttribute="top" secondItem="8vc-7n-2SW" secondAttribute="bottom" constant="43" id="sGt-gh-ozy"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="imageView" destination="w4Z-np-GZu" id="wpR-JB-8bJ"/>
+                        <outlet property="suitValueLabel" destination="8vc-7n-2SW" id="8bi-JF-Ugs"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="305" y="370"/>
         </scene>
     </scenes>
 </document>

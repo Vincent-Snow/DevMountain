@@ -17,6 +17,7 @@
 		C322E17F1CC6974D005F3E57 /* CardController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C322E17E1CC6974D005F3E57 /* CardController.swift */; };
 		C322E1811CC697ED005F3E57 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = C322E1801CC697ED005F3E57 /* Card.swift */; };
 		C322E1831CC6A683005F3E57 /* ImageController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C322E1821CC6A683005F3E57 /* ImageController.swift */; };
+		C358E5441CD0000A002FF720 /* ResultsCollectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C358E5431CD0000A002FF720 /* ResultsCollectionViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -32,6 +33,7 @@
 		C322E17E1CC6974D005F3E57 /* CardController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CardController.swift; sourceTree = "<group>"; };
 		C322E1801CC697ED005F3E57 /* Card.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
 		C322E1821CC6A683005F3E57 /* ImageController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ImageController.swift; sourceTree = "<group>"; };
+		C358E5431CD0000A002FF720 /* ResultsCollectionViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ResultsCollectionViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -70,6 +72,7 @@
 				C322E16A1CC6911A005F3E57 /* ViewController.swift */,
 				C322E17C1CC696CF005F3E57 /* GameController.swift */,
 				C322E17E1CC6974D005F3E57 /* CardController.swift */,
+				C358E5431CD0000A002FF720 /* ResultsCollectionViewController.swift */,
 				C322E1801CC697ED005F3E57 /* Card.swift */,
 				C322E16C1CC6911A005F3E57 /* Main.storyboard */,
 				C322E16F1CC6911A005F3E57 /* Assets.xcassets */,
@@ -155,6 +158,7 @@
 				C322E1811CC697ED005F3E57 /* Card.swift in Sources */,
 				C322E16B1CC6911A005F3E57 /* ViewController.swift in Sources */,
 				C322E17D1CC696CF005F3E57 /* GameController.swift in Sources */,
+				C358E5441CD0000A002FF720 /* ResultsCollectionViewController.swift in Sources */,
 				C322E1691CC6911A005F3E57 /* AppDelegate.swift in Sources */,
 				C322E17B1CC6912D005F3E57 /* NetworkController.swift in Sources */,
 			);
@@ -308,6 +312,7 @@
 				C322E1791CC6911A005F3E57 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};

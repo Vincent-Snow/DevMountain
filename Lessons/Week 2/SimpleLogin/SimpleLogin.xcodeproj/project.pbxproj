@@ -8,20 +8,20 @@
 
 /* Begin PBXBuildFile section */
 		C390FBBF1C6BD68B00C7F369 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C390FBBE1C6BD68B00C7F369 /* AppDelegate.swift */; };
-		C390FBC11C6BD68B00C7F369 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C390FBC01C6BD68B00C7F369 /* ViewController.swift */; };
 		C390FBC41C6BD68B00C7F369 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C390FBC21C6BD68B00C7F369 /* Main.storyboard */; };
 		C390FBC61C6BD68B00C7F369 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C390FBC51C6BD68B00C7F369 /* Assets.xcassets */; };
 		C390FBC91C6BD68B00C7F369 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C390FBC71C6BD68B00C7F369 /* LaunchScreen.storyboard */; };
+		C390FBD11C6BD83C00C7F369 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C390FBD01C6BD83C00C7F369 /* LoginViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		C390FBBB1C6BD68B00C7F369 /* SimpleLogin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SimpleLogin.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C390FBBE1C6BD68B00C7F369 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C390FBC01C6BD68B00C7F369 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		C390FBC31C6BD68B00C7F369 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C390FBC51C6BD68B00C7F369 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C390FBC81C6BD68B00C7F369 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C390FBCA1C6BD68B00C7F369 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C390FBD01C6BD83C00C7F369 /* LoginViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,8 +55,8 @@
 			isa = PBXGroup;
 			children = (
 				C390FBBE1C6BD68B00C7F369 /* AppDelegate.swift */,
-				C390FBC01C6BD68B00C7F369 /* ViewController.swift */,
 				C390FBC21C6BD68B00C7F369 /* Main.storyboard */,
+				C390FBD01C6BD83C00C7F369 /* LoginViewController.swift */,
 				C390FBC51C6BD68B00C7F369 /* Assets.xcassets */,
 				C390FBC71C6BD68B00C7F369 /* LaunchScreen.storyboard */,
 				C390FBCA1C6BD68B00C7F369 /* Info.plist */,
@@ -136,7 +136,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C390FBC11C6BD68B00C7F369 /* ViewController.swift in Sources */,
+				C390FBD11C6BD83C00C7F369 /* LoginViewController.swift in Sources */,
 				C390FBBF1C6BD68B00C7F369 /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

@@ -13,6 +13,18 @@ class ViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view, typically from a nib.
+        
+//        let myView = UIView()
+//        
+//        myView.frame = CGRectMake(10, 20, 50, 100)
+//        myView.backgroundColor = .whiteColor()
+//        
+//        self.view.addSubview(myView)
+//        
+//        
+//        view.backgroundColor = UIColor.blackColor()
+        
+        
     }
 
     override func didReceiveMemoryWarning() {

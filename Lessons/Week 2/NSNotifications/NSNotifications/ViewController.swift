@@ -8,6 +8,9 @@
 
 import UIKit
 
+let notificationKey = "notifyKey"
+let colorNotificationKey = "colorKey"
+
 class ViewController: UIViewController {
 
     override func viewDidLoad() {
@@ -20,6 +23,15 @@ class ViewController: UIViewController {
         // Dispose of any resources that can be recreated.
     }
 
+    @IBAction func notifyButtonPressed(sender: AnyObject) {
+        
+        NSNotificationCenter.defaultCenter().postNotificationName(notificationKey, object: self)
+    }
+    
+    @IBAction func changeColorButton(sender: AnyObject) {
+        
+        NSNotificationCenter.defaultCenter().postNotificationName(colorNotificationKey, object: self)
+    }
 
 }
 

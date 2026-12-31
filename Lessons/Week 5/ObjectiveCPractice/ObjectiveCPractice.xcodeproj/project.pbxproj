@@ -9,11 +9,14 @@
 /* Begin PBXBuildFile section */
 		C34996961C88D099001AFCA4 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C34996951C88D099001AFCA4 /* main.m */; };
 		C34996991C88D099001AFCA4 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C34996981C88D099001AFCA4 /* AppDelegate.m */; };
-		C349969C1C88D099001AFCA4 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C349969B1C88D099001AFCA4 /* ViewController.m */; };
 		C349969F1C88D099001AFCA4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C349969D1C88D099001AFCA4 /* Main.storyboard */; };
 		C34996A21C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C34996A01C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodeld */; };
 		C34996A41C88D099001AFCA4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C34996A31C88D099001AFCA4 /* Assets.xcassets */; };
 		C34996A71C88D099001AFCA4 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34996A51C88D099001AFCA4 /* LaunchScreen.storyboard */; };
+		C34996B01C88D171001AFCA4 /* StudentTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C34996AF1C88D171001AFCA4 /* StudentTableViewController.m */; };
+		C34996B21C88D1B2001AFCA4 /* Student.m in Sources */ = {isa = PBXBuildFile; fileRef = C34996B11C88D1B2001AFCA4 /* Student.m */; };
+		C34996B51C88D1C6001AFCA4 /* StudentController.m in Sources */ = {isa = PBXBuildFile; fileRef = C34996B41C88D1C6001AFCA4 /* StudentController.m */; };
+		C34996B91C88DB73001AFCA4 /* AlertController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34996B81C88DB73001AFCA4 /* AlertController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -21,13 +24,19 @@
 		C34996951C88D099001AFCA4 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		C34996971C88D099001AFCA4 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		C34996981C88D099001AFCA4 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
-		C349969A1C88D099001AFCA4 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
-		C349969B1C88D099001AFCA4 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
 		C349969E1C88D099001AFCA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C34996A11C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ObjectiveCPractice.xcdatamodel; sourceTree = "<group>"; };
 		C34996A31C88D099001AFCA4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C34996A61C88D099001AFCA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C34996A81C88D099001AFCA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C34996AE1C88D171001AFCA4 /* StudentTableViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = StudentTableViewController.h; sourceTree = "<group>"; };
+		C34996AF1C88D171001AFCA4 /* StudentTableViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = StudentTableViewController.m; sourceTree = "<group>"; };
+		C34996B11C88D1B2001AFCA4 /* Student.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Student.m; sourceTree = "<group>"; };
+		C34996B31C88D1BA001AFCA4 /* Student.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Student.h; sourceTree = "<group>"; };
+		C34996B41C88D1C6001AFCA4 /* StudentController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = StudentController.m; sourceTree = "<group>"; };
+		C34996B61C88D1CE001AFCA4 /* StudentController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = StudentController.h; sourceTree = "<group>"; };
+		C34996B71C88DB73001AFCA4 /* ObjectiveCPractice-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ObjectiveCPractice-Bridging-Header.h"; sourceTree = "<group>"; };
+		C34996B81C88DB73001AFCA4 /* AlertController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AlertController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -62,14 +71,20 @@
 			children = (
 				C34996971C88D099001AFCA4 /* AppDelegate.h */,
 				C34996981C88D099001AFCA4 /* AppDelegate.m */,
-				C349969A1C88D099001AFCA4 /* ViewController.h */,
-				C349969B1C88D099001AFCA4 /* ViewController.m */,
 				C349969D1C88D099001AFCA4 /* Main.storyboard */,
+				C34996B81C88DB73001AFCA4 /* AlertController.swift */,
+				C34996AE1C88D171001AFCA4 /* StudentTableViewController.h */,
+				C34996AF1C88D171001AFCA4 /* StudentTableViewController.m */,
+				C34996B11C88D1B2001AFCA4 /* Student.m */,
+				C34996B31C88D1BA001AFCA4 /* Student.h */,
+				C34996B61C88D1CE001AFCA4 /* StudentController.h */,
+				C34996B41C88D1C6001AFCA4 /* StudentController.m */,
 				C34996A31C88D099001AFCA4 /* Assets.xcassets */,
 				C34996A51C88D099001AFCA4 /* LaunchScreen.storyboard */,
 				C34996A81C88D099001AFCA4 /* Info.plist */,
 				C34996A01C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodeld */,
 				C34996941C88D099001AFCA4 /* Supporting Files */,
+				C34996B71C88DB73001AFCA4 /* ObjectiveCPractice-Bridging-Header.h */,
 			);
 			path = ObjectiveCPractice;
 			sourceTree = "<group>";
@@ -154,9 +169,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				C34996A21C88D099001AFCA4 /* ObjectiveCPractice.xcdatamodeld in Sources */,
-				C349969C1C88D099001AFCA4 /* ViewController.m in Sources */,
+				C34996B01C88D171001AFCA4 /* StudentTableViewController.m in Sources */,
+				C34996B21C88D1B2001AFCA4 /* Student.m in Sources */,
 				C34996991C88D099001AFCA4 /* AppDelegate.m in Sources */,
+				C34996B91C88DB73001AFCA4 /* AlertController.swift in Sources */,
 				C34996961C88D099001AFCA4 /* main.m in Sources */,
+				C34996B51C88D1C6001AFCA4 /* StudentController.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -268,10 +286,14 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				DEFINES_MODULE = YES;
 				INFOPLIST_FILE = ObjectiveCPractice/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.ObjectiveCPractice";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "ObjectiveCPractice/ObjectiveCPractice-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
 		};
@@ -279,10 +301,13 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				DEFINES_MODULE = YES;
 				INFOPLIST_FILE = ObjectiveCPractice/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.ObjectiveCPractice";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "ObjectiveCPractice/ObjectiveCPractice-Bridging-Header.h";
 			};
 			name = Release;
 		};

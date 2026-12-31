@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="10116" systemVersion="15E65" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="TWw-jx-23n">
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="10085"/>
+        <capability name="Constraints to layout margins" minToolsVersion="6.0"/>
+    </dependencies>
+    <scenes>
+        <!--Entry List Table View Controller-->
+        <scene sceneID="utL-ub-5Ni">
+            <objects>
+                <tableViewController id="qZX-rR-yLA" customClass="EntryListTableViewController" customModule="Journal" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" id="ocr-XH-dmI">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="entryCell" id="nH2-B6-rFT">
+                                <rect key="frame" x="0.0" y="92" width="600" height="44"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="nH2-B6-rFT" id="qS3-4V-m5f">
+                                    <rect key="frame" x="0.0" y="0.0" width="600" height="43"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                </tableViewCellContentView>
+                                <connections>
+                                    <segue destination="DIg-gN-dUT" kind="show" identifier="toEditEntry" id="rN0-1k-Cdq"/>
+                                </connections>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="qZX-rR-yLA" id="6gz-Vs-Cix"/>
+                            <outlet property="delegate" destination="qZX-rR-yLA" id="ARK-7X-wsZ"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" id="Xvn-52-9Ns">
+                        <barButtonItem key="rightBarButtonItem" systemItem="add" id="Crs-vi-Fw6">
+                            <connections>
+                                <action selector="addEntryButtonTapped:" destination="qZX-rR-yLA" id="Trv-uw-YzX"/>
+                                <segue destination="DIg-gN-dUT" kind="show" identifier="toAddEntry" id="OHP-Jq-1Da"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7hB-oF-S7V" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1195" y="397"/>
+        </scene>
+        <!--Entry Detail View Controller-->
+        <scene sceneID="FT1-31-Sl8">
+            <objects>
+                <viewController id="DIg-gN-dUT" customClass="EntryDetailViewController" customModule="Journal" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="qKE-QM-C3W"/>
+                        <viewControllerLayoutGuide type="bottom" id="6Mc-mF-Qv6"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="Gul-8i-sHw">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="PEG-UK-oWd">
+                                <rect key="frame" x="269" y="532" width="61" height="30"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="61" id="R50-gM-sWi"/>
+                                </constraints>
+                                <state key="normal" title="Clear"/>
+                                <connections>
+                                    <action selector="clearButtonTapped:" destination="DIg-gN-dUT" eventType="touchUpInside" id="GdX-Me-Tqs"/>
+                                </connections>
+                            </button>
+                            <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="SYN-OE-OSG">
+                                <rect key="frame" x="20" y="104" width="560" height="30"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                                <connections>
+                                    <outlet property="delegate" destination="DIg-gN-dUT" id="gix-m9-qXM"/>
+                                </connections>
+                            </textField>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="D2L-Np-eTD">
+                                <rect key="frame" x="20" y="161" width="560" height="350"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="350" id="QtK-j4-eRV"/>
+                                </constraints>
+                                <string key="text">Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.</string>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="PEG-UK-oWd" firstAttribute="top" secondItem="D2L-Np-eTD" secondAttribute="bottom" constant="21" id="0rc-Po-A4Q"/>
+                            <constraint firstItem="D2L-Np-eTD" firstAttribute="trailing" secondItem="SYN-OE-OSG" secondAttribute="trailing" id="6Oa-Yp-5Ta"/>
+                            <constraint firstItem="D2L-Np-eTD" firstAttribute="centerX" secondItem="Gul-8i-sHw" secondAttribute="centerX" id="GUq-kt-2gz"/>
+                            <constraint firstItem="D2L-Np-eTD" firstAttribute="leading" secondItem="SYN-OE-OSG" secondAttribute="leading" id="PL3-C2-GpG"/>
+                            <constraint firstItem="SYN-OE-OSG" firstAttribute="top" secondItem="qKE-QM-C3W" secondAttribute="bottom" constant="40" id="T3L-mH-a8a"/>
+                            <constraint firstItem="PEG-UK-oWd" firstAttribute="centerX" secondItem="Gul-8i-sHw" secondAttribute="centerX" id="Udp-Jo-aPO"/>
+                            <constraint firstItem="D2L-Np-eTD" firstAttribute="centerX" secondItem="PEG-UK-oWd" secondAttribute="centerX" id="k9v-Hu-wwT"/>
+                            <constraint firstItem="SYN-OE-OSG" firstAttribute="leading" secondItem="Gul-8i-sHw" secondAttribute="leadingMargin" id="m6a-fp-MMY"/>
+                            <constraint firstItem="D2L-Np-eTD" firstAttribute="top" secondItem="SYN-OE-OSG" secondAttribute="bottom" constant="27" id="pE8-2O-Qfc"/>
+                            <constraint firstItem="SYN-OE-OSG" firstAttribute="trailing" secondItem="Gul-8i-sHw" secondAttribute="trailingMargin" id="qH7-kO-3x5"/>
+                            <constraint firstItem="6Mc-mF-Qv6" firstAttribute="top" secondItem="PEG-UK-oWd" secondAttribute="bottom" constant="38" id="tgQ-2G-DN1"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="ZbI-le-CNH">
+                        <barButtonItem key="rightBarButtonItem" title="Save" id="Y1q-Bz-cjs">
+                            <connections>
+                                <action selector="saveButtonTapped:" destination="DIg-gN-dUT" id="hbg-5d-yLR"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="bodyTextField" destination="D2L-Np-eTD" id="hBo-YC-yXe"/>
+                        <outlet property="titleTextField" destination="SYN-OE-OSG" id="ti2-82-86v"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Re1-D2-LRm" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1936" y="387"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="ovl-GH-R9q">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="TWw-jx-23n" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Kwl-Fa-uLU">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="qZX-rR-yLA" kind="relationship" relationship="rootViewController" id="JD2-5t-F8j"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="zGx-ri-fvr" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="383" y="397"/>
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        <segue reference="rN0-1k-Cdq"/>
+    </inferredMetricsTieBreakers>
+</document>

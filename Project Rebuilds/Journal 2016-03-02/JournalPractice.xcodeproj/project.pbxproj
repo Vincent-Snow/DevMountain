@@ -8,22 +8,28 @@
 
 /* Begin PBXBuildFile section */
 		C3828F021C87773200683FDE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3828F011C87773200683FDE /* AppDelegate.swift */; };
-		C3828F041C87773200683FDE /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3828F031C87773200683FDE /* ViewController.swift */; };
 		C3828F071C87773200683FDE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3828F051C87773200683FDE /* Main.storyboard */; };
 		C3828F0A1C87773200683FDE /* JournalPractice.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C3828F081C87773200683FDE /* JournalPractice.xcdatamodeld */; };
 		C3828F0C1C87773200683FDE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3828F0B1C87773200683FDE /* Assets.xcassets */; };
 		C3828F0F1C87773200683FDE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3828F0D1C87773200683FDE /* LaunchScreen.storyboard */; };
+		C3828F171C87775700683FDE /* Entry.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3828F161C87775700683FDE /* Entry.swift */; };
+		C3828F191C8778C900683FDE /* EntryController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3828F181C8778C900683FDE /* EntryController.swift */; };
+		C3828F1B1C877BCC00683FDE /* EntryListTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3828F1A1C877BCC00683FDE /* EntryListTableViewController.swift */; };
+		C3828F501C87A2E200683FDE /* EntryDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3828F4F1C87A2E200683FDE /* EntryDetailViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		C3828EFE1C87773200683FDE /* JournalPractice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JournalPractice.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C3828F011C87773200683FDE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C3828F031C87773200683FDE /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		C3828F061C87773200683FDE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C3828F091C87773200683FDE /* JournalPractice.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = JournalPractice.xcdatamodel; sourceTree = "<group>"; };
 		C3828F0B1C87773200683FDE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C3828F0E1C87773200683FDE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C3828F101C87773200683FDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C3828F161C87775700683FDE /* Entry.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Entry.swift; sourceTree = "<group>"; };
+		C3828F181C8778C900683FDE /* EntryController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EntryController.swift; sourceTree = "<group>"; };
+		C3828F1A1C877BCC00683FDE /* EntryListTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EntryListTableViewController.swift; sourceTree = "<group>"; };
+		C3828F4F1C87A2E200683FDE /* EntryDetailViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EntryDetailViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -57,8 +63,11 @@
 			isa = PBXGroup;
 			children = (
 				C3828F011C87773200683FDE /* AppDelegate.swift */,
-				C3828F031C87773200683FDE /* ViewController.swift */,
+				C3828F161C87775700683FDE /* Entry.swift */,
+				C3828F181C8778C900683FDE /* EntryController.swift */,
+				C3828F1A1C877BCC00683FDE /* EntryListTableViewController.swift */,
 				C3828F051C87773200683FDE /* Main.storyboard */,
+				C3828F4F1C87A2E200683FDE /* EntryDetailViewController.swift */,
 				C3828F0B1C87773200683FDE /* Assets.xcassets */,
 				C3828F0D1C87773200683FDE /* LaunchScreen.storyboard */,
 				C3828F101C87773200683FDE /* Info.plist */,
@@ -139,8 +148,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C3828F041C87773200683FDE /* ViewController.swift in Sources */,
+				C3828F171C87775700683FDE /* Entry.swift in Sources */,
+				C3828F1B1C877BCC00683FDE /* EntryListTableViewController.swift in Sources */,
+				C3828F191C8778C900683FDE /* EntryController.swift in Sources */,
 				C3828F0A1C87773200683FDE /* JournalPractice.xcdatamodeld in Sources */,
+				C3828F501C87A2E200683FDE /* EntryDetailViewController.swift in Sources */,
 				C3828F021C87773200683FDE /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

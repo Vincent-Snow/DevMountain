@@ -8,11 +8,11 @@
 
 /* Begin PBXBuildFile section */
 		C37FD87F1C601F390060D0EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37FD87E1C601F390060D0EE /* AppDelegate.swift */; };
-		C37FD8811C601F390060D0EE /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37FD8801C601F390060D0EE /* ViewController.swift */; };
 		C37FD8841C601F390060D0EE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C37FD8821C601F390060D0EE /* Main.storyboard */; };
 		C37FD8861C601F390060D0EE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C37FD8851C601F390060D0EE /* Assets.xcassets */; };
 		C37FD8891C601F390060D0EE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C37FD8871C601F390060D0EE /* LaunchScreen.storyboard */; };
 		C37FD8941C601F390060D0EE /* viewControllersTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37FD8931C601F390060D0EE /* viewControllersTests.swift */; };
+		C37FD89F1C601FEA0060D0EE /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37FD89E1C601FEA0060D0EE /* MainViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -28,7 +28,6 @@
 /* Begin PBXFileReference section */
 		C37FD87B1C601F390060D0EE /* viewControllers.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = viewControllers.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C37FD87E1C601F390060D0EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C37FD8801C601F390060D0EE /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		C37FD8831C601F390060D0EE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C37FD8851C601F390060D0EE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C37FD8881C601F390060D0EE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -36,6 +35,7 @@
 		C37FD88F1C601F390060D0EE /* viewControllersTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = viewControllersTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C37FD8931C601F390060D0EE /* viewControllersTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = viewControllersTests.swift; sourceTree = "<group>"; };
 		C37FD8951C601F390060D0EE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C37FD89E1C601FEA0060D0EE /* MainViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -78,11 +78,11 @@
 			isa = PBXGroup;
 			children = (
 				C37FD87E1C601F390060D0EE /* AppDelegate.swift */,
-				C37FD8801C601F390060D0EE /* ViewController.swift */,
 				C37FD8821C601F390060D0EE /* Main.storyboard */,
 				C37FD8851C601F390060D0EE /* Assets.xcassets */,
 				C37FD8871C601F390060D0EE /* LaunchScreen.storyboard */,
 				C37FD88A1C601F390060D0EE /* Info.plist */,
+				C37FD89E1C601FEA0060D0EE /* MainViewController.swift */,
 			);
 			path = viewControllers;
 			sourceTree = "<group>";
@@ -199,8 +199,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C37FD8811C601F390060D0EE /* ViewController.swift in Sources */,
 				C37FD87F1C601F390060D0EE /* AppDelegate.swift in Sources */,
+				C37FD89F1C601FEA0060D0EE /* MainViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

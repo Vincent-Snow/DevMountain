@@ -7,27 +7,34 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		C3828F5F1C88061500683FDE /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828F5E1C88061500683FDE /* main.m */; };
 		C3828F621C88061500683FDE /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828F611C88061500683FDE /* AppDelegate.m */; };
-		C3828F651C88061500683FDE /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828F641C88061500683FDE /* ViewController.m */; };
 		C3828F681C88061500683FDE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3828F661C88061500683FDE /* Main.storyboard */; };
 		C3828F6B1C88061500683FDE /* SolarSystem.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C3828F691C88061500683FDE /* SolarSystem.xcdatamodeld */; };
 		C3828F6D1C88061500683FDE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3828F6C1C88061500683FDE /* Assets.xcassets */; };
 		C3828F701C88061500683FDE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C3828F6E1C88061500683FDE /* LaunchScreen.storyboard */; };
+		C3828F791C88079C00683FDE /* Planet.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828F781C88079C00683FDE /* Planet.m */; };
+		C3828F7D1C880B5C00683FDE /* PlanetController.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828F7C1C880B5C00683FDE /* PlanetController.m */; };
+		C3828F801C880DA100683FDE /* PlanetListViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828F7F1C880DA100683FDE /* PlanetListViewController.m */; };
+		C3828F831C88104400683FDE /* PlanetDetailViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C3828F821C88104400683FDE /* PlanetDetailViewController.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		C3828F5A1C88061500683FDE /* SolarSystem.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SolarSystem.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		C3828F5E1C88061500683FDE /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		C3828F601C88061500683FDE /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		C3828F611C88061500683FDE /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
-		C3828F631C88061500683FDE /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
-		C3828F641C88061500683FDE /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
 		C3828F671C88061500683FDE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C3828F6A1C88061500683FDE /* SolarSystem.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = SolarSystem.xcdatamodel; sourceTree = "<group>"; };
 		C3828F6C1C88061500683FDE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C3828F6F1C88061500683FDE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C3828F711C88061500683FDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C3828F771C88079C00683FDE /* Planet.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Planet.h; sourceTree = "<group>"; };
+		C3828F781C88079C00683FDE /* Planet.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Planet.m; sourceTree = "<group>"; };
+		C3828F7B1C880B5C00683FDE /* PlanetController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PlanetController.h; sourceTree = "<group>"; };
+		C3828F7C1C880B5C00683FDE /* PlanetController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PlanetController.m; sourceTree = "<group>"; };
+		C3828F7E1C880DA100683FDE /* PlanetListViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PlanetListViewController.h; sourceTree = "<group>"; };
+		C3828F7F1C880DA100683FDE /* PlanetListViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PlanetListViewController.m; sourceTree = "<group>"; };
+		C3828F811C88104400683FDE /* PlanetDetailViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PlanetDetailViewController.h; sourceTree = "<group>"; };
+		C3828F821C88104400683FDE /* PlanetDetailViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PlanetDetailViewController.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -62,8 +69,6 @@
 			children = (
 				C3828F601C88061500683FDE /* AppDelegate.h */,
 				C3828F611C88061500683FDE /* AppDelegate.m */,
-				C3828F631C88061500683FDE /* ViewController.h */,
-				C3828F641C88061500683FDE /* ViewController.m */,
 				C3828F661C88061500683FDE /* Main.storyboard */,
 				C3828F6C1C88061500683FDE /* Assets.xcassets */,
 				C3828F6E1C88061500683FDE /* LaunchScreen.storyboard */,
@@ -77,7 +82,14 @@
 		C3828F5D1C88061500683FDE /* Supporting Files */ = {
 			isa = PBXGroup;
 			children = (
-				C3828F5E1C88061500683FDE /* main.m */,
+				C3828F811C88104400683FDE /* PlanetDetailViewController.h */,
+				C3828F821C88104400683FDE /* PlanetDetailViewController.m */,
+				C3828F771C88079C00683FDE /* Planet.h */,
+				C3828F781C88079C00683FDE /* Planet.m */,
+				C3828F7B1C880B5C00683FDE /* PlanetController.h */,
+				C3828F7C1C880B5C00683FDE /* PlanetController.m */,
+				C3828F7E1C880DA100683FDE /* PlanetListViewController.h */,
+				C3828F7F1C880DA100683FDE /* PlanetListViewController.m */,
 			);
 			name = "Supporting Files";
 			sourceTree = "<group>";
@@ -153,10 +165,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C3828F651C88061500683FDE /* ViewController.m in Sources */,
 				C3828F621C88061500683FDE /* AppDelegate.m in Sources */,
+				C3828F7D1C880B5C00683FDE /* PlanetController.m in Sources */,
+				C3828F801C880DA100683FDE /* PlanetListViewController.m in Sources */,
 				C3828F6B1C88061500683FDE /* SolarSystem.xcdatamodeld in Sources */,
-				C3828F5F1C88061500683FDE /* main.m in Sources */,
+				C3828F791C88079C00683FDE /* Planet.m in Sources */,
+				C3828F831C88104400683FDE /* PlanetDetailViewController.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -305,6 +319,7 @@
 				C3828F761C88061500683FDE /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 

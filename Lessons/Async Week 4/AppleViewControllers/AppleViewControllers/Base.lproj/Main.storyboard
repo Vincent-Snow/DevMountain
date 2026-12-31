@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="10116" systemVersion="15E65" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="BYZ-38-t0r">
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="10085"/>
+        <capability name="Constraints to layout margins" minToolsVersion="6.0"/>
+        <capability name="Constraints with non-1.0 multipliers" minToolsVersion="5.1"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="AppleViewControllers" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
+                        <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="cGw-Ua-w11">
+                                <rect key="frame" x="70" y="50" width="460" height="500"/>
+                                <subviews>
+                                    <imageView contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Afg-aw-5Jb">
+                                        <rect key="frame" x="0.0" y="0.0" width="460" height="333"/>
+                                        <gestureRecognizers/>
+                                        <connections>
+                                            <outletCollection property="gestureRecognizers" destination="QAF-T1-AYg" appends="YES" id="BAX-CB-ZHO"/>
+                                        </connections>
+                                    </imageView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="100" translatesAutoresizingMaskIntoConstraints="NO" id="zCN-o8-3jV">
+                                        <rect key="frame" x="142" y="333" width="177" height="84"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Xfi-TE-f0a">
+                                                <rect key="frame" x="0.0" y="0.0" width="37" height="84"/>
+                                                <state key="normal" title="Email"/>
+                                                <connections>
+                                                    <action selector="emailButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="YPC-Hx-cx3"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="x24-VE-d4O">
+                                                <rect key="frame" x="137" y="0.0" width="40" height="84"/>
+                                                <state key="normal" title="Share"/>
+                                                <connections>
+                                                    <action selector="emailButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="LzZ-EQ-zSl"/>
+                                                    <action selector="shareButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Kgc-x2-N1f"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yeL-RI-NFz">
+                                        <rect key="frame" x="145" y="417" width="170" height="83"/>
+                                        <state key="normal" title="Get Image From Browser"/>
+                                        <connections>
+                                            <action selector="emailButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="dao-la-IRb"/>
+                                            <action selector="getImageFromBrowserButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="PYD-bf-yaI"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="zCN-o8-3jV" firstAttribute="top" secondItem="Afg-aw-5Jb" secondAttribute="bottom" id="Mqb-hX-gI2"/>
+                                    <constraint firstItem="zCN-o8-3jV" firstAttribute="height" secondItem="yeL-RI-NFz" secondAttribute="height" id="SOP-oh-jnj"/>
+                                    <constraint firstItem="Afg-aw-5Jb" firstAttribute="leading" secondItem="cGw-Ua-w11" secondAttribute="leading" id="YHa-Mg-raY"/>
+                                    <constraint firstItem="Afg-aw-5Jb" firstAttribute="top" secondItem="cGw-Ua-w11" secondAttribute="top" id="gi5-ok-nel"/>
+                                    <constraint firstAttribute="trailing" secondItem="Afg-aw-5Jb" secondAttribute="trailing" id="kgf-ai-i85"/>
+                                    <constraint firstItem="Afg-aw-5Jb" firstAttribute="height" secondItem="zCN-o8-3jV" secondAttribute="height" multiplier="4" id="mej-M8-3Vi"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstAttribute="trailingMargin" secondItem="cGw-Ua-w11" secondAttribute="trailing" constant="50" id="HdT-Gz-tV7"/>
+                            <constraint firstItem="cGw-Ua-w11" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="topMargin" constant="50" id="evX-8n-ULi"/>
+                            <constraint firstItem="cGw-Ua-w11" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" constant="50" id="fqa-7t-oZf"/>
+                            <constraint firstItem="wfy-db-euE" firstAttribute="top" secondItem="cGw-Ua-w11" secondAttribute="bottom" constant="50" id="lcy-Vt-2D4"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="imageView" destination="Afg-aw-5Jb" id="VVa-jU-ofs"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+                <tapGestureRecognizer id="QAF-T1-AYg">
+                    <connections>
+                        <action selector="imageTapped:" destination="BYZ-38-t0r" id="dDZ-cg-SSm"/>
+                    </connections>
+                </tapGestureRecognizer>
+            </objects>
+        </scene>
+    </scenes>
+</document>

@@ -12,10 +12,10 @@ class TaskController {
     
     var tasks: [Task] = []
     
-    let sharedInstance = TaskController()
+    static let sharedInstance = TaskController()
     
     init(tasks: [Task] = []) {
-        self.tasks = tasks
+        self.tasks = mockTasks
         
     }
     var mockTasks: [Task] {
@@ -45,5 +45,11 @@ class TaskController {
             tasks.removeAtIndex(index)
         }
     }
+    
+    func saveToPersistentStorage() {
+        
+    }
+    
+    
     
 }

@@ -8,20 +8,26 @@
 
 /* Begin PBXBuildFile section */
 		C366C2501C68550E00A459BD /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C366C24F1C68550E00A459BD /* AppDelegate.swift */; };
-		C366C2521C68550E00A459BD /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C366C2511C68550E00A459BD /* ViewController.swift */; };
 		C366C2551C68550E00A459BD /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C366C2531C68550E00A459BD /* Main.storyboard */; };
 		C366C2571C68550E00A459BD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C366C2561C68550E00A459BD /* Assets.xcassets */; };
 		C366C25A1C68550E00A459BD /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C366C2581C68550E00A459BD /* LaunchScreen.storyboard */; };
+		C366C2661C685C3D00A459BD /* EntryListTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C366C2651C685C3D00A459BD /* EntryListTableViewController.swift */; };
+		C366C2691C685CEE00A459BD /* Entry.swift in Sources */ = {isa = PBXBuildFile; fileRef = C366C2671C685CEE00A459BD /* Entry.swift */; };
+		C366C26A1C685CEE00A459BD /* EntryController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C366C2681C685CEE00A459BD /* EntryController.swift */; };
+		C366C2701C68637800A459BD /* EntryDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C366C26F1C68637800A459BD /* EntryDetailViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		C366C24C1C68550E00A459BD /* Journalv2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Journalv2.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C366C24F1C68550E00A459BD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C366C2511C68550E00A459BD /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		C366C2541C68550E00A459BD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C366C2561C68550E00A459BD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C366C2591C68550E00A459BD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C366C25B1C68550E00A459BD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C366C2651C685C3D00A459BD /* EntryListTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EntryListTableViewController.swift; sourceTree = "<group>"; };
+		C366C2671C685CEE00A459BD /* Entry.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Entry.swift; sourceTree = "<group>"; };
+		C366C2681C685CEE00A459BD /* EntryController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EntryController.swift; sourceTree = "<group>"; };
+		C366C26F1C68637800A459BD /* EntryDetailViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EntryDetailViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,7 +61,10 @@
 			isa = PBXGroup;
 			children = (
 				C366C24F1C68550E00A459BD /* AppDelegate.swift */,
-				C366C2511C68550E00A459BD /* ViewController.swift */,
+				C366C2671C685CEE00A459BD /* Entry.swift */,
+				C366C2681C685CEE00A459BD /* EntryController.swift */,
+				C366C26F1C68637800A459BD /* EntryDetailViewController.swift */,
+				C366C2651C685C3D00A459BD /* EntryListTableViewController.swift */,
 				C366C2531C68550E00A459BD /* Main.storyboard */,
 				C366C2561C68550E00A459BD /* Assets.xcassets */,
 				C366C2581C68550E00A459BD /* LaunchScreen.storyboard */,
@@ -136,7 +145,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C366C2521C68550E00A459BD /* ViewController.swift in Sources */,
+				C366C26A1C685CEE00A459BD /* EntryController.swift in Sources */,
+				C366C2691C685CEE00A459BD /* Entry.swift in Sources */,
+				C366C2661C685C3D00A459BD /* EntryListTableViewController.swift in Sources */,
+				C366C2701C68637800A459BD /* EntryDetailViewController.swift in Sources */,
 				C366C2501C68550E00A459BD /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -287,6 +299,7 @@
 				C366C2601C68550E00A459BD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};

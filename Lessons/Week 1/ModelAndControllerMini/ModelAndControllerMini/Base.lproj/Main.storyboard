@@ -1,25 +1,125 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="6211" systemVersion="14A298i" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="9532" systemVersion="15D21" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="4vO-be-Psw">
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="6204"/>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="9530"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
-        <scene sceneID="tne-QT-ifu">
+        <!--Student Table View Controller-->
+        <scene sceneID="BvQ-YP-8Uk">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
-                    <layoutGuides>
-                        <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
-                        <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
-                    </layoutGuides>
-                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                <tableViewController id="bQ3-pL-1i0" customClass="StudentTableViewController" customModule="ModelAndControllerMini" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" id="0fm-ke-HDJ">
                         <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="calibratedWhite"/>
-                    </view>
-                </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="studentCell" id="2XM-q4-dlM">
+                                <rect key="frame" x="0.0" y="92" width="600" height="44"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="2XM-q4-dlM" id="dXV-0E-fWy">
+                                    <rect key="frame" x="0.0" y="0.0" width="600" height="43"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                </tableViewCellContentView>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="bQ3-pL-1i0" id="Qwg-xR-dfk"/>
+                            <outlet property="delegate" destination="bQ3-pL-1i0" id="vcI-Z1-Qvp"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" id="8K1-FK-zbG">
+                        <barButtonItem key="rightBarButtonItem" systemItem="add" id="Po2-T3-Rwl">
+                            <connections>
+                                <segue destination="uoO-h9-n0g" kind="show" id="Ee8-Vr-FkR"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="u3l-el-vVh" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="1106" y="349"/>
+        </scene>
+        <!--Add Student View Controller-->
+        <scene sceneID="fvX-v0-Yzm">
+            <objects>
+                <viewController id="uoO-h9-n0g" customClass="AddStudentViewController" customModule="ModelAndControllerMini" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="79K-uq-vLu"/>
+                        <viewControllerLayoutGuide type="bottom" id="YrH-00-XIN"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="lOQ-d8-0nt">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter First Name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="lI8-pK-4sP">
+                                <rect key="frame" x="147" y="229" width="307" height="30"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter Last Name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="WL1-1S-Ibr">
+                                <rect key="frame" x="147" y="285" width="307" height="30"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="307" id="777-OB-m6d"/>
+                                    <constraint firstAttribute="height" constant="30" id="Erz-Qs-Hlr"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter Age" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="CTC-DQ-2dQ">
+                                <rect key="frame" x="147" y="342" width="307" height="30"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="1gW-Yi-oHV">
+                                <rect key="frame" x="283" y="391" width="34" height="30"/>
+                                <state key="normal" title="Save"/>
+                                <connections>
+                                    <action selector="saveButtonPressed:" destination="uoO-h9-n0g" eventType="touchUpInside" id="fRU-U1-JXd"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="lI8-pK-4sP" firstAttribute="centerX" secondItem="WL1-1S-Ibr" secondAttribute="centerX" id="6Jg-zr-CHz"/>
+                            <constraint firstItem="CTC-DQ-2dQ" firstAttribute="top" secondItem="WL1-1S-Ibr" secondAttribute="bottom" constant="27" id="Bud-fW-Z2n"/>
+                            <constraint firstItem="1gW-Yi-oHV" firstAttribute="centerX" secondItem="CTC-DQ-2dQ" secondAttribute="centerX" id="EcT-ts-FQ9"/>
+                            <constraint firstItem="lI8-pK-4sP" firstAttribute="width" secondItem="WL1-1S-Ibr" secondAttribute="width" id="JIU-wg-YN8"/>
+                            <constraint firstItem="WL1-1S-Ibr" firstAttribute="top" secondItem="lI8-pK-4sP" secondAttribute="bottom" constant="26" id="Peo-f9-847"/>
+                            <constraint firstItem="WL1-1S-Ibr" firstAttribute="centerX" secondItem="lOQ-d8-0nt" secondAttribute="centerX" id="hPp-Ca-idd"/>
+                            <constraint firstItem="1gW-Yi-oHV" firstAttribute="top" secondItem="CTC-DQ-2dQ" secondAttribute="bottom" constant="19" id="qn5-yb-tdZ"/>
+                            <constraint firstItem="CTC-DQ-2dQ" firstAttribute="centerX" secondItem="WL1-1S-Ibr" secondAttribute="centerX" id="t8e-eR-kYM"/>
+                            <constraint firstItem="WL1-1S-Ibr" firstAttribute="centerY" secondItem="lOQ-d8-0nt" secondAttribute="centerY" id="x16-bk-i9b"/>
+                            <constraint firstItem="CTC-DQ-2dQ" firstAttribute="width" secondItem="WL1-1S-Ibr" secondAttribute="width" id="zdj-g4-Iio"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="ageTextField" destination="CTC-DQ-2dQ" id="W13-Ma-4PE"/>
+                        <outlet property="firstNameTextField" destination="lI8-pK-4sP" id="Bhz-oV-c49"/>
+                        <outlet property="lastNameTextField" destination="WL1-1S-Ibr" id="j2O-mZ-FRB"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="I0t-Ap-q5U" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1770" y="349"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="PVh-lU-cvY">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="4vO-be-Psw" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="zZZ-V0-xoU">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="bQ3-pL-1i0" kind="relationship" relationship="rootViewController" id="Idy-8E-erV"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="cO7-MJ-No2" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="294" y="349"/>
         </scene>
     </scenes>
 </document>

@@ -13,6 +13,9 @@
 		C399FDFC1C751CA7005C1E52 /* CardsMiniLesson.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C399FDFA1C751CA7005C1E52 /* CardsMiniLesson.xcdatamodeld */; };
 		C399FDFE1C751CA7005C1E52 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C399FDFD1C751CA7005C1E52 /* Assets.xcassets */; };
 		C399FE011C751CA7005C1E52 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C399FDFF1C751CA7005C1E52 /* LaunchScreen.storyboard */; };
+		C399FE091C751EAD005C1E52 /* NetworkController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C399FE081C751EAD005C1E52 /* NetworkController.swift */; };
+		C399FE0B1C7520F5005C1E52 /* CardController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C399FE0A1C7520F5005C1E52 /* CardController.swift */; };
+		C399FE0D1C7521A2005C1E52 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = C399FE0C1C7521A2005C1E52 /* Card.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +27,9 @@
 		C399FDFD1C751CA7005C1E52 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C399FE001C751CA7005C1E52 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C399FE021C751CA7005C1E52 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C399FE081C751EAD005C1E52 /* NetworkController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NetworkController.swift; sourceTree = "<group>"; };
+		C399FE0A1C7520F5005C1E52 /* CardController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CardController.swift; sourceTree = "<group>"; };
+		C399FE0C1C7521A2005C1E52 /* Card.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -59,6 +65,9 @@
 				C399FDF31C751CA7005C1E52 /* AppDelegate.swift */,
 				C399FDF51C751CA7005C1E52 /* ViewController.swift */,
 				C399FDF71C751CA7005C1E52 /* Main.storyboard */,
+				C399FE081C751EAD005C1E52 /* NetworkController.swift */,
+				C399FE0A1C7520F5005C1E52 /* CardController.swift */,
+				C399FE0C1C7521A2005C1E52 /* Card.swift */,
 				C399FDFD1C751CA7005C1E52 /* Assets.xcassets */,
 				C399FDFF1C751CA7005C1E52 /* LaunchScreen.storyboard */,
 				C399FE021C751CA7005C1E52 /* Info.plist */,
@@ -139,6 +148,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C399FE0B1C7520F5005C1E52 /* CardController.swift in Sources */,
+				C399FE0D1C7521A2005C1E52 /* Card.swift in Sources */,
+				C399FE091C751EAD005C1E52 /* NetworkController.swift in Sources */,
 				C399FDF61C751CA7005C1E52 /* ViewController.swift in Sources */,
 				C399FDFC1C751CA7005C1E52 /* CardsMiniLesson.xcdatamodeld in Sources */,
 				C399FDF41C751CA7005C1E52 /* AppDelegate.swift in Sources */,

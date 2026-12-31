@@ -3,24 +3,89 @@
     <dependencies>
         <deployment identifier="iOS"/>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="9530"/>
+        <capability name="Constraints to layout margins" minToolsVersion="6.0"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
+        <!--Settings View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="CellDelegateMiniLesson" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="SettingsViewController" customModule="CellDelegateMiniLesson" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
                         <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
                         <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
                     </layoutGuides>
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="480"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="55" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="rQ3-xh-VMX">
+                                <rect key="frame" x="0.0" y="0.0" width="320" height="480"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="settingsCell" rowHeight="55" id="Uzc-oZ-sxW" customClass="SettingsTableViewCell" customModule="CellDelegateMiniLesson" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="28" width="320" height="55"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="Uzc-oZ-sxW" id="Yqk-Kf-FsR">
+                                            <rect key="frame" x="0.0" y="0.0" width="320" height="54"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GXd-9I-zgj">
+                                                    <rect key="frame" x="63" y="16" width="42" height="21"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="uW2-Yl-ZuA">
+                                                    <rect key="frame" x="263" y="11" width="51" height="31"/>
+                                                    <connections>
+                                                        <action selector="switchTapped:" destination="Uzc-oZ-sxW" eventType="valueChanged" id="ZUR-he-1eb"/>
+                                                    </connections>
+                                                </switch>
+                                                <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="jbt-2f-Pf3">
+                                                    <rect key="frame" x="15" y="9" width="40" height="35"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" constant="40" id="mwK-VT-dvI"/>
+                                                        <constraint firstAttribute="height" constant="35" id="qmk-2x-w9x"/>
+                                                    </constraints>
+                                                </imageView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstAttribute="trailingMargin" secondItem="uW2-Yl-ZuA" secondAttribute="trailing" id="1l6-2u-NEs"/>
+                                                <constraint firstItem="jbt-2f-Pf3" firstAttribute="centerY" secondItem="Yqk-Kf-FsR" secondAttribute="centerY" id="1si-Zn-IDF"/>
+                                                <constraint firstItem="uW2-Yl-ZuA" firstAttribute="centerY" secondItem="Yqk-Kf-FsR" secondAttribute="centerY" id="A7W-xO-uW7"/>
+                                                <constraint firstItem="jbt-2f-Pf3" firstAttribute="leading" secondItem="Yqk-Kf-FsR" secondAttribute="leadingMargin" constant="7" id="mXr-fU-KTO"/>
+                                                <constraint firstItem="GXd-9I-zgj" firstAttribute="centerY" secondItem="jbt-2f-Pf3" secondAttribute="centerY" id="nXL-Ex-wgh"/>
+                                                <constraint firstItem="GXd-9I-zgj" firstAttribute="leading" secondItem="jbt-2f-Pf3" secondAttribute="trailing" constant="8" id="y34-Dg-nuP"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="isSetSwitch" destination="uW2-Yl-ZuA" id="gSp-zO-Eub"/>
+                                            <outlet property="nameLabel" destination="GXd-9I-zgj" id="p4j-CO-nhG"/>
+                                            <outlet property="settingsImage" destination="jbt-2f-Pf3" id="Nbb-PS-4jA"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="BYZ-38-t0r" id="A0X-Jw-UYv"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="rQ3-xh-VMX" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="MPe-yL-9P1"/>
+                            <constraint firstItem="wfy-db-euE" firstAttribute="top" secondItem="rQ3-xh-VMX" secondAttribute="bottom" id="NAp-xO-6Y5"/>
+                            <constraint firstItem="rQ3-xh-VMX" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="kEk-5G-9dd"/>
+                            <constraint firstAttribute="trailing" secondItem="rQ3-xh-VMX" secondAttribute="trailing" id="m1M-Pu-597"/>
+                        </constraints>
                     </view>
+                    <simulatedScreenMetrics key="simulatedDestinationMetrics"/>
+                    <connections>
+                        <outlet property="tableView" destination="rQ3-xh-VMX" id="Wn9-xv-Qey"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="305" y="370"/>
         </scene>
     </scenes>
 </document>

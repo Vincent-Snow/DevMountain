@@ -8,13 +8,18 @@
 
 /* Begin PBXBuildFile section */
 		C35E87F41C7E50900094B1EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E87F31C7E50900094B1EE /* AppDelegate.swift */; };
-		C35E87F61C7E50900094B1EE /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E87F51C7E50900094B1EE /* ViewController.swift */; };
 		C35E87F91C7E50900094B1EE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C35E87F71C7E50900094B1EE /* Main.storyboard */; };
 		C35E87FC1C7E50900094B1EE /* MovieSearch.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C35E87FA1C7E50900094B1EE /* MovieSearch.xcdatamodeld */; };
 		C35E87FE1C7E50900094B1EE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C35E87FD1C7E50900094B1EE /* Assets.xcassets */; };
 		C35E88011C7E50900094B1EE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C35E87FF1C7E50900094B1EE /* LaunchScreen.storyboard */; };
 		C35E880C1C7E50900094B1EE /* MovieSearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E880B1C7E50900094B1EE /* MovieSearchTests.swift */; };
 		C35E88171C7E50900094B1EE /* MovieSearchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E88161C7E50900094B1EE /* MovieSearchUITests.swift */; };
+		C35E88261C7E51A60094B1EE /* MovieController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E88241C7E51A60094B1EE /* MovieController.swift */; };
+		C35E88271C7E51A60094B1EE /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E88251C7E51A60094B1EE /* Movie.swift */; };
+		C35E88291C7E51D20094B1EE /* NetworkController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E88281C7E51D20094B1EE /* NetworkController.swift */; };
+		C35E882B1C7E524C0094B1EE /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E882A1C7E524C0094B1EE /* HomeViewController.swift */; };
+		C35E882D1C7E58F60094B1EE /* ResultsCollectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E882C1C7E58F60094B1EE /* ResultsCollectionViewController.swift */; };
+		C35E882F1C7E5DE30094B1EE /* MovieCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E882E1C7E5DE30094B1EE /* MovieCollectionViewCell.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -37,7 +42,6 @@
 /* Begin PBXFileReference section */
 		C35E87F01C7E50900094B1EE /* MovieSearch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MovieSearch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C35E87F31C7E50900094B1EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C35E87F51C7E50900094B1EE /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		C35E87F81C7E50900094B1EE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C35E87FB1C7E50900094B1EE /* MovieSearch.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = MovieSearch.xcdatamodel; sourceTree = "<group>"; };
 		C35E87FD1C7E50900094B1EE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -49,6 +53,12 @@
 		C35E88121C7E50900094B1EE /* MovieSearchUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MovieSearchUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C35E88161C7E50900094B1EE /* MovieSearchUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieSearchUITests.swift; sourceTree = "<group>"; };
 		C35E88181C7E50900094B1EE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C35E88241C7E51A60094B1EE /* MovieController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MovieController.swift; sourceTree = "<group>"; };
+		C35E88251C7E51A60094B1EE /* Movie.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Movie.swift; sourceTree = "<group>"; };
+		C35E88281C7E51D20094B1EE /* NetworkController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NetworkController.swift; sourceTree = "<group>"; };
+		C35E882A1C7E524C0094B1EE /* HomeViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		C35E882C1C7E58F60094B1EE /* ResultsCollectionViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ResultsCollectionViewController.swift; sourceTree = "<group>"; };
+		C35E882E1C7E5DE30094B1EE /* MovieCollectionViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MovieCollectionViewCell.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -100,7 +110,12 @@
 			isa = PBXGroup;
 			children = (
 				C35E87F31C7E50900094B1EE /* AppDelegate.swift */,
-				C35E87F51C7E50900094B1EE /* ViewController.swift */,
+				C35E882A1C7E524C0094B1EE /* HomeViewController.swift */,
+				C35E882C1C7E58F60094B1EE /* ResultsCollectionViewController.swift */,
+				C35E882E1C7E5DE30094B1EE /* MovieCollectionViewCell.swift */,
+				C35E88241C7E51A60094B1EE /* MovieController.swift */,
+				C35E88281C7E51D20094B1EE /* NetworkController.swift */,
+				C35E88251C7E51A60094B1EE /* Movie.swift */,
 				C35E87F71C7E50900094B1EE /* Main.storyboard */,
 				C35E87FD1C7E50900094B1EE /* Assets.xcassets */,
 				C35E87FF1C7E50900094B1EE /* LaunchScreen.storyboard */,
@@ -262,9 +277,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C35E87F61C7E50900094B1EE /* ViewController.swift in Sources */,
+				C35E88261C7E51A60094B1EE /* MovieController.swift in Sources */,
+				C35E882D1C7E58F60094B1EE /* ResultsCollectionViewController.swift in Sources */,
+				C35E88291C7E51D20094B1EE /* NetworkController.swift in Sources */,
 				C35E87FC1C7E50900094B1EE /* MovieSearch.xcdatamodeld in Sources */,
 				C35E87F41C7E50900094B1EE /* AppDelegate.swift in Sources */,
+				C35E88271C7E51A60094B1EE /* Movie.swift in Sources */,
+				C35E882B1C7E524C0094B1EE /* HomeViewController.swift in Sources */,
+				C35E882F1C7E5DE30094B1EE /* MovieCollectionViewCell.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -491,6 +511,7 @@
 				C35E881D1C7E50900094B1EE /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		C35E881E1C7E50900094B1EE /* Build configuration list for PBXNativeTarget "MovieSearchTests" */ = {
 			isa = XCConfigurationList;
@@ -499,6 +520,7 @@
 				C35E88201C7E50900094B1EE /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		C35E88211C7E50900094B1EE /* Build configuration list for PBXNativeTarget "MovieSearchUITests" */ = {
 			isa = XCConfigurationList;
@@ -507,6 +529,7 @@
 				C35E88231C7E50900094B1EE /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 

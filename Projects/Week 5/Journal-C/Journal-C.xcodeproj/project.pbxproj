@@ -9,11 +9,11 @@
 /* Begin PBXBuildFile section */
 		C34996C81C88EA7B001AFCA4 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C34996C71C88EA7B001AFCA4 /* main.m */; };
 		C34996CB1C88EA7B001AFCA4 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C34996CA1C88EA7B001AFCA4 /* AppDelegate.m */; };
-		C34996CE1C88EA7B001AFCA4 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C34996CD1C88EA7B001AFCA4 /* ViewController.m */; };
 		C34996D11C88EA7B001AFCA4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34996CF1C88EA7B001AFCA4 /* Main.storyboard */; };
 		C34996D41C88EA7B001AFCA4 /* Journal_C.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C34996D21C88EA7B001AFCA4 /* Journal_C.xcdatamodeld */; };
 		C34996D61C88EA7C001AFCA4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C34996D51C88EA7C001AFCA4 /* Assets.xcassets */; };
 		C34996D91C88EA7C001AFCA4 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C34996D71C88EA7C001AFCA4 /* LaunchScreen.storyboard */; };
+		C34996E21C88EADD001AFCA4 /* Entry.m in Sources */ = {isa = PBXBuildFile; fileRef = C34996E11C88EADD001AFCA4 /* Entry.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -21,13 +21,13 @@
 		C34996C71C88EA7B001AFCA4 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		C34996C91C88EA7B001AFCA4 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		C34996CA1C88EA7B001AFCA4 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
-		C34996CC1C88EA7B001AFCA4 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
-		C34996CD1C88EA7B001AFCA4 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
 		C34996D01C88EA7B001AFCA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C34996D31C88EA7B001AFCA4 /* Journal_C.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Journal_C.xcdatamodel; sourceTree = "<group>"; };
 		C34996D51C88EA7C001AFCA4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C34996D81C88EA7C001AFCA4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C34996DA1C88EA7C001AFCA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C34996E01C88EADD001AFCA4 /* Entry.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Entry.h; sourceTree = "<group>"; };
+		C34996E11C88EADD001AFCA4 /* Entry.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Entry.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -60,10 +60,10 @@
 		C34996C51C88EA7B001AFCA4 /* Journal-C */ = {
 			isa = PBXGroup;
 			children = (
+				C34996E01C88EADD001AFCA4 /* Entry.h */,
+				C34996E11C88EADD001AFCA4 /* Entry.m */,
 				C34996C91C88EA7B001AFCA4 /* AppDelegate.h */,
 				C34996CA1C88EA7B001AFCA4 /* AppDelegate.m */,
-				C34996CC1C88EA7B001AFCA4 /* ViewController.h */,
-				C34996CD1C88EA7B001AFCA4 /* ViewController.m */,
 				C34996CF1C88EA7B001AFCA4 /* Main.storyboard */,
 				C34996D51C88EA7C001AFCA4 /* Assets.xcassets */,
 				C34996D71C88EA7C001AFCA4 /* LaunchScreen.storyboard */,
@@ -153,7 +153,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C34996CE1C88EA7B001AFCA4 /* ViewController.m in Sources */,
+				C34996E21C88EADD001AFCA4 /* Entry.m in Sources */,
 				C34996CB1C88EA7B001AFCA4 /* AppDelegate.m in Sources */,
 				C34996C81C88EA7B001AFCA4 /* main.m in Sources */,
 				C34996D41C88EA7B001AFCA4 /* Journal_C.xcdatamodeld in Sources */,

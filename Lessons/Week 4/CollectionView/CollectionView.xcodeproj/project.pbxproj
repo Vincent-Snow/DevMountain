@@ -15,6 +15,7 @@
 		C342B7621C7E1CA800C583C6 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C342B7601C7E1CA800C583C6 /* LaunchScreen.storyboard */; };
 		C342B76D1C7E1CA800C583C6 /* CollectionViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C342B76C1C7E1CA800C583C6 /* CollectionViewTests.swift */; };
 		C342B7781C7E1CA800C583C6 /* CollectionViewUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C342B7771C7E1CA800C583C6 /* CollectionViewUITests.swift */; };
+		C342B7861C7E1E3B00C583C6 /* ImageCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C342B7851C7E1E3B00C583C6 /* ImageCollectionViewCell.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -49,6 +50,7 @@
 		C342B7731C7E1CA800C583C6 /* CollectionViewUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CollectionViewUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C342B7771C7E1CA800C583C6 /* CollectionViewUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionViewUITests.swift; sourceTree = "<group>"; };
 		C342B7791C7E1CA800C583C6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C342B7851C7E1E3B00C583C6 /* ImageCollectionViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ImageCollectionViewCell.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -102,6 +104,7 @@
 				C342B7541C7E1CA800C583C6 /* AppDelegate.swift */,
 				C342B7561C7E1CA800C583C6 /* ViewController.swift */,
 				C342B7581C7E1CA800C583C6 /* Main.storyboard */,
+				C342B7851C7E1E3B00C583C6 /* ImageCollectionViewCell.swift */,
 				C342B75E1C7E1CA800C583C6 /* Assets.xcassets */,
 				C342B7601C7E1CA800C583C6 /* LaunchScreen.storyboard */,
 				C342B7631C7E1CA800C583C6 /* Info.plist */,
@@ -264,6 +267,7 @@
 			files = (
 				C342B75D1C7E1CA800C583C6 /* CollectionView.xcdatamodeld in Sources */,
 				C342B7571C7E1CA800C583C6 /* ViewController.swift in Sources */,
+				C342B7861C7E1E3B00C583C6 /* ImageCollectionViewCell.swift in Sources */,
 				C342B7551C7E1CA800C583C6 /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

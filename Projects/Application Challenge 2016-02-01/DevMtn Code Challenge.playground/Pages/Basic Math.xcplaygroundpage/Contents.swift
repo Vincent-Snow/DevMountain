@@ -33,6 +33,6 @@ func average(numbers: [Int]) -> Double {
 //: Demo the use of your functions here:
 print(add(5, y: 6))
 print(times(3, y1: 2))
-print(average([4, 3, 5, 6, 7, 2, 2, 2, 2]))
+print(average([4, 3, 5]))
 //: [Previous](@previous)
 //: [Next](@next)

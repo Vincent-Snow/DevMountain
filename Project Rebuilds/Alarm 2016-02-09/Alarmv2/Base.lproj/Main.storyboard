@@ -1,25 +1,161 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="6211" systemVersion="14A298i" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="9532" systemVersion="15D21" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="z8Y-kT-N4s">
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="6204"/>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="9530"/>
+        <capability name="Constraints to layout margins" minToolsVersion="6.0"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
-        <scene sceneID="tne-QT-ifu">
+        <!--Timer View Controller-->
+        <scene sceneID="3sE-H8-FX1">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="sW2-2n-rA9" customClass="TimerViewController" customModule="Alarmv2" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
-                        <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
-                        <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
+                        <viewControllerLayoutGuide type="top" id="Qlk-UY-j9x"/>
+                        <viewControllerLayoutGuide type="bottom" id="wIe-yU-CsH"/>
                     </layoutGuides>
-                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                    <view key="view" contentMode="scaleToFill" id="9eg-zc-G3E">
                         <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="calibratedWhite"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="LPA-F4-DI1">
+                                <rect key="frame" x="0.0" y="64" width="600" height="487"/>
+                                <subviews>
+                                    <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" misplaced="YES" progress="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="4V4-Oc-TJA">
+                                        <rect key="frame" x="0.0" y="0.0" width="600" height="1"/>
+                                    </progressView>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="A43-ru-3bO">
+                                        <rect key="frame" x="0.0" y="1" width="600" height="162"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4Eu-r5-pnl" userLabel="Timer Label">
+                                                <rect key="frame" x="8" y="0.0" width="584" height="162"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="162" id="vuW-82-MAg"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="tFW-lb-70W">
+                                                <rect key="frame" x="0.0" y="0.0" width="600" height="162"/>
+                                                <subviews>
+                                                    <pickerView contentMode="scaleToFill" ambiguous="YES" translatesAutoresizingMaskIntoConstraints="NO" id="sTS-Qk-RC8" userLabel="Hours Picker View">
+                                                        <rect key="frame" x="0.0" y="0.0" width="258" height="162"/>
+                                                        <connections>
+                                                            <outlet property="dataSource" destination="sW2-2n-rA9" id="bLF-2Z-wR6"/>
+                                                            <outlet property="delegate" destination="sW2-2n-rA9" id="IXT-cg-A5Y"/>
+                                                        </connections>
+                                                    </pickerView>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ORV-aQ-xlU" userLabel="Hours">
+                                                        <rect key="frame" x="258" y="0.0" width="42" height="162"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                        <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <pickerView contentMode="scaleToFill" ambiguous="YES" translatesAutoresizingMaskIntoConstraints="NO" id="6kV-u7-kYm" userLabel="Minutes Picker View">
+                                                        <rect key="frame" x="300" y="0.0" width="258" height="162"/>
+                                                        <connections>
+                                                            <outlet property="dataSource" destination="sW2-2n-rA9" id="VnU-nS-DgI"/>
+                                                            <outlet property="delegate" destination="sW2-2n-rA9" id="xhU-qk-olD"/>
+                                                        </connections>
+                                                    </pickerView>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YLx-e6-1c7" userLabel="Minutes">
+                                                        <rect key="frame" x="558" y="0.0" width="42" height="162"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                        <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                                <constraints>
+                                                    <constraint firstItem="sTS-Qk-RC8" firstAttribute="width" secondItem="6kV-u7-kYm" secondAttribute="width" id="6i0-Vz-Ktx"/>
+                                                </constraints>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                        <constraints>
+                                            <constraint firstItem="tFW-lb-70W" firstAttribute="top" secondItem="4Eu-r5-pnl" secondAttribute="top" id="7Vm-AQ-AQa"/>
+                                            <constraint firstItem="4Eu-r5-pnl" firstAttribute="top" secondItem="A43-ru-3bO" secondAttribute="top" id="8de-J1-6oa"/>
+                                            <constraint firstAttribute="bottom" secondItem="4Eu-r5-pnl" secondAttribute="bottom" id="AZH-eS-D7T"/>
+                                            <constraint firstItem="tFW-lb-70W" firstAttribute="leading" secondItem="A43-ru-3bO" secondAttribute="leading" id="EgY-qO-Odt"/>
+                                            <constraint firstItem="4Eu-r5-pnl" firstAttribute="leading" secondItem="A43-ru-3bO" secondAttribute="leadingMargin" id="Mgy-cQ-TbV"/>
+                                            <constraint firstItem="4Eu-r5-pnl" firstAttribute="trailing" secondItem="A43-ru-3bO" secondAttribute="trailingMargin" id="S9M-tw-8JI"/>
+                                            <constraint firstItem="tFW-lb-70W" firstAttribute="centerX" secondItem="4Eu-r5-pnl" secondAttribute="centerX" id="bBp-c9-eGb"/>
+                                            <constraint firstItem="tFW-lb-70W" firstAttribute="bottom" secondItem="4Eu-r5-pnl" secondAttribute="bottom" id="bC9-a3-hzs"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="edx-cZ-MIx">
+                                        <rect key="frame" x="0.0" y="163" width="600" height="162"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ni7-Hg-XbS">
+                                                <rect key="frame" x="8" y="24" width="584" height="113"/>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mI6-tP-4d7">
+                                        <rect key="frame" x="0.0" y="325" width="600" height="162"/>
+                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="A43-ru-3bO" firstAttribute="height" secondItem="edx-cZ-MIx" secondAttribute="height" id="SrN-a8-EYs"/>
+                                    <constraint firstItem="edx-cZ-MIx" firstAttribute="height" secondItem="mI6-tP-4d7" secondAttribute="height" id="n7t-2N-u5u"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="LPA-F4-DI1" firstAttribute="leading" secondItem="9eg-zc-G3E" secondAttribute="leading" id="Lzw-aa-J9r"/>
+                            <constraint firstItem="LPA-F4-DI1" firstAttribute="top" secondItem="Qlk-UY-j9x" secondAttribute="bottom" id="lmw-iR-hQV"/>
+                            <constraint firstAttribute="trailing" secondItem="LPA-F4-DI1" secondAttribute="trailing" id="qsm-uu-TQN"/>
+                            <constraint firstItem="LPA-F4-DI1" firstAttribute="bottom" secondItem="wIe-yU-CsH" secondAttribute="top" id="wpC-IS-meY"/>
+                        </constraints>
                     </view>
+                    <navigationItem key="navigationItem" id="j6P-4p-cZU"/>
+                    <connections>
+                        <outlet property="hourPickerView" destination="sTS-Qk-RC8" id="lRd-3P-sm8"/>
+                        <outlet property="minutePickerView" destination="6kV-u7-kYm" id="aKe-pC-p4P"/>
+                    </connections>
                 </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7pQ-ji-Zju" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="1913" y="396"/>
+        </scene>
+        <!--Item-->
+        <scene sceneID="iOR-VS-uX5">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="pD0-9k-LPg" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Item" id="Wi6-qs-CeQ"/>
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="hso-Qv-c2M">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="sW2-2n-rA9" kind="relationship" relationship="rootViewController" id="xC0-4c-jLS"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="db6-oa-AIx" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1101" y="396"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="loB-lL-P1L">
+            <objects>
+                <tabBarController automaticallyAdjustsScrollViewInsets="NO" id="z8Y-kT-N4s" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <tabBar key="tabBar" contentMode="scaleToFill" id="HbJ-7l-eH6">
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="pD0-9k-LPg" kind="relationship" relationship="viewControllers" id="7ac-Iz-ceq"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="hts-3r-OXZ" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="289" y="396"/>
         </scene>
     </scenes>
 </document>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="10117" systemVersion="15F34" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES">
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="10085"/>
+    </dependencies>
+    <scenes>
+        <!--Entry Detail View Controller-->
+        <scene sceneID="NnQ-K1-zf1">
+            <objects>
+                <viewController id="ABQ-sE-vLV" customClass="EntryDetailViewController" customModule="redoingjournalagain" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="ke2-d0-beY"/>
+                        <viewControllerLayoutGuide type="bottom" id="rvD-Rc-zGK"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="UnD-BL-eKS">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <navigationBar contentMode="scaleToFill" ambiguous="YES" misplaced="YES" translatesAutoresizingMaskIntoConstraints="NO" id="k6i-vi-PYn">
+                                <rect key="frame" x="0.0" y="0.0" width="600" height="44"/>
+                                <items>
+                                    <navigationItem title="Title" id="obT-Zi-j8l"/>
+                                </items>
+                            </navigationBar>
+                            <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" misplaced="YES" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="DQ2-TN-qI8">
+                                <rect key="frame" x="0.0" y="44" width="600" height="556"/>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="DQ2-TN-qI8" secondAttribute="trailing" id="0UA-5Z-VTG"/>
+                            <constraint firstItem="DQ2-TN-qI8" firstAttribute="leading" secondItem="UnD-BL-eKS" secondAttribute="leading" id="3Ph-Gk-EG3"/>
+                            <constraint firstItem="DQ2-TN-qI8" firstAttribute="leading" secondItem="k6i-vi-PYn" secondAttribute="leading" id="4C5-3a-13W"/>
+                            <constraint firstItem="DQ2-TN-qI8" firstAttribute="trailing" secondItem="k6i-vi-PYn" secondAttribute="trailing" id="TuM-pf-FQW"/>
+                            <constraint firstItem="DQ2-TN-qI8" firstAttribute="top" secondItem="k6i-vi-PYn" secondAttribute="bottom" id="YCe-Nd-XaF"/>
+                            <constraint firstItem="DQ2-TN-qI8" firstAttribute="bottom" secondItem="rvD-Rc-zGK" secondAttribute="top" id="ilx-uP-TEA"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Lh1-Mp-sl0" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="783" y="426"/>
+        </scene>
+        <!--Entry List Table View Controller-->
+        <scene sceneID="hZt-EH-kgm">
+            <objects>
+                <tableViewController id="IJd-Ns-6bg" customClass="EntryListTableViewController" customModule="redoingjournalagain" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" id="c1B-IL-21V">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="toDetail" id="EvJ-Ai-KVc">
+                                <rect key="frame" x="0.0" y="28" width="600" height="44"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="EvJ-Ai-KVc" id="BZa-bD-6X9">
+                                    <rect key="frame" x="0.0" y="0.0" width="600" height="43"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                </tableViewCellContentView>
+                                <connections>
+                                    <segue destination="ABQ-sE-vLV" kind="show" id="bE8-dd-YL8"/>
+                                </connections>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="IJd-Ns-6bg" id="h1K-EM-DHY"/>
+                            <outlet property="delegate" destination="IJd-Ns-6bg" id="44B-1f-cnX"/>
+                        </connections>
+                    </tableView>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gJ3-GJ-dWC" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="104" y="426"/>
+        </scene>
+    </scenes>
+</document>

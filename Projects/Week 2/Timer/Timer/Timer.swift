@@ -2,20 +2,21 @@
 //  Timer.swift
 //  Timer
 //
-//  Created by Taylor Mott on 10/21/15.
-//  Copyright © 2015 DevMountain. All rights reserved.
+//  Created by mac-admin on 2/9/16.
+//  Copyright © 2016 DevMountain. All rights reserved.
 //
 
 import UIKit
 
 class Timer: NSObject {
     
-    static let notificationSecondTick = "TimerNotificationSecondTick"
-    static let notificationComplete = "TimerNotificationComplete"
-    
+    static let kSecondTicks = "SecondTicks"
+    static let kTimerComplete = "TimerComplete"
+
     private(set) var seconds = NSTimeInterval(0)
     private(set) var totalSeconds = NSTimeInterval(0)
     private var timer: NSTimer?
+
     var isOn: Bool {
         get {
             if timer != nil {
@@ -25,6 +26,7 @@ class Timer: NSObject {
             }
         }
     }
+    
     var string: String {
         get {
             let totalSeconds = Int(self.seconds)
@@ -34,11 +36,13 @@ class Timer: NSObject {
             let seconds = totalSeconds - (hours * 3600) - (minutes * 60)
             
             var hoursString = ""
+            
             if hours > 0 {
                 hoursString = "\(hours):"
             }
             
             var minutesString = ""
+            
             if minutes < 10 {
                 minutesString = "0\(minutes):"
             } else {
@@ -46,6 +50,7 @@ class Timer: NSObject {
             }
             
             var secondsString = ""
+            
             if seconds < 10 {
                 secondsString = "0\(seconds)"
             } else {
@@ -56,6 +61,7 @@ class Timer: NSObject {
         }
     }
     
+    
     func setTimer(seconds: NSTimeInterval, totalSeconds: NSTimeInterval) {
         self.seconds = seconds
         self.totalSeconds = totalSeconds
@@ -63,7 +69,8 @@ class Timer: NSObject {
     
     func startTimer() {
         if !isOn {
-            timer = NSTimer.scheduledTimerWithTimeInterval(NSTimeInterval(1.0), target: self, selector: "secondTick", userInfo: nil, repeats: true)
+          timer = NSTimer.scheduledTimerWithTimeInterval((1.0), target: self, selector: "secondTick", userInfo: nil, repeats: true)
+            
         }
     }
     
@@ -73,13 +80,15 @@ class Timer: NSObject {
             timer = nil
         }
     }
-
+    
     func secondTick() {
         seconds--
-        NSNotificationCenter.defaultCenter().postNotificationName(Timer.notificationSecondTick, object: self)
+        NSNotificationCenter.defaultCenter().postNotificationName(Timer.kSecondTicks, object: self)
         if seconds <= 0 {
             stopTimer()
-            NSNotificationCenter.defaultCenter().postNotificationName(Timer.notificationComplete, object: self)
+            NSNotificationCenter.defaultCenter().postNotificationName(Timer.kSecondTicks, object: self)
         }
+        
+        
     }
 }

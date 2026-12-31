@@ -7,27 +7,60 @@
 //
 
 import Foundation
+import CoreData
 
 class EntryController {
     
+    private let entryKey = "entries"
+    
     static let sharedinstance = EntryController()
     
-    var entries: [Entry]
-    
-    init() {
-        entries = []
+    var entries: [Entry] {
+        let request = NSFetchRequest(entityName: "Entry")
+
+        let moc = Stack.sharedStack.managedObjectContext
+        
+        do {
+            return try moc.executeFetchRequest(request) as! [Entry]
+        } catch {
+            return []
+        }
     }
     
+ 
+    
+//    func loadFromPersistentStorage() {
+//        let entriesDictionariesFromDefaults = NSUserDefaults.standardUserDefaults().objectForKey(entryKey)
+//    as? [[String: AnyObject]]
+//        
+//        if let entryDictionary = entriesDictionariesFromDefaults {
+//            self.entries = entryDictionary.map({Entry(dictionary: $0)!})
+//        }
+//    
+//    }
+    // map array to dictionary
+    func saveToPersistentStorage(){
+
+        let moc = Stack.sharedStack.managedObjectContext
+        do {
+            try moc.save()
+        } catch {
+            print("Error saving Managed Object Context. Items not saved")
+        }
+    }
+    
+    
+    
+    
+    
     func addEntry(entry: Entry) {
-        entries.append(entry)
+        self.saveToPersistentStorage()
     }
     
     func removeEntry(entry: Entry) {
         
-        if let entryIndex = entries.indexOf(entry) {
-            entries.removeAtIndex(entryIndex)
-            
-        }
+        entry.managedObjectContext?.deleteObject(entry)
+        saveToPersistentStorage()
     }
     
 }

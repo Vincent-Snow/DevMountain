@@ -1,25 +1,137 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="6211" systemVersion="14A298i" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="9532" systemVersion="15D21" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="LHb-A0-eSW">
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="6204"/>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="9530"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
-        <scene sceneID="tne-QT-ifu">
+        <!--Item 2-->
+        <scene sceneID="OT8-ew-pFy">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="kdX-oz-SkO" customClass="FirstDetailViewController" customModule="NSNotifications" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
-                        <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
-                        <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
+                        <viewControllerLayoutGuide type="top" id="lk1-rX-1dp"/>
+                        <viewControllerLayoutGuide type="bottom" id="FgD-8W-3F3"/>
                     </layoutGuides>
-                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                    <view key="view" contentMode="scaleToFill" id="IQ4-Xa-e2x">
                         <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="calibratedWhite"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Waiting" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uwA-5J-yLy">
+                                <rect key="frame" x="271" y="289" width="58" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="uwA-5J-yLy" firstAttribute="centerY" secondItem="IQ4-Xa-e2x" secondAttribute="centerY" id="gK9-Rf-6eg"/>
+                            <constraint firstItem="uwA-5J-yLy" firstAttribute="centerX" secondItem="IQ4-Xa-e2x" secondAttribute="centerX" id="mDi-eo-tk6"/>
+                        </constraints>
                     </view>
+                    <tabBarItem key="tabBarItem" title="Item 2" id="f7T-2S-85n"/>
+                    <connections>
+                        <outlet property="notificationLabel" destination="uwA-5J-yLy" id="rxf-0n-qOi"/>
+                    </connections>
                 </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="kni-dF-run" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="696" y="669"/>
+        </scene>
+        <!--Item-->
+        <scene sceneID="qVM-XX-6qi">
+            <objects>
+                <viewController id="mt3-bs-2B0" customClass="SecondDetailViewController" customModule="NSNotifications" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="FVY-ki-bPM"/>
+                        <viewControllerLayoutGuide type="bottom" id="aiF-xn-8Nm"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="XcP-BX-STK">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="Waiting" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Shl-PB-3hV">
+                                <rect key="frame" x="263" y="289" width="58" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="Shl-PB-3hV" firstAttribute="centerY" secondItem="XcP-BX-STK" secondAttribute="centerY" id="f0P-DU-roc"/>
+                            <constraint firstItem="Shl-PB-3hV" firstAttribute="centerX" secondItem="XcP-BX-STK" secondAttribute="centerX" id="gOe-pA-WUK"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Item" id="mWh-0p-zoR"/>
+                    <connections>
+                        <outlet property="notifyLabel" destination="Shl-PB-3hV" id="qLJ-RD-byA"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="1i4-qO-PIL" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="701" y="1418"/>
+        </scene>
+        <!--Item 1-->
+        <scene sceneID="1NX-aW-Bnb">
+            <objects>
+                <viewController id="Wlr-RK-jok" customClass="ViewController" customModule="NSNotifications" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="d17-0r-TD8"/>
+                        <viewControllerLayoutGuide type="bottom" id="V3u-N6-Wg4"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="5VN-Df-E0t">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gYr-ak-4my">
+                                <rect key="frame" x="279" y="285" width="42" height="30"/>
+                                <state key="normal" title="Notify"/>
+                                <connections>
+                                    <action selector="notifyButtonPressed:" destination="Wlr-RK-jok" eventType="touchUpInside" id="1RY-P4-BTF"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="D9X-6q-GTb">
+                                <rect key="frame" x="253" y="323" width="94" height="30"/>
+                                <state key="normal" title="Change Color"/>
+                                <connections>
+                                    <action selector="changeColorButton:" destination="Wlr-RK-jok" eventType="touchUpInside" id="2x3-8s-Rex"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="gYr-ak-4my" firstAttribute="centerX" secondItem="5VN-Df-E0t" secondAttribute="centerX" id="IbI-jp-XpD"/>
+                            <constraint firstItem="D9X-6q-GTb" firstAttribute="centerX" secondItem="gYr-ak-4my" secondAttribute="centerX" id="UPz-oc-s2M"/>
+                            <constraint firstItem="D9X-6q-GTb" firstAttribute="top" secondItem="gYr-ak-4my" secondAttribute="bottom" constant="8" symbolic="YES" id="jx2-WQ-lHq"/>
+                            <constraint firstItem="gYr-ak-4my" firstAttribute="centerY" secondItem="5VN-Df-E0t" secondAttribute="centerY" id="myr-HA-59Q"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Item 1" id="izE-ZU-zwc"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="kPx-aH-GE6" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="696" y="8"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="bse-Cb-N2t">
+            <objects>
+                <tabBarController id="LHb-A0-eSW" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" id="enC-OM-FxD">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="Wlr-RK-jok" kind="relationship" relationship="viewControllers" id="4gV-cQ-7X2"/>
+                        <segue destination="kdX-oz-SkO" kind="relationship" relationship="viewControllers" id="pjB-PV-G9i"/>
+                        <segue destination="mt3-bs-2B0" kind="relationship" relationship="viewControllers" id="DLa-od-Nrq"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="d1Z-Dg-jER" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-124" y="339"/>
         </scene>
     </scenes>
 </document>

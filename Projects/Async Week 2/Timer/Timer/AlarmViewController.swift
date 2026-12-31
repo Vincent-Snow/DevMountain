@@ -9,11 +9,15 @@
 import UIKit
 
 class AlarmViewController: UIViewController {
+    
     @IBOutlet weak var alarmDatePicker: UIDatePicker!
-
     @IBOutlet weak var setCancelAlarmButton: UIButton!
     @IBOutlet weak var dateSetLabel: UILabel!
     @IBOutlet weak var alarmIsSetLabel: UILabel!
+    
+    let alarm = Alarm()
+    
+    
     override func viewDidLoad() {
         super.viewDidLoad()
 
